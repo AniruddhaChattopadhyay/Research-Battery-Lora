@@ -1,0 +1,125 @@
+{
+ "mode": "gap",
+ "files": [
+  "runs/multihoprag_nall/c2_qbranch_m-q9b.json",
+  "runs/multihoprag_nall/c2_qbranch_m-dspro.json"
+ ],
+ "min_batch": 1,
+ "name_only_rule": true,
+ "per_file": [
+  {
+   "file": "runs/multihoprag_nall/c2_qbranch_m-q9b.json",
+   "rows": 2108,
+   "entities": 729,
+   "pred": [
+    0.0508,
+    0.0379,
+    0.0645
+   ],
+   "ctrl": [
+    0.055,
+    0.0411,
+    0.069
+   ],
+   "gap": [
+    -0.0043,
+    -0.019,
+    0.0109
+   ],
+   "gap_n": 2108,
+   "gap_new": [
+    -0.0052,
+    -0.0173,
+    0.0068
+   ],
+   "gap_new_n": 2108,
+   "gap_shared": [
+    -0.0043,
+    -0.019,
+    0.0109
+   ],
+   "gap_shared_n": 2108,
+   "gap_nopool": [
+    -0.0051,
+    -0.0226,
+    0.0131
+   ],
+   "gap_nopool_n": 1571,
+   "pred_new": [
+    0.0365,
+    0.0258,
+    0.0482
+   ],
+   "pred_nopool": [
+    0.0496,
+    0.035,
+    0.0663
+   ]
+  },
+  {
+   "file": "runs/multihoprag_nall/c2_qbranch_m-dspro.json",
+   "rows": 2909,
+   "entities": 911,
+   "pred": [
+    0.1382,
+    0.1155,
+    0.1615
+   ],
+   "ctrl": [
+    0.0787,
+    0.0629,
+    0.0951
+   ],
+   "gap": [
+    0.0595,
+    0.0382,
+    0.08
+   ],
+   "gap_n": 2909,
+   "gap_new": [
+    0.0371,
+    0.0208,
+    0.0538
+   ],
+   "gap_new_n": 2909,
+   "gap_shared": [
+    0.0595,
+    0.0382,
+    0.08
+   ],
+   "gap_shared_n": 2909,
+   "gap_nopool": [
+    0.0579,
+    0.0361,
+    0.0793
+   ],
+   "gap_nopool_n": 2434,
+   "pred_new": [
+    0.0784,
+    0.0621,
+    0.0954
+   ],
+   "pred_nopool": [
+    0.1397,
+    0.1179,
+    0.1619
+   ]
+  }
+ ],
+ "mean_gap": [
+  0.0276,
+  0.0146,
+  0.0401
+ ],
+ "mean_gap_new": [
+  0.0159,
+  0.0056,
+  0.026
+ ],
+ "name_only_answers_removed": {
+  "c2_qbranch_m-dspro.json pred": 6,
+  "c2_qbranch_m-dspro.json random_fit": 3,
+  "c2_qbranch_m-q9b.json pred": 13,
+  "c2_qbranch_m-q9b.json random_fit": 46
+ }
+}

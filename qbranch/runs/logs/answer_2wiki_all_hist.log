@@ -1,0 +1,3 @@
+graph_qbranch_hist {"facts": 42010, "entities": 31914, "relations": 1594, "open_slots": 18185, "agenda": 52680, "agenda_open": 18135}
+graph_qbranch_hist {"n": 1000.0, "em": 0.594, "f1": 0.755, "judge": 0.896, "recall@5": 0.939, "reader_prompt_tokens": 1344.387, "passages": 4.837, "reader_calls": 1.0}
+0.2525

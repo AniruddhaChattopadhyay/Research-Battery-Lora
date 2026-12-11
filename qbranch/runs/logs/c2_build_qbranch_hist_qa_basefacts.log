@@ -1,0 +1,49 @@
+{
+ "run_dir": "runs/2wikimultihopqa_nall",
+ "variant": "qbranch_hist_qa",
+ "open_slots": 18287,
+ "passages": 6119,
+ "open_slots_per_passage": 2.988560222258539,
+ "slots_with_a_later_batch": 16461,
+ "batches": 10,
+ "ceiling_some_later_fact": 0.1794544681368082,
+ "memory_ceiling_some_earlier_fact": 0.19093615211712534,
+ "sample_with_later_facts": 2954,
+ "fit_found": 0.9847664184157076,
+ "all_rows": {
+  "random_any": null,
+  "random_type": null,
+  "random_fit": {
+   "n": 2909,
+   "pred": 0.18425575799243726,
+   "control": 0.13716053626675834,
+   "diff": [
+    0.047095221725678926,
+    0.031625988312134756,
+    0.0629082158817463
+   ]
+  },
+  "random_fit_shared": null
+ },
+ "pool_rows": 51,
+ "rows_without_pool_entity": {
+  "random_any": null,
+  "random_type": null,
+  "random_fit": {
+   "n": 2858,
+   "pred": 0.18334499650104968,
+   "control": 0.13680895731280615,
+   "diff": [
+    0.046536039188243526,
+    0.0311406578026592,
+    0.061931420573827854
+   ]
+  },
+  "random_fit_shared": null
+ },
+ "pred_over_all_slots": 0.03280481137233461,
+ "already_in_memory_over_all_slots": null,
+ "memory_given_earlier_facts": null,
+ "batch_gap_mean": 3.65,
+ "cost_usd": 0.1569
+}

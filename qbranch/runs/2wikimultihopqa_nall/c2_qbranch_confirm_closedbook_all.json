@@ -1,0 +1,8339 @@
+{
+ "file": "runs/2wikimultihopqa_nall/c2_qbranch_confirm.json",
+ "model": "deepseek/deepseek-v4.1-flash",
+ "min_batch": 0,
+ "pred": {
+  "n": 316,
+  "known_closed_book": [
+   0.6582,
+   0.6044,
+   0.7089
+  ]
+ },
+ "random_fit": {
+  "n": 276,
+  "known_closed_book": [
+   0.5652,
+   0.5072,
+   0.6196
+  ]
+ },
+ "rows": 2303,
+ "entities": 1242,
+ "gap": [
+  0.0174,
+  0.0013,
+  0.0329
+ ],
+ "gap_known": [
+  0.0226,
+  0.0094,
+  0.0355
+ ],
+ "gap_not_known": [
+  -0.0052,
+  -0.0163,
+  0.006
+ ],
+ "pred_not_known": [
+  0.0469,
+  0.0375,
+  0.0567
+ ],
+ "ctrl_not_known": [
+  0.0521,
+  0.0425,
+  0.0623
+ ],
+ "cost_usd": 0.0009,
+ "answers": [
+  {
+   "row": 1479,
+   "kind": "pred",
+   "question": "When was George Willoughby, 7th Baron Willoughby of Parham born?",
+   "answer": "18 March 1639",
+   "fact": [
+    "George Willoughby, 7th Baron Willoughby of Parham",
+    "born_on",
+    "18 March 1639"
+   ],
+   "batch": 0,
+   "closed_book": "1630",
+   "known": false
+  },
+  {
+   "row": 1607,
+   "kind": "pred",
+   "question": "Where was George Pearson born?",
+   "answer": "London",
+   "fact": [
+    "George Pearson",
+    "born_in",
+    "London"
+   ],
+   "batch": 2,
+   "closed_book": "London, England",
+   "known": true
+  },
+  {
+   "row": 165,
+   "kind": "pred",
+   "question": "Where was J. Charles Haydon born?",
+   "answer": "Frederick, Maryland",
+   "fact": [
+    "J. Charles Haydon",
+    "born_in",
+    "Frederick, Maryland"
+   ],
+   "batch": 1,
+   "closed_book": "Baltimore, Maryland",
+   "known": false
+  },
+  {
+   "row": 1028,
+   "kind": "pred",
+   "question": "What films did Leopoldo Torres R\u00edos direct?",
+   "answer": "Los Pagares de Mendieta",
+   "fact": [
+    "Los Pagares de Mendieta",
+    "directed_by",
+    "Leopoldo Torres R\u00edos"
+   ],
+   "batch": 3,
+   "closed_book": " to 1950s. His films include \"El hijo de la calle\" (1920), \"La vuelta al nido\" (1938), and \"Pelota de trapo\" (1948). He directed over 40 films, often collaborating with his son Leopoldo Torre Nilsson.",
+   "known": false
+  },
+  {
+   "row": 1933,
+   "kind": "pred",
+   "question": "When was Mark Pellington born?",
+   "answer": "March 17, 1962",
+   "fact": [
+    "Mark Pellington",
+    "born_on",
+    "March 17, 1962"
+   ],
+   "batch": 6,
+   "closed_book": "March 17, 1962",
+   "known": true
+  },
+  {
+   "row": 1858,
+   "kind": "pred",
+   "question": "What is the birthplace of Matthias Drawe?",
+   "answer": "East Berlin",
+   "fact": [
+    "Matthias Drawe",
+    "born_in",
+    "East Berlin"
+   ],
+   "batch": 1,
+   "closed_book": "East Berlin",
+   "known": true
+  },
+  {
+   "row": 1526,
+   "kind": "pred",
+   "question": "Which films did Jay Marchant direct?",
+   "answer": "The Iron Man",
+   "fact": [
+    "The Iron Man",
+    "directed_by",
+    "Jay Marchant"
+   ],
+   "batch": 7,
+   "closed_book": "Silent Western shorts and serials, e.g. The Lawless Legion",
+   "known": false
+  },
+  {
+   "row": 1212,
+   "kind": "pred",
+   "question": "When was Pupi Avati born?",
+   "answer": "3 November 1938",
+   "fact": [
+    "Pupi Avati",
+    "born_on",
+    "3 November 1938"
+   ],
+   "batch": 6,
+   "closed_book": "November 3, 1938",
+   "known": true
+  },
+  {
+   "row": 1847,
+   "kind": "pred",
+   "question": "What is Tim Burstall's nationality?",
+   "answer": "English Australian",
+   "fact": [
+    "Tim Burstall",
+    "nationality",
+    "English Australian"
+   ],
+   "batch": 2,
+   "closed_book": "Australian",
+   "known": false
+  },
+  {
+   "row": 1379,
+   "kind": "pred",
+   "question": "Where was William Clemens born?",
+   "answer": "Saginaw, Michigan",
+   "fact": [
+    "William Clemens",
+    "born_in",
+    "Saginaw, Michigan"
+   ],
+   "batch": 5,
+   "closed_book": "New York City",
+   "known": false
+  },
+  {
+   "row": 2233,
+   "kind": "pred",
+   "question": "When was Jacques Doillon born?",
+   "answer": "15 March 1944",
+   "fact": [
+    "Jacques Doillon",
+    "born_on",
+    "15 March 1944"
+   ],
+   "batch": 4,
+   "closed_book": "March 15, 1944",
+   "known": true
+  },
+  {
+   "row": 887,
+   "kind": "pred",
+   "question": "What is Billy Elliot the Musical based on?",
+   "answer": "Billy Elliot",
+   "fact": [
+    "Billy Elliot the Musical",
+    "based_on",
+    "Billy Elliot"
+   ],
+   "batch": 2,
+   "closed_book": "The 2000 film Billy Elliot",
+   "known": true
+  },
+  {
+   "row": 1895,
+   "kind": "pred",
+   "question": "Where was Gracia Querejeta born?",
+   "answer": "Madrid",
+   "fact": [
+    "Gracia Querejeta",
+    "born_in",
+    "Madrid"
+   ],
+   "batch": 0,
+   "closed_book": "Madrid, Spain",
+   "known": true
+  },
+  {
+   "row": 626,
+   "kind": "pred",
+   "question": "When was How Sweet It Is released?",
+   "answer": "May 10, 2013",
+   "fact": [
+    "How Sweet It Is",
+    "released_on",
+    "May 10, 2013"
+   ],
+   "batch": 0,
+   "closed_book": "1964",
+   "known": false
+  },
+  {
+   "row": 1123,
+   "kind": "pred",
+   "question": "What is the genre of Deep Blue Sea?",
+   "answer": "science fiction horror",
+   "fact": [
+    "Deep Blue Sea",
+    "genre",
+    "science fiction horror"
+   ],
+   "batch": 5,
+   "closed_book": "science-fiction horror/action",
+   "known": true
+  },
+  {
+   "row": 2264,
+   "kind": "pred",
+   "question": "When was Hurd Hatfield born?",
+   "answer": "December 7, 1917",
+   "fact": [
+    "Hurd Hatfield",
+    "born_on",
+    "December 7, 1917"
+   ],
+   "batch": 3,
+   "closed_book": "December 7, 1917",
+   "known": true
+  },
+  {
+   "row": 391,
+   "kind": "pred",
+   "question": "Where was Ralph L. Thomas born?",
+   "answer": "S\u00e3o Lu\u00eds, Maranh\u00e3o",
+   "fact": [
+    "Ralph L. Thomas",
+    "born_in",
+    "S\u00e3o Lu\u00eds, Maranh\u00e3o"
+   ],
+   "batch": 3,
+   "closed_book": "Hull, Quebec, Canada",
+   "known": false
+  },
+  {
+   "row": 1017,
+   "kind": "pred",
+   "question": "Where was Michael Davis born?",
+   "answer": "Rockville, Maryland",
+   "fact": [
+    "Michael Davis",
+    "born_in",
+    "Rockville, Maryland"
+   ],
+   "batch": 6,
+   "closed_book": "Not enough context to identify which Michael Davis.",
+   "known": false
+  },
+  {
+   "row": 2028,
+   "kind": "pred",
+   "question": "What is Princess Fahrelnissa Zeid's nationality?",
+   "answer": "Turkish",
+   "fact": [
+    "Princess Fahrelnissa Zeid",
+    "has_nationality",
+    "Turkish"
+   ],
+   "batch": 3,
+   "closed_book": "Turkish-Jordanian",
+   "known": false
+  },
+  {
+   "row": 660,
+   "kind": "pred",
+   "question": "What is the birth date of Ray Taylor?",
+   "answer": "1 December 1888",
+   "fact": [
+    "Ray Taylor",
+    "born_on",
+    "1 December 1888"
+   ],
+   "batch": 5,
+   "closed_book": "December 1, 1888",
+   "known": true
+  },
+  {
+   "row": 1246,
+   "kind": "pred",
+   "question": "What was Brigitte Horney's occupation?",
+   "answer": "actress",
+   "fact": [
+    "Brigitte Horney",
+    "occupation",
+    "actress"
+   ],
+   "batch": 8,
+   "closed_book": "Actress",
+   "known": true
+  },
+  {
+   "row": 412,
+   "kind": "pred",
+   "question": "Who was Amalia of Solms-Braunfels's spouse?",
+   "answer": "Frederick Henry, Prince of Orange",
+   "fact": [
+    "Amalia of Solms-Braunfels",
+    "spouse_of",
+    "Frederick Henry, Prince of Orange"
+   ],
+   "batch": 2,
+   "closed_book": "Frederick Henry, Prince of Orange",
+   "known": true
+  },
+  {
+   "row": 304,
+   "kind": "pred",
+   "question": "When was Jacques Doillon born?",
+   "answer": "15 March 1944",
+   "fact": [
+    "Jacques Doillon",
+    "born_on",
+    "15 March 1944"
+   ],
+   "batch": 5,
+   "closed_book": "March 15, 1944",
+   "known": true
+  },
+  {
+   "row": 1307,
+   "kind": "pred",
+   "question": "When was G\u00e9rard Oury born?",
+   "answer": "29 April 1919",
+   "fact": [
+    "G\u00e9rard Oury",
+    "born_on",
+    "29 April 1919"
+   ],
+   "batch": 5,
+   "closed_book": "May 29, 1919",
+   "known": false
+  },
+  {
+   "row": 1812,
+   "kind": "pred",
+   "question": "When did al-Mu'tasim die?",
+   "answer": "5 January 842",
+   "fact": [
+    "Al-Mu'tasim",
+    "died_on",
+    "5 January 842"
+   ],
+   "batch": 0,
+   "closed_book": "842 CE",
+   "known": true
+  },
+  {
+   "row": 2147,
+   "kind": "pred",
+   "question": "Who wrote the short story that The Goose Woman is based on?",
+   "answer": "Rex Beach",
+   "fact": [
+    "short story by Rex Beach",
+    "written_by",
+    "Rex Beach"
+   ],
+   "batch": 5,
+   "closed_book": "Rex Beach",
+   "known": true
+  },
+  {
+   "row": 416,
+   "kind": "pred",
+   "question": "Where was Oskar Roehler born?",
+   "answer": "Starnberg",
+   "fact": [
+    "Oskar Roehler",
+    "born_in",
+    "Starnberg"
+   ],
+   "batch": 1,
+   "closed_book": "Starnberg, Germany",
+   "known": true
+  },
+  {
+   "row": 1373,
+   "kind": "pred",
+   "question": "What is Werner Mensching's nationality?",
+   "answer": "West German",
+   "fact": [
+    "Werner Mensching",
+    "has_nationality",
+    "West German"
+   ],
+   "batch": 4,
+   "closed_book": "German",
+   "known": false
+  },
+  {
+   "row": 1662,
+   "kind": "pred",
+   "question": "When was Augusta Marie of Holstein-Gottorp born?",
+   "answer": "1649",
+   "fact": [
+    "Augusta Marie of Holstein-Gottorp",
+    "born_in_year",
+    "1649"
+   ],
+   "batch": 0,
+   "closed_book": "6 February 1649",
+   "known": true
+  },
+  {
+   "row": 1258,
+   "kind": "pred",
+   "question": "Which films did Hans Herwig direct?",
+   "answer": "La fille du torrent",
+   "fact": [
+    "La fille du torrent",
+    "directed_by",
+    "Hans Herwig"
+   ],
+   "batch": 1,
+   "closed_book": "Die Fledermaus, Der letzte Walzer, Die Csikosbarone\u00df, Ein Burschenlied aus Heidelberg",
+   "known": false
+  },
+  {
+   "row": 859,
+   "kind": "pred",
+   "question": "Who was the father of Reginald II, Duke of Guelders?",
+   "answer": "Reginald I of Guelders",
+   "fact": [
+    "Reginald II, Duke of Guelders",
+    "child_of",
+    "Reginald I of Guelders"
+   ],
+   "batch": 5,
+   "closed_book": "Reginald I, Count of Guelders",
+   "known": true
+  },
+  {
+   "row": 2127,
+   "kind": "pred",
+   "question": "What is the release year of La Boum 2?",
+   "answer": "1982",
+   "fact": [
+    "La Boum 2",
+    "release_year",
+    "1982"
+   ],
+   "batch": 2,
+   "closed_book": "1982",
+   "known": true
+  },
+  {
+   "row": 2306,
+   "kind": "pred",
+   "question": "When was Borys Lankosz born?",
+   "answer": "31 March 1973",
+   "fact": [
+    "Borys Lankosz",
+    "born_on",
+    "31 March 1973"
+   ],
+   "batch": 3,
+   "closed_book": "March 31, 1973",
+   "known": true
+  },
+  {
+   "row": 1685,
+   "kind": "pred",
+   "question": "When was Carly Rae Jepsen born?",
+   "answer": "November 21, 1985",
+   "fact": [
+    "Carly Rae Jepsen",
+    "born_on",
+    "November 21, 1985"
+   ],
+   "batch": 4,
+   "closed_book": "November 21, 1985",
+   "known": true
+  },
+  {
+   "row": 1968,
+   "kind": "pred",
+   "question": "When was Ertem E\u011filmez born?",
+   "answer": "18 February 1929",
+   "fact": [
+    "Ertem E\u011filmez",
+    "born_on",
+    "18 February 1929"
+   ],
+   "batch": 7,
+   "closed_book": "February 18, 1929",
+   "known": true
+  },
+  {
+   "row": 1049,
+   "kind": "pred",
+   "question": "Where was Joseph W. Smiley born?",
+   "answer": "Boston, Massachusetts, USA",
+   "fact": [
+    "Joseph W. Smiley",
+    "born_in",
+    "Boston, Massachusetts, USA"
+   ],
+   "batch": 1,
+   "closed_book": "Philadelphia, Pennsylvania",
+   "known": false
+  },
+  {
+   "row": 273,
+   "kind": "pred",
+   "question": "Who was the Duke of Buckingham?",
+   "answer": "Humphrey Stafford, 1st Duke of Buckingham",
+   "fact": [
+    "Humphrey Stafford, 1st Duke of Buckingham",
+    "held_title",
+    "Duke of Buckingham"
+   ],
+   "batch": 2,
+   "closed_book": "George Villiers, 1st Duke of Buckingham (1592\u20131628)",
+   "known": false
+  },
+  {
+   "row": 68,
+   "kind": "pred",
+   "question": "Where was Glenn Tryon born?",
+   "answer": "Juliaetta, Idaho",
+   "fact": [
+    "Glenn Tryon",
+    "born_in",
+    "Juliaetta, Idaho"
+   ],
+   "batch": 5,
+   "closed_book": "Orlando, Florida",
+   "known": false
+  },
+  {
+   "row": 390,
+   "kind": "pred",
+   "question": "Where was \u015eehzade Murad born?",
+   "answer": "Amasya",
+   "fact": [
+    "\u015eehzade Murad",
+    "born_in",
+    "Amasya"
+   ],
+   "batch": 1,
+   "closed_book": "Amasya",
+   "known": true
+  },
+  {
+   "row": 1508,
+   "kind": "pred",
+   "question": "When was David Zatezalo born?",
+   "answer": "June 7, 1955",
+   "fact": [
+    "David Zatezalo",
+    "born_on",
+    "June 7, 1955"
+   ],
+   "batch": 1,
+   "closed_book": "1955",
+   "known": false
+  },
+  {
+   "row": 8,
+   "kind": "pred",
+   "question": "Where was Robert Vernay born?",
+   "answer": "Paris",
+   "fact": [
+    "Robert Vernay",
+    "born_in",
+    "Paris"
+   ],
+   "batch": 5,
+   "closed_book": "Paris, France",
+   "known": true
+  },
+  {
+   "row": 1880,
+   "kind": "pred",
+   "question": "When was Archibald Hamilton born?",
+   "answer": "1790",
+   "fact": [
+    "Archibald Hamilton",
+    "born_in_year",
+    "1790"
+   ],
+   "batch": 8,
+   "closed_book": "Depends on the person; e.g., 1740 or 1769",
+   "known": false
+  },
+  {
+   "row": 1316,
+   "kind": "pred",
+   "question": "Who starred in The Glass Cage?",
+   "answer": "Dar Dash",
+   "fact": [
+    "Dar Dash",
+    "starring",
+    "The Glass Cage"
+   ],
+   "batch": 8,
+   "closed_book": "Eric Portman and Honor Blackman",
+   "known": false
+  },
+  {
+   "row": 976,
+   "kind": "pred",
+   "question": "Where was Bert Jansch born?",
+   "answer": "Glasgow",
+   "fact": [
+    "Bert Jansch",
+    "born_in",
+    "Glasgow"
+   ],
+   "batch": 2,
+   "closed_book": "Glasgow, Scotland",
+   "known": true
+  },
+  {
+   "row": 1296,
+   "kind": "pred",
+   "question": "When was Christian II, Prince of Anhalt-Bernburg born?",
+   "answer": "11 August 1599",
+   "fact": [
+    "Christian II, Prince of Anhalt-Bernburg",
+    "born_on",
+    "11 August 1599"
+   ],
+   "batch": 3,
+   "closed_book": "20 August 1767",
+   "known": false
+  },
+  {
+   "row": 275,
+   "kind": "pred",
+   "question": "When was Aleksander Ford born?",
+   "answer": "24 November 1908",
+   "fact": [
+    "Aleksander Ford",
+    "born_on",
+    "24 November 1908"
+   ],
+   "batch": 3,
+   "closed_book": "November 24, 1908",
+   "known": true
+  },
+  {
+   "row": 802,
+   "kind": "pred",
+   "question": "Where did Princess Maria Carolina of Bourbon-Two Sicilies die?",
+   "answer": "Warsaw, Greater German Reich",
+   "fact": [
+    "Princess Maria Carolina of Bourbon-Two Sicilies",
+    "died_in",
+    "Warsaw, Greater German Reich"
+   ],
+   "batch": 1,
+   "closed_book": "Warsaw, Poland",
+   "known": false
+  },
+  {
+   "row": 897,
+   "kind": "pred",
+   "question": "What is Per Wind's occupation?",
+   "answer": "professional football player",
+   "fact": [
+    "Per Wind",
+    "occupation",
+    "professional football player"
+   ],
+   "batch": 2,
+   "closed_book": "Musician and drummer",
+   "known": false
+  },
+  {
+   "row": 966,
+   "kind": "pred",
+   "question": "Who is the parent of Edsel Ford?",
+   "answer": "Henry Ford",
+   "fact": [
+    "Edsel Ford",
+    "child_of",
+    "Henry Ford"
+   ],
+   "batch": 1,
+   "closed_book": "Henry Ford",
+   "known": true
+  },
+  {
+   "row": 636,
+   "kind": "pred",
+   "question": "Where was Otto Kanturek born?",
+   "answer": "Vienna",
+   "fact": [
+    "Otto Kanturek",
+    "born_in",
+    "Vienna"
+   ],
+   "batch": 6,
+   "closed_book": "Vienna, Austria",
+   "known": true
+  },
+  {
+   "row": 1729,
+   "kind": "pred",
+   "question": "When was Alphonse Daudet born?",
+   "answer": "13 May 1840",
+   "fact": [
+    "Alphonse Daudet",
+    "born_on",
+    "13 May 1840"
+   ],
+   "batch": 5,
+   "closed_book": "May 13, 1840",
+   "known": true
+  },
+  {
+   "row": 388,
+   "kind": "pred",
+   "question": "What is the nationality of Chris Kraus?",
+   "answer": "German",
+   "fact": [
+    "Chris Kraus",
+    "has_nationality",
+    "German"
+   ],
+   "batch": 5,
+   "closed_book": "American",
+   "known": false
+  },
+  {
+   "row": 333,
+   "kind": "pred",
+   "question": "When was Vijay Bhatt born?",
+   "answer": "12 May 1907",
+   "fact": [
+    "Vijay Bhatt",
+    "born_on",
+    "12 May 1907"
+   ],
+   "batch": 3,
+   "closed_book": "1907",
+   "known": false
+  },
+  {
+   "row": 1270,
+   "kind": "pred",
+   "question": "What is the nationality of H. C. Potter?",
+   "answer": "American",
+   "fact": [
+    "H. C. Potter",
+    "has_nationality",
+    "American"
+   ],
+   "batch": 5,
+   "closed_book": "American",
+   "known": true
+  },
+  {
+   "row": 1929,
+   "kind": "pred",
+   "question": "When was Shane Black born?",
+   "answer": "December 16, 1961",
+   "fact": [
+    "Shane Black",
+    "born_on",
+    "December 16, 1961"
+   ],
+   "batch": 5,
+   "closed_book": "December 16, 1961",
+   "known": true
+  },
+  {
+   "row": 1869,
+   "kind": "pred",
+   "question": "Who was the spouse of Frederick VII, Margrave of Baden-Durlach?",
+   "answer": "Augusta Marie of Holstein-Gottorp",
+   "fact": [
+    "Augusta Marie of Holstein-Gottorp",
+    "spouse_of",
+    "Frederick VII, Margrave of Baden-Durlach"
+   ],
+   "batch": 4,
+   "closed_book": "Martha of Hachberg-Sausenberg",
+   "known": false
+  },
+  {
+   "row": 438,
+   "kind": "pred",
+   "question": "Where is Inka Pirqa located?",
+   "answer": "Cusco Region",
+   "fact": [
+    "Inka Pirqa",
+    "located_in",
+    "Cusco Region"
+   ],
+   "batch": 5,
+   "closed_book": "Cusco Region, Peru",
+   "known": true
+  },
+  {
+   "row": 1210,
+   "kind": "pred",
+   "question": "When was Micha\u0142 Waszy\u0144ski born?",
+   "answer": "29 September 1904",
+   "fact": [
+    "Micha\u0142 Waszy\u0144ski",
+    "born_on",
+    "29 September 1904"
+   ],
+   "batch": 8,
+   "closed_book": "29 September 1904",
+   "known": true
+  },
+  {
+   "row": 1162,
+   "kind": "pred",
+   "question": "Who directed Deep Blue Sea?",
+   "answer": "Renny Harlin",
+   "fact": [
+    "Deep Blue Sea",
+    "directed_by",
+    "Renny Harlin"
+   ],
+   "batch": 5,
+   "closed_book": "Renny Harlin",
+   "known": true
+  },
+  {
+   "row": 534,
+   "kind": "pred",
+   "question": "What is the country of origin of Shock Treatment?",
+   "answer": "France",
+   "fact": [
+    "Shock Treatment",
+    "country_of_origin",
+    "France"
+   ],
+   "batch": 0,
+   "closed_book": "United States",
+   "known": false
+  },
+  {
+   "row": 2046,
+   "kind": "pred",
+   "question": "When was Eddie Romero born?",
+   "answer": "July 7, 1924",
+   "fact": [
+    "Eddie Romero",
+    "born_on",
+    "July 7, 1924"
+   ],
+   "batch": 1,
+   "closed_book": "July 7, 1924",
+   "known": true
+  },
+  {
+   "row": 1536,
+   "kind": "pred",
+   "question": "Who directed Dark River?",
+   "answer": "Clio Barnard",
+   "fact": [
+    "Dark River",
+    "directed_by",
+    "Clio Barnard"
+   ],
+   "batch": 3,
+   "closed_book": "Clio Barnard",
+   "known": true
+  },
+  {
+   "row": 1765,
+   "kind": "pred",
+   "question": "Who was the spouse of Hugh IV, Duke of Burgundy?",
+   "answer": "Beatrice of Navarre, Duchess of Burgundy",
+   "fact": [
+    "Beatrice of Navarre, Duchess of Burgundy",
+    "spouse_of",
+    "Hugh IV, Duke of Burgundy"
+   ],
+   "batch": 8,
+   "closed_book": "Beatrice of Navarre",
+   "known": true
+  },
+  {
+   "row": 1074,
+   "kind": "pred",
+   "question": "What was Infante Antonio Pascual of Spain's full name?",
+   "answer": "Infante Antonio Pascual Francisco Javier Juan Nepomuceno Aniello Raimundo Silvestre of Spain",
+   "fact": [
+    "Infante Antonio Pascual of Spain",
+    "full_name",
+    "Infante Antonio Pascual Francisco Javier Juan Nepomuceno Aniello Raimundo Silvestre of Spain"
+   ],
+   "batch": 3,
+   "closed_book": "Antonio Pascual Francisco Javier Juan Nepomuceno Aniello Raimundo Silvestre",
+   "known": true
+  },
+  {
+   "row": 418,
+   "kind": "pred",
+   "question": "When was Jean-Rodolphe Perronet born?",
+   "answer": "27 October 1708",
+   "fact": [
+    "Jean-Rodolphe Perronet",
+    "born_on",
+    "27 October 1708"
+   ],
+   "batch": 2,
+   "closed_book": "October 27, 1708",
+   "known": true
+  },
+  {
+   "row": 1851,
+   "kind": "pred",
+   "question": "Which films has Michael Lehmann directed?",
+   "answer": "Airheads",
+   "fact": [
+    "Airheads",
+    "directed_by",
+    "Michael Lehmann"
+   ],
+   "batch": 0,
+   "closed_book": "Heathers, Hudson Hawk, Airheads, The Truth About Cats & Dogs, 40 Days and 40 Nights, Because I Said So, Flakes",
+   "known": true
+  },
+  {
+   "row": 2075,
+   "kind": "pred",
+   "question": "When was Dick Durock born?",
+   "answer": "January 18, 1937",
+   "fact": [
+    "Dick Durock",
+    "born_on",
+    "January 18, 1937"
+   ],
+   "batch": 0,
+   "closed_book": "January 18, 1937",
+   "known": true
+  },
+  {
+   "row": 2287,
+   "kind": "pred",
+   "question": "When was Martin Fri\u010d born?",
+   "answer": "29 March 1902",
+   "fact": [
+    "Martin Fri\u010d",
+    "born_on",
+    "29 March 1902"
+   ],
+   "batch": 0,
+   "closed_book": "29 March 1902",
+   "known": true
+  },
+  {
+   "row": 1082,
+   "kind": "pred",
+   "question": "When was Wisit Sasanatieng born?",
+   "answer": "June 28, 1963",
+   "fact": [
+    "Wisit Sasanatieng",
+    "born_on",
+    "June 28, 1963"
+   ],
+   "batch": 2,
+   "closed_book": "June 28, 1965",
+   "known": false
+  },
+  {
+   "row": 1191,
+   "kind": "pred",
+   "question": "When was Per Wind born?",
+   "answer": "15 August 1955",
+   "fact": [
+    "Per Wind",
+    "born_on",
+    "15 August 1955"
+   ],
+   "batch": 2,
+   "closed_book": "Unknown",
+   "known": false
+  },
+  {
+   "row": 641,
+   "kind": "pred",
+   "question": "Where was Frank Launder born?",
+   "answer": "Hitchin, Hertfordshire, England",
+   "fact": [
+    "Frank Launder",
+    "born_in",
+    "Hitchin, Hertfordshire, England"
+   ],
+   "batch": 4,
+   "closed_book": "Bletchley, Buckinghamshire, England",
+   "known": false
+  },
+  {
+   "row": 1972,
+   "kind": "pred",
+   "question": "What is the birthplace of Chris Kraus?",
+   "answer": "G\u00f6ttingen",
+   "fact": [
+    "Chris Kraus",
+    "born_in",
+    "G\u00f6ttingen"
+   ],
+   "batch": 5,
+   "closed_book": "New York City",
+   "known": false
+  },
+  {
+   "row": 183,
+   "kind": "pred",
+   "question": "When was Maclean Rogers born?",
+   "answer": "13 July 1899",
+   "fact": [
+    "Maclean Rogers",
+    "born_on",
+    "13 July 1899"
+   ],
+   "batch": 1,
+   "closed_book": "1897",
+   "known": false
+  },
+  {
+   "row": 1196,
+   "kind": "pred",
+   "question": "Where was Bigas Luna born?",
+   "answer": "Barcelona",
+   "fact": [
+    "Bigas Luna",
+    "born_in",
+    "Barcelona"
+   ],
+   "batch": 0,
+   "closed_book": "Barcelona, Spain",
+   "known": true
+  },
+  {
+   "row": 1865,
+   "kind": "pred",
+   "question": "Where is Lipetsk Oblast located?",
+   "answer": "Russia",
+   "fact": [
+    "Lipetsk Oblast",
+    "located_in",
+    "Russia"
+   ],
+   "batch": 4,
+   "closed_book": "In central European Russia",
+   "known": true
+  },
+  {
+   "row": 814,
+   "kind": "pred",
+   "question": "Who was Edward the Confessor's spouse?",
+   "answer": "Edith of Wessex",
+   "fact": [
+    "Edith of Wessex",
+    "spouse_of",
+    "Edward the Confessor"
+   ],
+   "batch": 4,
+   "closed_book": "Edith of Wessex",
+   "known": true
+  },
+  {
+   "row": 719,
+   "kind": "pred",
+   "question": "When was The Room released?",
+   "answer": "2003",
+   "fact": [
+    "The Room",
+    "release_year",
+    "2003"
+   ],
+   "batch": 5,
+   "closed_book": "2003",
+   "known": true
+  },
+  {
+   "row": 1133,
+   "kind": "pred",
+   "question": "Who directed Charlie Chan in Shanghai?",
+   "answer": "James Tinling",
+   "fact": [
+    "Charlie Chan in Shanghai",
+    "directed_by",
+    "James Tinling"
+   ],
+   "batch": 4,
+   "closed_book": "James Tinling",
+   "known": true
+  },
+  {
+   "row": 510,
+   "kind": "pred",
+   "question": "Who directed The Picture of Dorian Gray?",
+   "answer": "Fred W. Durrant",
+   "fact": [
+    "The Picture of Dorian Gray",
+    "directed_by",
+    "Fred W. Durrant"
+   ],
+   "batch": 5,
+   "closed_book": "Albert Lewin (1945 film)",
+   "known": false
+  },
+  {
+   "row": 650,
+   "kind": "pred",
+   "question": "Who directed Torn from the Flag?",
+   "answer": "Klaudia Kov\u00e1cs",
+   "fact": [
+    "Torn from the Flag",
+    "directed_by",
+    "Klaudia Kov\u00e1cs"
+   ],
+   "batch": 2,
+   "closed_book": "Klaudia Kov\u00e1cs",
+   "known": true
+  },
+  {
+   "row": 2078,
+   "kind": "pred",
+   "question": "Where was James Tinling born?",
+   "answer": "Seattle",
+   "fact": [
+    "James Tinling",
+    "born_in",
+    "Seattle"
+   ],
+   "batch": 2,
+   "closed_book": "Seattle, Washington",
+   "known": true
+  },
+  {
+   "row": 2249,
+   "kind": "pred",
+   "question": "Where was Robert A. Stemmle born?",
+   "answer": "Magdeburg, Germany",
+   "fact": [
+    "Robert A. Stemmle",
+    "born_in",
+    "Magdeburg, Germany"
+   ],
+   "batch": 1,
+   "closed_book": "Magdeburg, Germany",
+   "known": true
+  },
+  {
+   "row": 1543,
+   "kind": "pred",
+   "question": "When was Aretha Franklin born?",
+   "answer": "March 25, 1942",
+   "fact": [
+    "Aretha Franklin",
+    "born_on",
+    "March 25, 1942"
+   ],
+   "batch": 2,
+   "closed_book": "March 25, 1942",
+   "known": true
+  },
+  {
+   "row": 1762,
+   "kind": "pred",
+   "question": "What is the nationality of Rob Margolies?",
+   "answer": "American",
+   "fact": [
+    "Rob Margolies",
+    "has_nationality",
+    "American"
+   ],
+   "batch": 5,
+   "closed_book": "American",
+   "known": true
+  },
+  {
+   "row": 77,
+   "kind": "pred",
+   "question": "Where is Inka Pirqa located?",
+   "answer": "Cusco Region",
+   "fact": [
+    "Inka Pirqa",
+    "located_in",
+    "Cusco Region"
+   ],
+   "batch": 0,
+   "closed_book": "Cusco Region, Peru",
+   "known": true
+  },
+  {
+   "row": 1218,
+   "kind": "pred",
+   "question": "When was Victor Nu\u00f1ez born?",
+   "answer": "1945",
+   "fact": [
+    "Victor Nu\u00f1ez",
+    "born_in_year",
+    "1945"
+   ],
+   "batch": 1,
+   "closed_book": "1945",
+   "known": true
+  },
+  {
+   "row": 1303,
+   "kind": "pred",
+   "question": "Where was Jerome Storm born?",
+   "answer": "Denver, Colorado",
+   "fact": [
+    "Jerome Storm",
+    "born_in",
+    "Denver, Colorado"
+   ],
+   "batch": 1,
+   "closed_book": "Denver, Colorado",
+   "known": true
+  },
+  {
+   "row": 586,
+   "kind": "pred",
+   "question": "When was Denys Desjardins born?",
+   "answer": "1966",
+   "fact": [
+    "Denys Desjardins",
+    "born_in_year",
+    "1966"
+   ],
+   "batch": 2,
+   "closed_book": "1966",
+   "known": true
+  },
+  {
+   "row": 964,
+   "kind": "pred",
+   "question": "What is the country of Puka Puka?",
+   "answer": "Peru",
+   "fact": [
+    "Puka Puka",
+    "located_in",
+    "Peru"
+   ],
+   "batch": 1,
+   "closed_book": "Cook Islands",
+   "known": false
+  },
+  {
+   "row": 155,
+   "kind": "pred",
+   "question": "What is the nationality of Natalie Bible'?",
+   "answer": "American",
+   "fact": [
+    "Natalie Bible'",
+    "has_nationality",
+    "American"
+   ],
+   "batch": 4,
+   "closed_book": "American",
+   "known": true
+  },
+  {
+   "row": 177,
+   "kind": "pred",
+   "question": "What is the name of H. P. Lovecraft's spouse?",
+   "answer": "Sonia Greene",
+   "fact": [
+    "Sonia Greene",
+    "spouse",
+    "H. P. Lovecraft"
+   ],
+   "batch": 0,
+   "closed_book": "Sonia Greene",
+   "known": true
+  },
+  {
+   "row": 1322,
+   "kind": "pred",
+   "question": "When did Prince Karl of Leiningen die?",
+   "answer": "28 September 1990",
+   "fact": [
+    "Prince Karl of Leiningen",
+    "died_on",
+    "28 September 1990"
+   ],
+   "batch": 5,
+   "closed_book": "1856",
+   "known": false
+  },
+  {
+   "row": 1453,
+   "kind": "pred",
+   "question": "When was Ray Taylor born?",
+   "answer": "1 December 1888",
+   "fact": [
+    "Ray Taylor",
+    "born_on",
+    "1 December 1888"
+   ],
+   "batch": 5,
+   "closed_book": "December 1, 1888",
+   "known": true
+  },
+  {
+   "row": 278,
+   "kind": "pred",
+   "question": "When was One More Time released?",
+   "answer": "1994",
+   "fact": [
+    "One More Time",
+    "released_in_year",
+    "1994"
+   ],
+   "batch": 3,
+   "closed_book": "November 13, 2000",
+   "known": false
+  },
+  {
+   "row": 307,
+   "kind": "pred",
+   "question": "When was Chantal Akerman born?",
+   "answer": "6 June 1950",
+   "fact": [
+    "Chantal Akerman",
+    "born_on",
+    "6 June 1950"
+   ],
+   "batch": 1,
+   "closed_book": "June 6, 1950",
+   "known": true
+  },
+  {
+   "row": 83,
+   "kind": "pred",
+   "question": "Where was Jacob Knaani born?",
+   "answer": "Kishenev",
+   "fact": [
+    "Jacob Knaani",
+    "born_in",
+    "Kishenev"
+   ],
+   "batch": 1,
+   "closed_book": "Nemyriv, Russian Empire (now Ukraine)",
+   "known": false
+  },
+  {
+   "row": 2341,
+   "kind": "pred",
+   "question": "When was Blanche Bates born?",
+   "answer": "August 25, 1873",
+   "fact": [
+    "Blanche Bates",
+    "born_on",
+    "August 25, 1873"
+   ],
+   "batch": 4,
+   "closed_book": "August 25, 1873",
+   "known": true
+  },
+  {
+   "row": 2335,
+   "kind": "pred",
+   "question": "Where was Richard Eichberg born?",
+   "answer": "Berlin, Germany",
+   "fact": [
+    "Richard Eichberg",
+    "born_in",
+    "Berlin, Germany"
+   ],
+   "batch": 1,
+   "closed_book": "Berlin, Germany",
+   "known": true
+  },
+  {
+   "row": 1368,
+   "kind": "pred",
+   "question": "When was Gonzalo Mart\u00ednez Ortega born?",
+   "answer": "27 April 1934",
+   "fact": [
+    "Gonzalo Mart\u00ednez Ortega",
+    "born_on",
+    "27 April 1934"
+   ],
+   "batch": 2,
+   "closed_book": "30 November 1975",
+   "known": false
+  },
+  {
+   "row": 1574,
+   "kind": "pred",
+   "question": "Who directed The Nice Guys?",
+   "answer": "Shane Black",
+   "fact": [
+    "The Nice Guys",
+    "directed_by",
+    "Shane Black"
+   ],
+   "batch": 0,
+   "closed_book": "Shane Black",
+   "known": true
+  },
+  {
+   "row": 2047,
+   "kind": "pred",
+   "question": "Who did Ismail I marry?",
+   "answer": "Tajlu Khanum",
+   "fact": [
+    "Tajlu Khanum",
+    "spouse",
+    "Ismail I"
+   ],
+   "batch": 6,
+   "closed_book": "Tajlu Khanum",
+   "known": true
+  },
+  {
+   "row": 1325,
+   "kind": "pred",
+   "question": "When was Liam Lynch born?",
+   "answer": "September 5, 1970",
+   "fact": [
+    "Liam Lynch",
+    "born_on",
+    "September 5, 1970"
+   ],
+   "batch": 4,
+   "closed_book": "9 November 1893",
+   "known": false
+  },
+  {
+   "row": 818,
+   "kind": "pred",
+   "question": "When was Nightwatching released?",
+   "answer": "2007",
+   "fact": [
+    "Nightwatching",
+    "release_year",
+    "2007"
+   ],
+   "batch": 0,
+   "closed_book": "2007",
+   "known": true
+  },
+  {
+   "row": 1369,
+   "kind": "pred",
+   "question": "Where was Carlo Giuliani born?",
+   "answer": "Rome",
+   "fact": [
+    "Carlo Giuliani",
+    "born_in",
+    "Rome"
+   ],
+   "batch": 3,
+   "closed_book": "Genoa, Italy",
+   "known": false
+  },
+  {
+   "row": 1058,
+   "kind": "pred",
+   "question": "When was Perry Bhandal born?",
+   "answer": "12 January 1968",
+   "fact": [
+    "Perry Bhandal",
+    "born_on",
+    "12 January 1968"
+   ],
+   "batch": 7,
+   "closed_book": "Unknown",
+   "known": false
+  },
+  {
+   "row": 625,
+   "kind": "pred",
+   "question": "Who was John Lyon, 7th Lord Glamis's father?",
+   "answer": "John Lyon, 6th Lord Glamis",
+   "fact": [
+    "John Lyon, 7th Lord Glamis",
+    "child_of",
+    "John Lyon, 6th Lord Glamis"
+   ],
+   "batch": 0,
+   "closed_book": "John Lyon, 6th Lord Glamis",
+   "known": true
+  },
+  {
+   "row": 2108,
+   "kind": "pred",
+   "question": "Who directed Destruction Force?",
+   "answer": "Stelvio Massi",
+   "fact": [
+    "Destruction Force",
+    "directed_by",
+    "Stelvio Massi"
+   ],
+   "batch": 0,
+   "closed_book": "Stelvio Massi",
+   "known": true
+  },
+  {
+   "row": 2329,
+   "kind": "pred",
+   "question": "Who stars in Return of the Jedi?",
+   "answer": "Warwick Davis",
+   "fact": [
+    "Warwick Davis",
+    "acted_in",
+    "Return of the Jedi"
+   ],
+   "batch": 3,
+   "closed_book": "Mark Hamill, Harrison Ford, Carrie Fisher",
+   "known": false
+  },
+  {
+   "row": 495,
+   "kind": "pred",
+   "question": "Which films did Claude Sautet direct?",
+   "answer": "C\u00e9sar and Rosalie",
+   "fact": [
+    "C\u00e9sar and Rosalie",
+    "directed_by",
+    "Claude Sautet"
+   ],
+   "batch": 1,
+   "closed_book": "The Things of Life, C\u00e9sar and Rosalie, Vincent Fran\u00e7ois Paul and the Others, A Heart in Winter, Nelly and Monsieur Arnaud",
+   "known": true
+  },
+  {
+   "row": 1913,
+   "kind": "pred",
+   "question": "What is Maxwell Shane's nationality?",
+   "answer": "American",
+   "fact": [
+    "Maxwell Shane",
+    "nationality",
+    "American"
+   ],
+   "batch": 3,
+   "closed_book": "American",
+   "known": true
+  },
+  {
+   "row": 1677,
+   "kind": "pred",
+   "question": "Who directed Our Emden?",
+   "answer": "Louis Ralph",
+   "fact": [
+    "Our Emden",
+    "directed_by",
+    "Louis Ralph"
+   ],
+   "batch": 4,
+   "closed_book": "Louis Ralph",
+   "known": true
+  },
+  {
+   "row": 2331,
+   "kind": "pred",
+   "question": "When was Christopher Addison, 1st Viscount Addison, born?",
+   "answer": "19 June 1869",
+   "fact": [
+    "Christopher Addison, 1st Viscount Addison",
+    "born_on",
+    "19 June 1869"
+   ],
+   "batch": 2,
+   "closed_book": "1869",
+   "known": false
+  },
+  {
+   "row": 871,
+   "kind": "pred",
+   "question": "When was Deep Blue Sea released?",
+   "answer": "1999",
+   "fact": [
+    "Deep Blue Sea",
+    "release_year",
+    "1999"
+   ],
+   "batch": 5,
+   "closed_book": "July 28, 1999",
+   "known": true
+  },
+  {
+   "row": 1150,
+   "kind": "pred",
+   "question": "Where was Edward Sloman born?",
+   "answer": "London",
+   "fact": [
+    "Edward Sloman",
+    "born_in",
+    "London"
+   ],
+   "batch": 4,
+   "closed_book": "London, England",
+   "known": true
+  },
+  {
+   "row": 1755,
+   "kind": "pred",
+   "question": "When was Augustus, Duke of Saxe-Weissenfels born?",
+   "answer": "13 August 1614",
+   "fact": [
+    "Augustus, Duke of Saxe-Weissenfels",
+    "born_on",
+    "13 August 1614"
+   ],
+   "batch": 0,
+   "closed_book": "13 August 1614",
+   "known": true
+  },
+  {
+   "row": 914,
+   "kind": "pred",
+   "question": "Who was John Tyndall's spouse?",
+   "answer": "Louisa Charlotte Tyndall",
+   "fact": [
+    "Louisa Charlotte Tyndall",
+    "spouse_of",
+    "John Tyndall"
+   ],
+   "batch": 2,
+   "closed_book": "Louisa Charlotte Hamilton",
+   "known": true
+  },
+  {
+   "row": 994,
+   "kind": "pred",
+   "question": "When was Princess Maria Immaculata of Bourbon-Two Sicilies born?",
+   "answer": "14 April 1844",
+   "fact": [
+    "Princess Maria Immaculata of Bourbon-Two Sicilies",
+    "born_on",
+    "14 April 1844"
+   ],
+   "batch": 4,
+   "closed_book": "April 30, 1874",
+   "known": false
+  },
+  {
+   "row": 2198,
+   "kind": "pred",
+   "question": "Where was Bjarne Henning-Jensen born?",
+   "answer": "Copenhagen",
+   "fact": [
+    "Bjarne Henning-Jensen",
+    "born_in",
+    "Copenhagen"
+   ],
+   "batch": 2,
+   "closed_book": "Copenhagen, Denmark",
+   "known": true
+  },
+  {
+   "row": 1274,
+   "kind": "pred",
+   "question": "Where was Jimmy Santiago Baca born?",
+   "answer": "Santa Fe, New Mexico",
+   "fact": [
+    "Jimmy Santiago Baca",
+    "born_in",
+    "Santa Fe, New Mexico"
+   ],
+   "batch": 0,
+   "closed_book": "Santa Fe, New Mexico",
+   "known": true
+  },
+  {
+   "row": 1621,
+   "kind": "pred",
+   "question": "Where was Edward Sloman born?",
+   "answer": "London",
+   "fact": [
+    "Edward Sloman",
+    "born_in",
+    "London"
+   ],
+   "batch": 2,
+   "closed_book": "London, England",
+   "known": true
+  },
+  {
+   "row": 764,
+   "kind": "pred",
+   "question": "What is Per Wind's occupation?",
+   "answer": "professional football player",
+   "fact": [
+    "Per Wind",
+    "occupation",
+    "professional football player"
+   ],
+   "batch": 1,
+   "closed_book": "Musician and drummer",
+   "known": false
+  },
+  {
+   "row": 168,
+   "kind": "pred",
+   "question": "What is the birthplace of Swapan Saha?",
+   "answer": "Ajmer, Rajasthan, India",
+   "fact": [
+    "Swapan Saha",
+    "born_in",
+    "Ajmer, Rajasthan, India"
+   ],
+   "batch": 0,
+   "closed_book": "Kolkata",
+   "known": false
+  },
+  {
+   "row": 727,
+   "kind": "pred",
+   "question": "When was Bjarne Henning-Jensen born?",
+   "answer": "6 October 1908",
+   "fact": [
+    "Bjarne Henning-Jensen",
+    "born_on",
+    "6 October 1908"
+   ],
+   "batch": 2,
+   "closed_book": "October 6, 1908",
+   "known": true
+  },
+  {
+   "row": 1733,
+   "kind": "pred",
+   "question": "What is Inka Pirqa?",
+   "answer": "mountain",
+   "fact": [
+    "Inka Pirqa",
+    "is_a",
+    "mountain"
+   ],
+   "batch": 5,
+   "closed_book": "An Inca archaeological site in Peru",
+   "known": false
+  },
+  {
+   "row": 243,
+   "kind": "pred",
+   "question": "When was Victor Amadeus, Prince of Anhalt-Bernburg born?",
+   "answer": "6 October 1634",
+   "fact": [
+    "Victor Amadeus, Prince of Anhalt-Bernburg",
+    "born_on",
+    "6 October 1634"
+   ],
+   "batch": 0,
+   "closed_book": "3 September 1634",
+   "known": false
+  },
+  {
+   "row": 2227,
+   "kind": "pred",
+   "question": "Where was William Keighley born?",
+   "answer": "Philadelphia, Pennsylvania",
+   "fact": [
+    "William Keighley",
+    "born_in",
+    "Philadelphia, Pennsylvania"
+   ],
+   "batch": 4,
+   "closed_book": "Philadelphia, Pennsylvania",
+   "known": true
+  },
+  {
+   "row": 2187,
+   "kind": "pred",
+   "question": "When was Michael Curtiz born?",
+   "answer": "December 24, 1886",
+   "fact": [
+    "Michael Curtiz",
+    "born_on",
+    "December 24, 1886"
+   ],
+   "batch": 4,
+   "closed_book": "December 24, 1886",
+   "known": true
+  },
+  {
+   "row": 2186,
+   "kind": "pred",
+   "question": "What genre is The Room?",
+   "answer": "romantic drama",
+   "fact": [
+    "The Room",
+    "genre",
+    "romantic drama"
+   ],
+   "batch": 5,
+   "closed_book": "Drama",
+   "known": false
+  },
+  {
+   "row": 734,
+   "kind": "pred",
+   "question": "When was Alejandra Guzm\u00e1n born?",
+   "answer": "February 9, 1968",
+   "fact": [
+    "Alejandra Guzm\u00e1n",
+    "born_on",
+    "February 9, 1968"
+   ],
+   "batch": 1,
+   "closed_book": "February 9, 1968",
+   "known": true
+  },
+  {
+   "row": 1756,
+   "kind": "pred",
+   "question": "When was Georges M\u00e9li\u00e8s born?",
+   "answer": "8 December 1861",
+   "fact": [
+    "Georges M\u00e9li\u00e8s",
+    "born_on",
+    "8 December 1861"
+   ],
+   "batch": 5,
+   "closed_book": "December 8, 1861",
+   "known": true
+  },
+  {
+   "row": 517,
+   "kind": "pred",
+   "question": "Who directed Sarah Prefers to Run?",
+   "answer": "Chlo\u00e9 Robichaud",
+   "fact": [
+    "Sarah Prefers to Run",
+    "directed_by",
+    "Chlo\u00e9 Robichaud"
+   ],
+   "batch": 0,
+   "closed_book": "Chlo\u00e9 Robichaud",
+   "known": true
+  },
+  {
+   "row": 46,
+   "kind": "pred",
+   "question": "When was Harry Revier born?",
+   "answer": "16 March 1890",
+   "fact": [
+    "Harry Revier",
+    "born_on",
+    "16 March 1890"
+   ],
+   "batch": 2,
+   "closed_book": "March 16, 1889",
+   "known": false
+  },
+  {
+   "row": 610,
+   "kind": "pred",
+   "question": "Where was Jos\u00e9 Luis Cuerda born?",
+   "answer": "Albacete, Castile-La Mancha",
+   "fact": [
+    "Jos\u00e9 Luis Cuerda",
+    "born_in",
+    "Albacete, Castile-La Mancha"
+   ],
+   "batch": 0,
+   "closed_book": "Albacete, Spain",
+   "known": true
+  },
+  {
+   "row": 1436,
+   "kind": "pred",
+   "question": "What is the nationality of Georges M\u00e9li\u00e8s?",
+   "answer": "French",
+   "fact": [
+    "Georges M\u00e9li\u00e8s",
+    "has_nationality",
+    "French"
+   ],
+   "batch": 5,
+   "closed_book": "French",
+   "known": true
+  },
+  {
+   "row": 1610,
+   "kind": "pred",
+   "question": "When was Pedro Lazaga born?",
+   "answer": "3 October 1918",
+   "fact": [
+    "Pedro Lazaga",
+    "born_on",
+    "3 October 1918"
+   ],
+   "batch": 0,
+   "closed_book": "3 October 1918",
+   "known": true
+  },
+  {
+   "row": 439,
+   "kind": "pred",
+   "question": "When did Charles Mingus die?",
+   "answer": "January 5, 1979",
+   "fact": [
+    "Charles Mingus",
+    "died_on",
+    "January 5, 1979"
+   ],
+   "batch": 5,
+   "closed_book": "January 5, 1979",
+   "known": true
+  },
+  {
+   "row": 798,
+   "kind": "pred",
+   "question": "Where was Chuck Berry born?",
+   "answer": "St. Louis, Missouri",
+   "fact": [
+    "Chuck Berry",
+    "born_in",
+    "St. Louis, Missouri"
+   ],
+   "batch": 2,
+   "closed_book": "St. Louis, Missouri",
+   "known": true
+  },
+  {
+   "row": 361,
+   "kind": "pred",
+   "question": "Who directed The Man Without a Country?",
+   "answer": "Ernest C. Warde",
+   "fact": [
+    "The Man Without a Country",
+    "directed_by",
+    "Ernest C. Warde"
+   ],
+   "batch": 6,
+   "closed_book": "Crane Wilbur",
+   "known": false
+  },
+  {
+   "row": 1402,
+   "kind": "pred",
+   "question": "Which films did Sanal Kumar Sasidharan direct?",
+   "answer": "S Durga",
+   "fact": [
+    "S Durga",
+    "directed_by",
+    "Sanal Kumar Sasidharan"
+   ],
+   "batch": 0,
+   "closed_book": "Oraalppokkam, Ozhivudivasathe Kali, Sexy Durga/S Durga, Unmadiyude Maranam, Kayattam",
+   "known": false
+  },
+  {
+   "row": 884,
+   "kind": "pred",
+   "question": "Where was Sergio Gobbi born?",
+   "answer": "Milan, Italy",
+   "fact": [
+    "Sergio Gobbi",
+    "born_in",
+    "Milan, Italy"
+   ],
+   "batch": 2,
+   "closed_book": "Milan, Italy",
+   "known": true
+  },
+  {
+   "row": 131,
+   "kind": "pred",
+   "question": "What is the nationality of Josh Stolberg?",
+   "answer": "American",
+   "fact": [
+    "Josh Stolberg",
+    "has_nationality",
+    "American"
+   ],
+   "batch": 1,
+   "closed_book": "American",
+   "known": true
+  },
+  {
+   "row": 199,
+   "kind": "pred",
+   "question": "When was Sergio Leone born?",
+   "answer": "January 3, 1929",
+   "fact": [
+    "Sergio Leone",
+    "born_on",
+    "January 3, 1929"
+   ],
+   "batch": 2,
+   "closed_book": "January 3, 1929",
+   "known": true
+  },
+  {
+   "row": 2202,
+   "kind": "pred",
+   "question": "Where was Carly Rae Jepsen born?",
+   "answer": "Mission, British Columbia",
+   "fact": [
+    "Carly Rae Jepsen",
+    "born_in",
+    "Mission, British Columbia"
+   ],
+   "batch": 4,
+   "closed_book": "Mission, British Columbia",
+   "known": true
+  },
+  {
+   "row": 2175,
+   "kind": "pred",
+   "question": "Where was Vladim\u00edr Mich\u00e1lek born?",
+   "answer": "Mlad\u00e1 Boleslav",
+   "fact": [
+    "Vladim\u00edr Mich\u00e1lek",
+    "born_in",
+    "Mlad\u00e1 Boleslav"
+   ],
+   "batch": 0,
+   "closed_book": "Mlad\u00e1 Boleslav",
+   "known": true
+  },
+  {
+   "row": 106,
+   "kind": "pred",
+   "question": "When was Don Medford born?",
+   "answer": "November 26, 1917",
+   "fact": [
+    "Don Medford",
+    "born_on",
+    "November 26, 1917"
+   ],
+   "batch": 2,
+   "closed_book": "November 26, 1917",
+   "known": true
+  },
+  {
+   "row": 1131,
+   "kind": "pred",
+   "question": "Where was William Clemens born?",
+   "answer": "Saginaw, Michigan",
+   "fact": [
+    "William Clemens",
+    "born_in",
+    "Saginaw, Michigan"
+   ],
+   "batch": 6,
+   "closed_book": "New York City",
+   "known": false
+  },
+  {
+   "row": 1266,
+   "kind": "pred",
+   "question": "When was Sir Walter Acton, 2nd Baronet born?",
+   "answer": "c. 1621",
+   "fact": [
+    "Sir Walter Acton, 2nd Baronet",
+    "born_in_year",
+    "c. 1621"
+   ],
+   "batch": 0,
+   "closed_book": "1621",
+   "known": true
+  },
+  {
+   "row": 1069,
+   "kind": "pred",
+   "question": "When was Louis Ralph born?",
+   "answer": "17 August 1878",
+   "fact": [
+    "Louis Ralph",
+    "born_on",
+    "17 August 1878"
+   ],
+   "batch": 4,
+   "closed_book": "1877",
+   "known": false
+  },
+  {
+   "row": 2330,
+   "kind": "pred",
+   "question": "What is the nationality of Walter West?",
+   "answer": "English",
+   "fact": [
+    "Walter West",
+    "has_nationality",
+    "English"
+   ],
+   "batch": 2,
+   "closed_book": "Unknown",
+   "known": false
+  },
+  {
+   "row": 156,
+   "kind": "pred",
+   "question": "When was Sam Newfield born?",
+   "answer": "December 6, 1899",
+   "fact": [
+    "Sam Newfield",
+    "born_on",
+    "December 6, 1899"
+   ],
+   "batch": 5,
+   "closed_book": "July 6, 1899",
+   "known": false
+  },
+  {
+   "row": 64,
+   "kind": "pred",
+   "question": "Where was David Elliot born?",
+   "answer": "Glasgow",
+   "fact": [
+    "David Elliot",
+    "born_in",
+    "Glasgow"
+   ],
+   "batch": 7,
+   "closed_book": "Glasgow, Scotland",
+   "known": true
+  },
+  {
+   "row": 2089,
+   "kind": "pred",
+   "question": "When was Ken G. Hall born?",
+   "answer": "22 February 1901",
+   "fact": [
+    "Ken G. Hall",
+    "born_on",
+    "22 February 1901"
+   ],
+   "batch": 7,
+   "closed_book": "22 February 1901",
+   "known": true
+  },
+  {
+   "row": 1483,
+   "kind": "pred",
+   "question": "Who created the work titled Dancing in the Rain?",
+   "answer": "Bo\u0161tjan Hladnik",
+   "fact": [
+    "Dancing in the Rain",
+    "directed_by",
+    "Bo\u0161tjan Hladnik"
+   ],
+   "batch": 4,
+   "closed_book": "Leonid Afremov",
+   "known": false
+  },
+  {
+   "row": 1392,
+   "kind": "pred",
+   "question": "When was Penang Free School founded?",
+   "answer": "1816",
+   "fact": [
+    "Penang Free School",
+    "founded_in_year",
+    "1816"
+   ],
+   "batch": 1,
+   "closed_book": "1816",
+   "known": true
+  },
+  {
+   "row": 2323,
+   "kind": "pred",
+   "question": "When was Robert F. Boyle born?",
+   "answer": "October 10, 1909",
+   "fact": [
+    "Robert F. Boyle",
+    "born_on",
+    "October 10, 1909"
+   ],
+   "batch": 1,
+   "closed_book": "October 10, 1909",
+   "known": true
+  },
+  {
+   "row": 1800,
+   "kind": "pred",
+   "question": "Where was Joshua Marston born?",
+   "answer": "Los Angeles County, California",
+   "fact": [
+    "Joshua Marston",
+    "born_in",
+    "Los Angeles County, California"
+   ],
+   "batch": 5,
+   "closed_book": "Los Angeles, California",
+   "known": true
+  },
+  {
+   "row": 254,
+   "kind": "pred",
+   "question": "What was Elvis Presley's date of birth?",
+   "answer": "January 8, 1935",
+   "fact": [
+    "Elvis Presley",
+    "born_on",
+    "January 8, 1935"
+   ],
+   "batch": 0,
+   "closed_book": "January 8, 1935",
+   "known": true
+  },
+  {
+   "row": 1577,
+   "kind": "pred",
+   "question": "What is Arthur Lubin's occupation?",
+   "answer": "director",
+   "fact": [
+    "Arthur Lubin",
+    "occupation",
+    "director"
+   ],
+   "batch": 1,
+   "closed_book": "Film director and producer",
+   "known": true
+  },
+  {
+   "row": 1843,
+   "kind": "pred",
+   "question": "What is the nationality of Gonzalo Mart\u00ednez Ortega?",
+   "answer": "Mexican",
+   "fact": [
+    "Gonzalo Mart\u00ednez Ortega",
+    "has_nationality",
+    "Mexican"
+   ],
+   "batch": 2,
+   "closed_book": "Mexican",
+   "known": true
+  },
+  {
+   "row": 791,
+   "kind": "pred",
+   "question": "What was Francis Buxton's full name?",
+   "answer": "Francis William Buxton",
+   "fact": [
+    "Francis Buxton",
+    "full_name",
+    "Francis William Buxton"
+   ],
+   "batch": 3,
+   "closed_book": "Francis Buxton",
+   "known": false
+  },
+  {
+   "row": 1378,
+   "kind": "pred",
+   "question": "Where was William C. McGann born?",
+   "answer": "Pittsburgh, Pennsylvania",
+   "fact": [
+    "William C. McGann",
+    "born_in",
+    "Pittsburgh, Pennsylvania"
+   ],
+   "batch": 5,
+   "closed_book": "Pittsburgh, Pennsylvania",
+   "known": true
+  },
+  {
+   "row": 1651,
+   "kind": "pred",
+   "question": "What is Zabou Breitman's occupation?",
+   "answer": "director",
+   "fact": [
+    "Zabou Breitman",
+    "has_occupation",
+    "director"
+   ],
+   "batch": 1,
+   "closed_book": "actress and film director",
+   "known": true
+  },
+  {
+   "row": 49,
+   "kind": "pred",
+   "question": "Who directed Witchboard?",
+   "answer": "Kevin S. Tenney",
+   "fact": [
+    "Kevin S. Tenney",
+    "directed",
+    "Witchboard"
+   ],
+   "batch": 1,
+   "closed_book": "Kevin Tenney",
+   "known": true
+  },
+  {
+   "row": 397,
+   "kind": "pred",
+   "question": "What films did George Lessey direct?",
+   "answer": "The Eagle's Eye",
+   "fact": [
+    "The Eagle's Eye",
+    "directed_by",
+    "George Lessey"
+   ],
+   "batch": 1,
+   "closed_book": "Silent films for Edison, e.g. *The Awakening of Bess*, *A Modern Cinderella*",
+   "known": false
+  },
+  {
+   "row": 1746,
+   "kind": "pred",
+   "question": "When was Bert Jansch born?",
+   "answer": "3 November 1943",
+   "fact": [
+    "Bert Jansch",
+    "born_on",
+    "3 November 1943"
+   ],
+   "batch": 2,
+   "closed_book": "3 November 1943",
+   "known": true
+  },
+  {
+   "row": 2347,
+   "kind": "pred",
+   "question": "When was Norman Taurog born?",
+   "answer": "February 23, 1899",
+   "fact": [
+    "Norman Taurog",
+    "born_on",
+    "February 23, 1899"
+   ],
+   "batch": 6,
+   "closed_book": "February 23, 1899",
+   "known": true
+  },
+  {
+   "row": 1971,
+   "kind": "pred",
+   "question": "When was Christopher Addison, 1st Viscount Addison born?",
+   "answer": "19 June 1869",
+   "fact": [
+    "Christopher Addison, 1st Viscount Addison",
+    "born_on",
+    "19 June 1869"
+   ],
+   "batch": 1,
+   "closed_book": "19 June 1869",
+   "known": true
+  },
+  {
+   "row": 421,
+   "kind": "pred",
+   "question": "When was Istv\u00e1n Szab\u00f3 born?",
+   "answer": "18 February 1938",
+   "fact": [
+    "Istv\u00e1n Szab\u00f3",
+    "born_on",
+    "18 February 1938"
+   ],
+   "batch": 3,
+   "closed_book": "February 18, 1938",
+   "known": true
+  },
+  {
+   "row": 1344,
+   "kind": "pred",
+   "question": "Who were the children of Dulce of Aragon?",
+   "answer": "Berengaria of Portugal",
+   "fact": [
+    "Berengaria of Portugal",
+    "child_of",
+    "Dulce of Aragon"
+   ],
+   "batch": 2,
+   "closed_book": "Afonso II, Sancho II, Teresa, Mafalda, Berengaria, and others.",
+   "known": true
+  },
+  {
+   "row": 1197,
+   "kind": "pred",
+   "question": "What is Karl von Habsburg's nationality?",
+   "answer": "Austrian",
+   "fact": [
+    "Karl von Habsburg",
+    "nationality",
+    "Austrian"
+   ],
+   "batch": 6,
+   "closed_book": "Austrian",
+   "known": true
+  },
+  {
+   "row": 1075,
+   "kind": "pred",
+   "question": "What is Heather Jansch's occupation?",
+   "answer": "sculptor",
+   "fact": [
+    "Heather Jansch",
+    "has_occupation",
+    "sculptor"
+   ],
+   "batch": 2,
+   "closed_book": "Sculptor",
+   "known": true
+  },
+  {
+   "row": 877,
+   "kind": "pred",
+   "question": "What is the birth date of Ingmar Bergman?",
+   "answer": "14 July 1918",
+   "fact": [
+    "Ingmar Bergman",
+    "born_on",
+    "14 July 1918"
+   ],
+   "batch": 4,
+   "closed_book": "14 July 1918",
+   "known": true
+  },
+  {
+   "row": 1599,
+   "kind": "pred",
+   "question": "What is the occupation of Georges M\u00e9li\u00e8s?",
+   "answer": "film director and illusionist",
+   "fact": [
+    "Georges M\u00e9li\u00e8s",
+    "occupation",
+    "film director"
+   ],
+   "batch": 5,
+   "closed_book": "Filmmaker and magician",
+   "known": true
+  },
+  {
+   "row": 1717,
+   "kind": "pred",
+   "question": "When did Marco Ferreri die?",
+   "answer": "9 May 1997",
+   "fact": [
+    "Marco Ferreri",
+    "died_on",
+    "9 May 1997"
+   ],
+   "batch": 7,
+   "closed_book": "1997",
+   "known": false
+  },
+  {
+   "row": 2141,
+   "kind": "pred",
+   "question": "What is the nationality of Nabil Ayouch?",
+   "answer": "French",
+   "fact": [
+    "Nabil Ayouch",
+    "has_nationality",
+    "French"
+   ],
+   "batch": 1,
+   "closed_book": "French and Moroccan",
+   "known": true
+  },
+  {
+   "row": 1321,
+   "kind": "pred",
+   "question": "When was Dancing in the Rain released?",
+   "answer": "1961",
+   "fact": [
+    "Dancing in the Rain",
+    "release_year",
+    "1961"
+   ],
+   "batch": 4,
+   "closed_book": "18 February 2014",
+   "known": false
+  },
+  {
+   "row": 2022,
+   "kind": "pred",
+   "question": "What is the release year of Goopy Gyne Bagha Byne?",
+   "answer": "1969",
+   "fact": [
+    "Goopy Gyne Bagha Byne",
+    "release_year",
+    "1969"
+   ],
+   "batch": 2,
+   "closed_book": "1969",
+   "known": true
+  },
+  {
+   "row": 682,
+   "kind": "pred",
+   "question": "What awards has Laura Neri won?",
+   "answer": "Jimmy Stewart Memorial Crystal Heart Award",
+   "fact": [
+    "Laura Neri",
+    "received_award",
+    "Jimmy Stewart Memorial Crystal Heart Award"
+   ],
+   "batch": 0,
+   "closed_book": "Nastro d'Argento; Venice Film Festival awards",
+   "known": false
+  },
+  {
+   "row": 747,
+   "kind": "pred",
+   "question": "What is Parviz Sayyad's occupation?",
+   "answer": "screenwriter, actor, director",
+   "fact": [
+    "Parviz Sayyad",
+    "has_occupation",
+    "screenwriter"
+   ],
+   "batch": 3,
+   "closed_book": "actor, director, and screenwriter",
+   "known": true
+  },
+  {
+   "row": 2289,
+   "kind": "pred",
+   "question": "Who was Teutberga's father?",
+   "answer": "Boso the Elder",
+   "fact": [
+    "Teutberga",
+    "child_of",
+    "Boso the Elder"
+   ],
+   "batch": 5,
+   "closed_book": "Boso the Elder",
+   "known": true
+  },
+  {
+   "row": 1951,
+   "kind": "pred",
+   "question": "When was Maria Beatrice of Savoy born?",
+   "answer": "6 December 1792",
+   "fact": [
+    "Maria Beatrice of Savoy",
+    "born_on",
+    "6 December 1792"
+   ],
+   "batch": 2,
+   "closed_book": "6 December 1792",
+   "known": true
+  },
+  {
+   "row": 1252,
+   "kind": "pred",
+   "question": "Where was Anna Rajecka born?",
+   "answer": "Warsaw",
+   "fact": [
+    "Anna Rajecka",
+    "born_in",
+    "Warsaw"
+   ],
+   "batch": 3,
+   "closed_book": "Warsaw, Poland",
+   "known": true
+  },
+  {
+   "row": 2291,
+   "kind": "pred",
+   "question": "What films did Kim Ki-young direct?",
+   "answer": "Beasts of Prey",
+   "fact": [
+    "Beasts of Prey",
+    "directed_by",
+    "Kim Ki-young"
+   ],
+   "batch": 6,
+   "closed_book": "The Housemaid, Woman of Fire, Gagman, The Hand",
+   "known": false
+  },
+  {
+   "row": 944,
+   "kind": "pred",
+   "question": "When was Anita Stewart born?",
+   "answer": "February 7, 1895",
+   "fact": [
+    "Anita Stewart",
+    "born_on",
+    "February 7, 1895"
+   ],
+   "batch": 4,
+   "closed_book": "February 7, 1895",
+   "known": true
+  },
+  {
+   "row": 102,
+   "kind": "pred",
+   "question": "Who was Prince Christian of Schaumburg-Lippe married to?",
+   "answer": "Princess Feodora of Denmark",
+   "fact": [
+    "Princess Feodora of Denmark",
+    "spouse",
+    "Prince Christian of Schaumburg-Lippe"
+   ],
+   "batch": 3,
+   "closed_book": "Princess Feodora of Denmark",
+   "known": true
+  },
+  {
+   "row": 1116,
+   "kind": "pred",
+   "question": "Who was Wilhelmine Schr\u00f6der-Devrient married to?",
+   "answer": "Karl Devrient",
+   "fact": [
+    "Karl Devrient",
+    "spouse",
+    "Wilhelmine Schr\u00f6der-Devrient"
+   ],
+   "batch": 3,
+   "closed_book": "Karl Devrient (first husband)",
+   "known": true
+  },
+  {
+   "row": 2207,
+   "kind": "pred",
+   "question": "When was Nick Krause born?",
+   "answer": "April 14, 1992",
+   "fact": [
+    "Nick Krause",
+    "born_on",
+    "April 14, 1992"
+   ],
+   "batch": 1,
+   "closed_book": "April 12, 1992",
+   "known": false
+  },
+  {
+   "row": 2185,
+   "kind": "pred",
+   "question": "When was Bing Crosby born?",
+   "answer": "May 3, 1903",
+   "fact": [
+    "Bing Crosby",
+    "born_on",
+    "May 3, 1903"
+   ],
+   "batch": 1,
+   "closed_book": "May 3, 1903",
+   "known": true
+  },
+  {
+   "row": 1095,
+   "kind": "pred",
+   "question": "When did Princess Elisabeth Anna of Prussia die?",
+   "answer": "28 August 1895",
+   "fact": [
+    "Princess Elisabeth Anna of Prussia",
+    "died_on",
+    "28 August 1895"
+   ],
+   "batch": 0,
+   "closed_book": "28 August 1895",
+   "known": true
+  },
+  {
+   "row": 380,
+   "kind": "pred",
+   "question": "When was Alain Jessua born?",
+   "answer": "16 January 1932",
+   "fact": [
+    "Alain Jessua",
+    "born_on",
+    "16 January 1932"
+   ],
+   "batch": 7,
+   "closed_book": "January 16, 1932",
+   "known": true
+  },
+  {
+   "row": 1487,
+   "kind": "pred",
+   "question": "What is Jason Michael Brescia's nationality?",
+   "answer": "American",
+   "fact": [
+    "Jason Michael Brescia",
+    "has_nationality",
+    "American"
+   ],
+   "batch": 2,
+   "closed_book": "American",
+   "known": true
+  },
+  {
+   "row": 774,
+   "kind": "pred",
+   "question": "What is the birthplace of John Francis Dillon?",
+   "answer": "New York, New York",
+   "fact": [
+    "John Francis Dillon",
+    "born_in",
+    "New York, New York"
+   ],
+   "batch": 2,
+   "closed_book": "New York City",
+   "known": true
+  },
+  {
+   "row": 1885,
+   "kind": "pred",
+   "question": "What films has Christian E. Christiansen directed?",
+   "answer": "Life Hits",
+   "fact": [
+    "Life Hits",
+    "directed_by",
+    "Christian E. Christiansen"
+   ],
+   "batch": 3,
+   "closed_book": "R\u00e5zone, To verdener, ID:A, The Roommate",
+   "known": false
+  },
+  {
+   "row": 1507,
+   "kind": "pred",
+   "question": "Where was Benny Chan born?",
+   "answer": "Hong Kong",
+   "fact": [
+    "Benny Chan",
+    "born_in",
+    "Hong Kong"
+   ],
+   "batch": 4,
+   "closed_book": "Hong Kong",
+   "known": true
+  },
+  {
+   "row": 993,
+   "kind": "pred",
+   "question": "When was Elliot Silverstein born?",
+   "answer": "August 3, 1927",
+   "fact": [
+    "Elliot Silverstein",
+    "born_on",
+    "August 3, 1927"
+   ],
+   "batch": 3,
+   "closed_book": "August 3, 1927",
+   "known": true
+  },
+  {
+   "row": 923,
+   "kind": "pred",
+   "question": "When was Ingmar Bergman born?",
+   "answer": "14 July 1918",
+   "fact": [
+    "Ingmar Bergman",
+    "born_on",
+    "14 July 1918"
+   ],
+   "batch": 1,
+   "closed_book": "July 14, 1918",
+   "known": true
+  },
+  {
+   "row": 2116,
+   "kind": "pred",
+   "question": "Where was Henrik Ruben Genz born?",
+   "answer": "Gram, Denmark",
+   "fact": [
+    "Henrik Ruben Genz",
+    "born_in",
+    "Gram, Denmark"
+   ],
+   "batch": 1,
+   "closed_book": "Gram, Denmark",
+   "known": true
+  },
+  {
+   "row": 1459,
+   "kind": "pred",
+   "question": "Where was Alexander Singer born?",
+   "answer": "New York City, New York",
+   "fact": [
+    "Alexander Singer",
+    "born_in",
+    "New York City, New York"
+   ],
+   "batch": 0,
+   "closed_book": "New York City",
+   "known": true
+  },
+  {
+   "row": 1070,
+   "kind": "pred",
+   "question": "When was Glenn Tryon born?",
+   "answer": "August 2, 1898",
+   "fact": [
+    "Glenn Tryon",
+    "born_on",
+    "August 2, 1898"
+   ],
+   "batch": 2,
+   "closed_book": "August 2, 1898",
+   "known": true
+  },
+  {
+   "row": 737,
+   "kind": "pred",
+   "question": "What is the genre of The Pit and the Pendulum?",
+   "answer": "horror erotic thriller",
+   "fact": [
+    "The Pit and the Pendulum",
+    "genre",
+    "horror erotic thriller"
+   ],
+   "batch": 1,
+   "closed_book": "Gothic horror short story",
+   "known": false
+  },
+  {
+   "row": 217,
+   "kind": "pred",
+   "question": "Where was Borys Lankosz born?",
+   "answer": "Cracow",
+   "fact": [
+    "Borys Lankosz",
+    "born_in",
+    "Cracow"
+   ],
+   "batch": 3,
+   "closed_book": "Krak\u00f3w, Poland",
+   "known": true
+  },
+  {
+   "row": 1803,
+   "kind": "pred",
+   "question": "Who was Abd\u00fclaziz's spouse?",
+   "answer": "Edadil Kad\u0131n",
+   "fact": [
+    "Edadil Kad\u0131n",
+    "spouse_of",
+    "Abd\u00fclaziz"
+   ],
+   "batch": 4,
+   "closed_book": "D\u00fcrrinev Kad\u0131n",
+   "known": false
+  },
+  {
+   "row": 2085,
+   "kind": "pred",
+   "question": "Where was 2 Chainz born?",
+   "answer": "College Park, Georgia",
+   "fact": [
+    "2 Chainz",
+    "born_in",
+    "College Park, Georgia"
+   ],
+   "batch": 0,
+   "closed_book": "College Park, Georgia",
+   "known": true
+  },
+  {
+   "row": 1018,
+   "kind": "pred",
+   "question": "What is Leopoldo Torre Nilsson's occupation?",
+   "answer": "film director, producer, screenwriter",
+   "fact": [
+    "Leopoldo Torre Nilsson",
+    "has_occupation",
+    "film director"
+   ],
+   "batch": 8,
+   "closed_book": "Film director, producer, and screenwriter",
+   "known": true
+  },
+  {
+   "row": 919,
+   "kind": "pred",
+   "question": "Where was William D. MacGillivray born?",
+   "answer": "St. John's, Newfoundland",
+   "fact": [
+    "William D. MacGillivray",
+    "born_in",
+    "St. John's, Newfoundland"
+   ],
+   "batch": 0,
+   "closed_book": "St. John's, Newfoundland",
+   "known": true
+  },
+  {
+   "row": 1628,
+   "kind": "pred",
+   "question": "Where was Karel Lama\u010d born?",
+   "answer": "Prague",
+   "fact": [
+    "Karel Lama\u010d",
+    "born_in",
+    "Prague"
+   ],
+   "batch": 2,
+   "closed_book": "Prague",
+   "known": true
+  },
+  {
+   "row": 2256,
+   "kind": "pred",
+   "question": "What is Mario Bava's nationality?",
+   "answer": "Italian",
+   "fact": [
+    "Mario Bava",
+    "has_nationality",
+    "Italian"
+   ],
+   "batch": 4,
+   "closed_book": "Italian",
+   "known": true
+  },
+  {
+   "row": 885,
+   "kind": "pred",
+   "question": "Where was Micha\u0142 Waszy\u0144ski born?",
+   "answer": "Kowel",
+   "fact": [
+    "Micha\u0142 Waszy\u0144ski",
+    "born_in",
+    "Kowel"
+   ],
+   "batch": 8,
+   "closed_book": "Kovel, Russian Empire (now Ukraine)",
+   "known": true
+  },
+  {
+   "row": 1358,
+   "kind": "pred",
+   "question": "What films did Nunzio Malasomma direct?",
+   "answer": "Woman Without a Past",
+   "fact": [
+    "Woman Without a Past",
+    "directed_by",
+    "Nunzio Malasomma"
+   ],
+   "batch": 1,
+   "closed_book": "The White Devil, The Last of the Mohicans, The Tiger of Malaysia, The Devil's Daughter, The Two Orphans",
+   "known": false
+  },
+  {
+   "row": 604,
+   "kind": "pred",
+   "question": "When was Jason Michael Brescia born?",
+   "answer": "June 19, 1986",
+   "fact": [
+    "Jason Michael Brescia",
+    "born_on",
+    "June 19, 1986"
+   ],
+   "batch": 2,
+   "closed_book": "March 14, 1986",
+   "known": false
+  },
+  {
+   "row": 2021,
+   "kind": "pred",
+   "question": "Where was William Berke born?",
+   "answer": "Milwaukee, Wisconsin",
+   "fact": [
+    "William Berke",
+    "born_in",
+    "Milwaukee, Wisconsin"
+   ],
+   "batch": 5,
+   "closed_book": "New York City",
+   "known": false
+  },
+  {
+   "row": 1559,
+   "kind": "pred",
+   "question": "Who was Louis the Pious's spouse?",
+   "answer": "Ermengarde of Hesbaye",
+   "fact": [
+    "Ermengarde of Hesbaye",
+    "spouse",
+    "Louis the Pious"
+   ],
+   "batch": 3,
+   "closed_book": "Ermengarde of Hesbaye and Judith of Bavaria",
+   "known": true
+  },
+  {
+   "row": 678,
+   "kind": "pred",
+   "question": "What is Henry Talbot's nationality?",
+   "answer": "Argentine",
+   "fact": [
+    "Henry Talbot",
+    "nationality",
+    "Argentine"
+   ],
+   "batch": 3,
+   "closed_book": "British",
+   "known": false
+  },
+  {
+   "row": 1855,
+   "kind": "pred",
+   "question": "Where was Roger Richeb\u00e9 born?",
+   "answer": "Marseille",
+   "fact": [
+    "Roger Richeb\u00e9",
+    "born_in",
+    "Marseille"
+   ],
+   "batch": 6,
+   "closed_book": "Marseille, France",
+   "known": true
+  },
+  {
+   "row": 1352,
+   "kind": "pred",
+   "question": "When was Marco Ferreri born?",
+   "answer": "11 May 1928",
+   "fact": [
+    "Marco Ferreri",
+    "born_on",
+    "11 May 1928"
+   ],
+   "batch": 7,
+   "closed_book": "May 11, 1928",
+   "known": true
+  },
+  {
+   "row": 1683,
+   "kind": "pred",
+   "question": "When was Philipp Albrecht, Duke of W\u00fcrttemberg born?",
+   "answer": "14 November 1893",
+   "fact": [
+    "Philipp Albrecht, Duke of W\u00fcrttemberg",
+    "born_on",
+    "14 November 1893"
+   ],
+   "batch": 0,
+   "closed_book": "November 14, 1893",
+   "known": true
+  },
+  {
+   "row": 16,
+   "kind": "pred",
+   "question": "What was Bruce McCandless II's occupation?",
+   "answer": "NASA astronaut",
+   "fact": [
+    "Bruce McCandless II",
+    "occupation",
+    "NASA astronaut"
+   ],
+   "batch": 2,
+   "closed_book": "NASA astronaut and engineer",
+   "known": true
+  },
+  {
+   "row": 970,
+   "kind": "pred",
+   "question": "When was Marlon Riggs born?",
+   "answer": "February 3, 1957",
+   "fact": [
+    "Marlon Riggs",
+    "born_on",
+    "February 3, 1957"
+   ],
+   "batch": 2,
+   "closed_book": "February 3, 1957",
+   "known": true
+  },
+  {
+   "row": 742,
+   "kind": "pred",
+   "question": "What is the date of birth of Karl von Habsburg?",
+   "answer": "11 January 1961",
+   "fact": [
+    "Karl von Habsburg",
+    "born_on",
+    "11 January 1961"
+   ],
+   "batch": 1,
+   "closed_book": "11 January 1961",
+   "known": true
+  },
+  {
+   "row": 1877,
+   "kind": "pred",
+   "question": "What is the nationality of Pupi Avati?",
+   "answer": "Italian",
+   "fact": [
+    "Pupi Avati",
+    "has_nationality",
+    "Italian"
+   ],
+   "batch": 6,
+   "closed_book": "Italian",
+   "known": true
+  },
+  {
+   "row": 2333,
+   "kind": "pred",
+   "question": "When was Ken G. Hall born?",
+   "answer": "22 February 1901",
+   "fact": [
+    "Ken G. Hall",
+    "born_on",
+    "22 February 1901"
+   ],
+   "batch": 4,
+   "closed_book": "22 February 1901",
+   "known": true
+  },
+  {
+   "row": 549,
+   "kind": "pred",
+   "question": "Where was Henry Edwards born?",
+   "answer": "Weston-super-Mare, Somerset",
+   "fact": [
+    "Henry Edwards",
+    "born_in",
+    "Weston-super-Mare, Somerset"
+   ],
+   "batch": 5,
+   "closed_book": "London, England",
+   "known": false
+  },
+  {
+   "row": 309,
+   "kind": "pred",
+   "question": "Where was Jacques Doillon born?",
+   "answer": "Paris",
+   "fact": [
+    "Jacques Doillon",
+    "born_in",
+    "Paris"
+   ],
+   "batch": 4,
+   "closed_book": "Paris, France",
+   "known": true
+  },
+  {
+   "row": 1674,
+   "kind": "pred",
+   "question": "Where was Archduke Anton of Austria born?",
+   "answer": "Vienna",
+   "fact": [
+    "Archduke Anton of Austria",
+    "born_in",
+    "Vienna"
+   ],
+   "batch": 2,
+   "closed_book": "Vienna, Austria",
+   "known": true
+  },
+  {
+   "row": 1485,
+   "kind": "pred",
+   "question": "When was John G. Adolfi born?",
+   "answer": "February 19, 1888",
+   "fact": [
+    "John G. Adolfi",
+    "born_on",
+    "February 19, 1888"
+   ],
+   "batch": 1,
+   "closed_book": "February 19, 1888",
+   "known": true
+  },
+  {
+   "row": 1839,
+   "kind": "pred",
+   "question": "Who directed \"Taxi zum Klo\"?",
+   "answer": "Frank Ripploh",
+   "fact": [
+    "Taxi zum Klo",
+    "directed_by",
+    "Frank Ripploh"
+   ],
+   "batch": 4,
+   "closed_book": "Frank Ripploh",
+   "known": true
+  },
+  {
+   "row": 732,
+   "kind": "pred",
+   "question": "When did Sergio Leone die?",
+   "answer": "April 30, 1989",
+   "fact": [
+    "Sergio Leone",
+    "died_on",
+    "April 30, 1989"
+   ],
+   "batch": 0,
+   "closed_book": "April 30, 1989",
+   "known": true
+  },
+  {
+   "row": 864,
+   "kind": "pred",
+   "question": "What is the nationality of Francesca Comencini?",
+   "answer": "Italian",
+   "fact": [
+    "Francesca Comencini",
+    "nationality",
+    "Italian"
+   ],
+   "batch": 5,
+   "closed_book": "Italian",
+   "known": true
+  },
+  {
+   "row": 158,
+   "kind": "pred",
+   "question": "When was Charles Crichton born?",
+   "answer": "6 August 1910",
+   "fact": [
+    "Charles Crichton",
+    "born_on",
+    "6 August 1910"
+   ],
+   "batch": 2,
+   "closed_book": "6 August 1910",
+   "known": true
+  },
+  {
+   "row": 2255,
+   "kind": "pred",
+   "question": "Where was Claude Pinoteau born?",
+   "answer": "Boulogne-Billancourt, Hauts de Seine, \u00cele-de-France, France",
+   "fact": [
+    "Claude Pinoteau",
+    "born_in",
+    "Boulogne-Billancourt, Hauts de Seine, \u00cele-de-France, France"
+   ],
+   "batch": 8,
+   "closed_book": "Boulogne-Billancourt, France",
+   "known": true
+  },
+  {
+   "row": 817,
+   "kind": "pred",
+   "question": "What was Ameena Begum's occupation?",
+   "answer": "politician",
+   "fact": [
+    "Ameena Begum",
+    "occupation",
+    "politician"
+   ],
+   "batch": 2,
+   "closed_book": "Homemaker",
+   "known": false
+  },
+  {
+   "row": 461,
+   "kind": "pred",
+   "question": "What is the birthplace of Philipp Albrecht, Duke of W\u00fcrttemberg?",
+   "answer": "Stuttgart",
+   "fact": [
+    "Philipp Albrecht, Duke of W\u00fcrttemberg",
+    "born_in",
+    "Stuttgart"
+   ],
+   "batch": 0,
+   "closed_book": "Stuttgart",
+   "known": true
+  },
+  {
+   "row": 1027,
+   "kind": "pred",
+   "question": "Who was Jocelyn Lovell married to?",
+   "answer": "Sylvia Burka",
+   "fact": [
+    "Sylvia Burka",
+    "spouse_of",
+    "Jocelyn Lovell"
+   ],
+   "batch": 2,
+   "closed_book": "Sylvia Burka",
+   "known": true
+  },
+  {
+   "row": 346,
+   "kind": "pred",
+   "question": "Where was William Clemens born?",
+   "answer": "Saginaw, Michigan",
+   "fact": [
+    "William Clemens",
+    "born_in",
+    "Saginaw, Michigan"
+   ],
+   "batch": 3,
+   "closed_book": "New York City",
+   "known": false
+  },
+  {
+   "row": 1886,
+   "kind": "pred",
+   "question": "What is the birth date of Matthias Drawe?",
+   "answer": "4 February 1963",
+   "fact": [
+    "Matthias Drawe",
+    "born_on",
+    "4 February 1963"
+   ],
+   "batch": 1,
+   "closed_book": "17 March 1963",
+   "known": false
+  },
+  {
+   "row": 2299,
+   "kind": "pred",
+   "question": "When did Isa bin Salman Al Khalifa die?",
+   "answer": "6 March 1999",
+   "fact": [
+    "Isa bin Salman Al Khalifa",
+    "died_on",
+    "6 March 1999"
+   ],
+   "batch": 0,
+   "closed_book": "6 March 1999",
+   "known": true
+  },
+  {
+   "row": 293,
+   "kind": "pred",
+   "question": "Where was Albert Parker born?",
+   "answer": "New York City, USA",
+   "fact": [
+    "Albert Parker",
+    "born_in",
+    "New York City, USA"
+   ],
+   "batch": 3,
+   "closed_book": "New York City",
+   "known": true
+  },
+  {
+   "row": 1085,
+   "kind": "pred",
+   "question": "What was Rufus Jones's occupation?",
+   "answer": "writer and actor",
+   "fact": [
+    "Rufus Jones",
+    "occupation",
+    "writer"
+   ],
+   "batch": 3,
+   "closed_book": "Quaker minister and writer",
+   "known": false
+  },
+  {
+   "row": 1248,
+   "kind": "pred",
+   "question": "When did Christian II, Prince of Anhalt-Bernburg die?",
+   "answer": "22 September 1656",
+   "fact": [
+    "Christian II, Prince of Anhalt-Bernburg",
+    "died_on",
+    "22 September 1656"
+   ],
+   "batch": 3,
+   "closed_book": "22 September 1656",
+   "known": true
+  },
+  {
+   "row": 1798,
+   "kind": "pred",
+   "question": "Where was Gus Meins born?",
+   "answer": "Frankfurt, Germany",
+   "fact": [
+    "Gus Meins",
+    "born_in",
+    "Frankfurt, Germany"
+   ],
+   "batch": 2,
+   "closed_book": "Frankfurt, Germany",
+   "known": true
+  },
+  {
+   "row": 1461,
+   "kind": "pred",
+   "question": "Where was Raffaello Matarazzo born?",
+   "answer": "Rome",
+   "fact": [
+    "Raffaello Matarazzo",
+    "born_in",
+    "Rome"
+   ],
+   "batch": 6,
+   "closed_book": "Rome, Italy",
+   "known": true
+  },
+  {
+   "row": 302,
+   "kind": "pred",
+   "question": "What films has Scott Shaw directed?",
+   "answer": "Killer: Dead or Alive",
+   "fact": [
+    "Killer: Dead or Alive",
+    "directed_by",
+    "Scott Shaw"
+   ],
+   "batch": 0,
+   "closed_book": "The Roller Blade Seven series, Shogun Cop, Hitman City, Samurai Vampire Bikers from Hell",
+   "known": false
+  },
+  {
+   "row": 2218,
+   "kind": "pred",
+   "question": "Where was Wallace Fox born?",
+   "answer": "Purcell, Oklahoma",
+   "fact": [
+    "Wallace Fox",
+    "born_in",
+    "Purcell, Oklahoma"
+   ],
+   "batch": 2,
+   "closed_book": "Purcell, Oklahoma",
+   "known": true
+  },
+  {
+   "row": 144,
+   "kind": "pred",
+   "question": "What is the nationality of Lasse Hallstr\u00f6m?",
+   "answer": "Swedish",
+   "fact": [
+    "Lasse Hallstr\u00f6m",
+    "has_nationality",
+    "Swedish"
+   ],
+   "batch": 4,
+   "closed_book": "Swedish",
+   "known": true
+  },
+  {
+   "row": 1423,
+   "kind": "pred",
+   "question": "When was Vasili Pichul born?",
+   "answer": "15 June 1961",
+   "fact": [
+    "Vasili Pichul",
+    "born_on",
+    "15 June 1961"
+   ],
+   "batch": 2,
+   "closed_book": "28 June 1961",
+   "known": false
+  },
+  {
+   "row": 751,
+   "kind": "pred",
+   "question": "When was W. Bruce Cameron born?",
+   "answer": "February 2, 1960",
+   "fact": [
+    "W. Bruce Cameron",
+    "born_on",
+    "February 2, 1960"
+   ],
+   "batch": 4,
+   "closed_book": "1960",
+   "known": false
+  },
+  {
+   "row": 1505,
+   "kind": "pred",
+   "question": "What is the birth date of Natalie Bible'?",
+   "answer": "November 9, 1983",
+   "fact": [
+    "Natalie Bible'",
+    "born_on",
+    "November 9, 1983"
+   ],
+   "batch": 4,
+   "closed_book": "November 9, 1984",
+   "known": false
+  },
+  {
+   "row": 769,
+   "kind": "pred",
+   "question": "What is the birth date of Josh Stolberg?",
+   "answer": "March 7, 1971",
+   "fact": [
+    "Josh Stolberg",
+    "born_on",
+    "March 7, 1971"
+   ],
+   "batch": 1,
+   "closed_book": "March 19, 1973",
+   "known": false
+  },
+  {
+   "row": 2060,
+   "kind": "pred",
+   "question": "Where is Penang Free School located?",
+   "answer": "Green Lane, George Town, Penang, Malaysia",
+   "fact": [
+    "Penang Free School",
+    "located_in",
+    "Green Lane, George Town, Penang, Malaysia"
+   ],
+   "batch": 1,
+   "closed_book": "George Town, Penang, Malaysia",
+   "known": false
+  },
+  {
+   "row": 185,
+   "kind": "pred",
+   "question": "When was Bruce Robinson born?",
+   "answer": "2 May 1946",
+   "fact": [
+    "Bruce Robinson",
+    "born_on",
+    "2 May 1946"
+   ],
+   "batch": 5,
+   "closed_book": "February 2, 1946",
+   "known": false
+  },
+  {
+   "row": 723,
+   "kind": "pred",
+   "question": "Where was Helmut K\u00e4utner born?",
+   "answer": "D\u00fcsseldorf, Germany",
+   "fact": [
+    "Helmut K\u00e4utner",
+    "born_in",
+    "D\u00fcsseldorf, Germany"
+   ],
+   "batch": 0,
+   "closed_book": "D\u00fcsseldorf, Germany",
+   "known": true
+  },
+  {
+   "row": 1345,
+   "kind": "pred",
+   "question": "Where was Jerome Storm born?",
+   "answer": "Denver, Colorado",
+   "fact": [
+    "Jerome Storm",
+    "born_in",
+    "Denver, Colorado"
+   ],
+   "batch": 7,
+   "closed_book": "Denver, Colorado",
+   "known": true
+  },
+  {
+   "row": 1646,
+   "kind": "pred",
+   "question": "When was Walter West born?",
+   "answer": "9 November 1885",
+   "fact": [
+    "Walter West",
+    "born_on",
+    "9 November 1885"
+   ],
+   "batch": 2,
+   "closed_book": "29 November 1885",
+   "known": false
+  },
+  {
+   "row": 130,
+   "kind": "pred",
+   "question": "What is Marlon Riggs's occupation?",
+   "answer": "gay rights activist, educator, filmmaker, poet",
+   "fact": [
+    "Marlon Riggs",
+    "occupation",
+    "gay rights activist"
+   ],
+   "batch": 2,
+   "closed_book": "Filmmaker, poet, and educator",
+   "known": true
+  },
+  {
+   "row": 311,
+   "kind": "pred",
+   "question": "Where was Henry Edwards born?",
+   "answer": "Weston-super-Mare, Somerset",
+   "fact": [
+    "Henry Edwards",
+    "born_in",
+    "Weston-super-Mare, Somerset"
+   ],
+   "batch": 4,
+   "closed_book": "London, England",
+   "known": false
+  },
+  {
+   "row": 229,
+   "kind": "pred",
+   "question": "When was Piero Schivazappa born?",
+   "answer": "14 April 1935",
+   "fact": [
+    "Piero Schivazappa",
+    "born_on",
+    "14 April 1935"
+   ],
+   "batch": 0,
+   "closed_book": "August 3, 1935",
+   "known": false
+  },
+  {
+   "row": 1008,
+   "kind": "pred",
+   "question": "Where was Denys Desjardins born?",
+   "answer": "Montreal, Quebec",
+   "fact": [
+    "Denys Desjardins",
+    "born_in",
+    "Montreal, Quebec"
+   ],
+   "batch": 2,
+   "closed_book": "Montreal, Quebec, Canada",
+   "known": true
+  },
+  {
+   "row": 1848,
+   "kind": "pred",
+   "question": "What is the release year of the film Palo Alto?",
+   "answer": "2013",
+   "fact": [
+    "Palo Alto",
+    "release_year",
+    "2013"
+   ],
+   "batch": 1,
+   "closed_book": "2013",
+   "known": true
+  },
+  {
+   "row": 844,
+   "kind": "pred",
+   "question": "What is G\u00e9rard Oury's nationality?",
+   "answer": "French",
+   "fact": [
+    "G\u00e9rard Oury",
+    "has_nationality",
+    "French"
+   ],
+   "batch": 5,
+   "closed_book": "French",
+   "known": true
+  },
+  {
+   "row": 1893,
+   "kind": "pred",
+   "question": "Where was Frank Launder born?",
+   "answer": "Hitchin, Hertfordshire, England",
+   "fact": [
+    "Frank Launder",
+    "born_in",
+    "Hitchin, Hertfordshire, England"
+   ],
+   "batch": 5,
+   "closed_book": "Bletchley, Buckinghamshire, England",
+   "known": false
+  },
+  {
+   "row": 1884,
+   "kind": "pred",
+   "question": "Where was Louis Ralph born?",
+   "answer": "Graz, Styria, Austria-Hungary (now Austria)",
+   "fact": [
+    "Louis Ralph",
+    "born_in",
+    "Graz, Styria, Austria-Hungary (now Austria)"
+   ],
+   "batch": 5,
+   "closed_book": "Melbourne, Australia",
+   "known": false
+  },
+  {
+   "row": 1698,
+   "kind": "pred",
+   "question": "When was Tim Burstall born?",
+   "answer": "20 April 1927",
+   "fact": [
+    "Tim Burstall",
+    "born_on",
+    "20 April 1927"
+   ],
+   "batch": 4,
+   "closed_book": "1 April 1929",
+   "known": false
+  },
+  {
+   "row": 29,
+   "kind": "pred",
+   "question": "What is the birth date of John Francis Dillon?",
+   "answer": "July 13, 1884",
+   "fact": [
+    "John Francis Dillon",
+    "born_on",
+    "July 13, 1884"
+   ],
+   "batch": 2,
+   "closed_book": "July 13, 1884",
+   "known": true
+  },
+  {
+   "row": 1023,
+   "kind": "pred",
+   "question": "When was Gheorghe Vitanidis born?",
+   "answer": "1 October 1929",
+   "fact": [
+    "Gheorghe Vitanidis",
+    "born_on",
+    "1 October 1929"
+   ],
+   "batch": 5,
+   "closed_book": "October 1, 1929",
+   "known": true
+  },
+  {
+   "row": 378,
+   "kind": "pred",
+   "question": "What is Ajay Devgn's nationality?",
+   "answer": "Indian",
+   "fact": [
+    "Ajay Devgn",
+    "has_nationality",
+    "Indian"
+   ],
+   "batch": 4,
+   "closed_book": "Indian",
+   "known": true
+  },
+  {
+   "row": 1521,
+   "kind": "pred",
+   "question": "When was Zabou Breitman born?",
+   "answer": "30 October 1959",
+   "fact": [
+    "Zabou Breitman",
+    "born_on",
+    "30 October 1959"
+   ],
+   "batch": 1,
+   "closed_book": "October 30, 1959",
+   "known": true
+  },
+  {
+   "row": 435,
+   "kind": "pred",
+   "question": "When was Dorothy Fadiman born?",
+   "answer": "June 3, 1939",
+   "fact": [
+    "Dorothy Fadiman",
+    "born_on",
+    "June 3, 1939"
+   ],
+   "batch": 1,
+   "closed_book": "1939",
+   "known": false
+  },
+  {
+   "row": 1438,
+   "kind": "pred",
+   "question": "Where was Lawrence Huntington born?",
+   "answer": "London",
+   "fact": [
+    "Lawrence Huntington",
+    "born_in",
+    "London"
+   ],
+   "batch": 1,
+   "closed_book": "London, England",
+   "known": true
+  },
+  {
+   "row": 958,
+   "kind": "pred",
+   "question": "What is the nationality of Nemai Ghosh?",
+   "answer": "Indian",
+   "fact": [
+    "Nemai Ghosh",
+    "has_nationality",
+    "Indian"
+   ],
+   "batch": 3,
+   "closed_book": "Indian",
+   "known": true
+  },
+  {
+   "row": 697,
+   "kind": "pred",
+   "question": "Who directed Nightwatching?",
+   "answer": "Reinier van Brummelen and Peter Greenaway",
+   "fact": [
+    "Nightwatching",
+    "directed_by",
+    "Reinier van Brummelen"
+   ],
+   "batch": 0,
+   "closed_book": "Peter Greenaway",
+   "known": false
+  },
+  {
+   "row": 606,
+   "kind": "pred",
+   "question": "When was Leopoldo Torre Nilsson born?",
+   "answer": "5 May 1924",
+   "fact": [
+    "Leopoldo Torre Nilsson",
+    "born_on",
+    "5 May 1924"
+   ],
+   "batch": 8,
+   "closed_book": "May 5, 1924",
+   "known": true
+  },
+  {
+   "row": 907,
+   "kind": "pred",
+   "question": "What films has Ildik\u00f3 Enyedi directed?",
+   "answer": "On Body and Soul",
+   "fact": [
+    "On Body and Soul",
+    "directed_by",
+    "Ildik\u00f3 Enyedi"
+   ],
+   "batch": 4,
+   "closed_book": "My 20th Century, Simon Magus, On Body and Soul, The Story of My Wife",
+   "known": true
+  },
+  {
+   "row": 1381,
+   "kind": "pred",
+   "question": "What political party is Jon Sullivan a member of?",
+   "answer": "Australian Labor Party",
+   "fact": [
+    "Jon Sullivan",
+    "member_of",
+    "Australian Labor Party"
+   ],
+   "batch": 6,
+   "closed_book": "Australian Labor Party",
+   "known": true
+  },
+  {
+   "row": 1473,
+   "kind": "pred",
+   "question": "When was Leopoldo Torre Nilsson born?",
+   "answer": "5 May 1924",
+   "fact": [
+    "Leopoldo Torre Nilsson",
+    "born_on",
+    "5 May 1924"
+   ],
+   "batch": 3,
+   "closed_book": "May 5, 1924",
+   "known": true
+  },
+  {
+   "row": 1195,
+   "kind": "pred",
+   "question": "When was William Keighley born?",
+   "answer": "August 4, 1889",
+   "fact": [
+    "William Keighley",
+    "born_on",
+    "August 4, 1889"
+   ],
+   "batch": 5,
+   "closed_book": "August 4, 1889",
+   "known": true
+  },
+  {
+   "row": 1537,
+   "kind": "pred",
+   "question": "Who founded Rodionov Publishing House?",
+   "answer": "Sergey S. Rodionov and his father",
+   "fact": [
+    "Rodionov Publishing House",
+    "founded_by",
+    "Sergey S. Rodionov and his father"
+   ],
+   "batch": 0,
+   "closed_book": "Sergey Rodionov",
+   "known": false
+  },
+  {
+   "row": 2172,
+   "kind": "pred",
+   "question": "When was the Apeejay Education Society founded?",
+   "answer": "1967",
+   "fact": [
+    "Apeejay Education Society",
+    "founded_in_year",
+    "1967"
+   ],
+   "batch": 3,
+   "closed_book": "1967",
+   "known": true
+  },
+  {
+   "row": 1420,
+   "kind": "pred",
+   "question": "When was Sam Newfield born?",
+   "answer": "December 6, 1899",
+   "fact": [
+    "Sam Newfield",
+    "born_on",
+    "December 6, 1899"
+   ],
+   "batch": 7,
+   "closed_book": "July 6, 1899",
+   "known": false
+  },
+  {
+   "row": 691,
+   "kind": "pred",
+   "question": "What was the cause of death of Charles Lyon, 6th Earl of Strathmore and Kinghorne?",
+   "answer": "killed in a brawl at Forfar by Carnegie of Finhavon",
+   "fact": [
+    "Charles Lyon, 6th Earl of Strathmore and Kinghorne",
+    "cause_of_death",
+    "killed in a brawl at Forfar by Carnegie of Finhavon"
+   ],
+   "batch": 1,
+   "closed_book": "illness at sea",
+   "known": false
+  },
+  {
+   "row": 868,
+   "kind": "pred",
+   "question": "When was Elizabeth of Palatinate-Zweibr\u00fccken born?",
+   "answer": "22 March 1642",
+   "fact": [
+    "Elizabeth of Palatinate-Zweibr\u00fccken",
+    "born_on",
+    "22 March 1642"
+   ],
+   "batch": 0,
+   "closed_book": "1409",
+   "known": false
+  },
+  {
+   "row": 1065,
+   "kind": "pred",
+   "question": "Where was Edward Dillon born?",
+   "answer": "New York, New York",
+   "fact": [
+    "Edward Dillon",
+    "born_in",
+    "New York, New York"
+   ],
+   "batch": 3,
+   "closed_book": "New York City",
+   "known": true
+  },
+  {
+   "row": 1652,
+   "kind": "pred",
+   "question": "What is the birth date of Henry King?",
+   "answer": "January 24, 1886",
+   "fact": [
+    "Henry King",
+    "born_on",
+    "January 24, 1886"
+   ],
+   "batch": 4,
+   "closed_book": "January 24, 1886",
+   "known": true
+  },
+  {
+   "row": 536,
+   "kind": "pred",
+   "question": "Where was John H. Auer born?",
+   "answer": "Budapest, Hungary",
+   "fact": [
+    "John H. Auer",
+    "born_in",
+    "Budapest, Hungary"
+   ],
+   "batch": 7,
+   "closed_book": "Budapest, Hungary",
+   "known": true
+  },
+  {
+   "row": 1992,
+   "kind": "pred",
+   "question": "What films did James Vincent appear in?",
+   "answer": "The Taint",
+   "fact": [
+    "The Taint",
+    "stars",
+    "James Vincent"
+   ],
+   "batch": 2,
+   "closed_book": "The Primitive Call, The Silent Mystery, The Fatal Sign",
+   "known": false
+  },
+  {
+   "row": 1404,
+   "kind": "pred",
+   "question": "What films has Enzo G. Castellari directed?",
+   "answer": "Day of the Cobra",
+   "fact": [
+    "Day of the Cobra",
+    "directed_by",
+    "Enzo G. Castellari"
+   ],
+   "batch": 2,
+   "closed_book": "Keoma, The Inglorious Bastards, Street Law, The Big Racket, 1990: The Bronx Warriors",
+   "known": false
+  },
+  {
+   "row": 841,
+   "kind": "pred",
+   "question": "What is Perry Bhandal's nationality?",
+   "answer": "British",
+   "fact": [
+    "Perry Bhandal",
+    "has_nationality",
+    "British"
+   ],
+   "batch": 7,
+   "closed_book": "British",
+   "known": true
+  },
+  {
+   "row": 799,
+   "kind": "pred",
+   "question": "What year was the Danish remake Altid ballade released?",
+   "answer": "1955",
+   "fact": [
+    "Altid ballade",
+    "release_year",
+    "1955"
+   ],
+   "batch": 0,
+   "closed_book": "1955",
+   "known": true
+  },
+  {
+   "row": 1497,
+   "kind": "pred",
+   "question": "What films has Laura Neri directed?",
+   "answer": "A Kiss on the Nose",
+   "fact": [
+    "A Kiss on the Nose",
+    "directed_by",
+    "Laura Neri"
+   ],
+   "batch": 0,
+   "closed_book": "Kismet, The Golden Age, Ariadne's Thread",
+   "known": false
+  },
+  {
+   "row": 281,
+   "kind": "pred",
+   "question": "What is the birth date of Louie Psihoyos?",
+   "answer": "April 15, 1957",
+   "fact": [
+    "Louie Psihoyos",
+    "born_on",
+    "April 15, 1957"
+   ],
+   "batch": 2,
+   "closed_book": "April 23, 1957",
+   "known": false
+  },
+  {
+   "row": 128,
+   "kind": "pred",
+   "question": "Where is Rodionov Publishing House located?",
+   "answer": "Moscow",
+   "fact": [
+    "Rodionov Publishing House",
+    "located_in",
+    "Moscow"
+   ],
+   "batch": 0,
+   "closed_book": "Moscow, Russia",
+   "known": true
+  },
+  {
+   "row": 1288,
+   "kind": "pred",
+   "question": "When was Charles Fran\u00e7ois de Virot de Sombreuil born?",
+   "answer": "1725",
+   "fact": [
+    "Charles Fran\u00e7ois de Virot de Sombreuil",
+    "born_in_year",
+    "1725"
+   ],
+   "batch": 0,
+   "closed_book": "1725",
+   "known": true
+  },
+  {
+   "row": 688,
+   "kind": "pred",
+   "question": "When was William D. MacGillivray born?",
+   "answer": "May 24, 1946",
+   "fact": [
+    "William D. MacGillivray",
+    "born_on",
+    "May 24, 1946"
+   ],
+   "batch": 0,
+   "closed_book": "January 24, 1946",
+   "known": false
+  },
+  {
+   "row": 1965,
+   "kind": "pred",
+   "question": "When was Claude Pinoteau born?",
+   "answer": "25 May 1925",
+   "fact": [
+    "Claude Pinoteau",
+    "born_on",
+    "25 May 1925"
+   ],
+   "batch": 2,
+   "closed_book": "May 25, 1925",
+   "known": true
+  },
+  {
+   "row": 1513,
+   "kind": "pred",
+   "question": "What is the nationality of Henry Hathaway?",
+   "answer": "American",
+   "fact": [
+    "Henry Hathaway",
+    "has_nationality",
+    "American"
+   ],
+   "batch": 4,
+   "closed_book": "American",
+   "known": true
+  },
+  {
+   "row": 455,
+   "kind": "pred",
+   "question": "When was Po-Chih Leong born?",
+   "answer": "31 December 1939",
+   "fact": [
+    "Po-Chih Leong",
+    "born_on",
+    "31 December 1939"
+   ],
+   "batch": 2,
+   "closed_book": "1946",
+   "known": false
+  },
+  {
+   "row": 2205,
+   "kind": "pred",
+   "question": "Where was Elvis Presley born?",
+   "answer": "Tupelo, Mississippi",
+   "fact": [
+    "Elvis Presley",
+    "born_in",
+    "Tupelo, Mississippi"
+   ],
+   "batch": 6,
+   "closed_book": "Tupelo, Mississippi",
+   "known": true
+  },
+  {
+   "row": 109,
+   "kind": "pred",
+   "question": "Where was Benny Chan born?",
+   "answer": "Hong Kong",
+   "fact": [
+    "Benny Chan",
+    "born_in",
+    "Hong Kong"
+   ],
+   "batch": 4,
+   "closed_book": "Hong Kong",
+   "known": true
+  },
+  {
+   "row": 854,
+   "kind": "pred",
+   "question": "Who was the spouse of Charles II, Margrave of Baden-Durlach?",
+   "answer": "Countess Palatine Anna of Veldenz",
+   "fact": [
+    "Countess Palatine Anna of Veldenz",
+    "spouse",
+    "Charles II, Margrave of Baden-Durlach"
+   ],
+   "batch": 1,
+   "closed_book": "Christine of Brandenburg-Ansbach",
+   "known": false
+  },
+  {
+   "row": 1936,
+   "kind": "pred",
+   "question": "When was Edsel Ford born?",
+   "answer": "December 30, 1928",
+   "fact": [
+    "Edsel Ford",
+    "born_on",
+    "December 30, 1928"
+   ],
+   "batch": 0,
+   "closed_book": "November 6, 1893",
+   "known": false
+  },
+  {
+   "row": 1230,
+   "kind": "pred",
+   "question": "When was Ingmar Bergman born?",
+   "answer": "14 July 1918",
+   "fact": [
+    "Ingmar Bergman",
+    "born_on",
+    "14 July 1918"
+   ],
+   "batch": 5,
+   "closed_book": "July 14, 1918",
+   "known": true
+  },
+  {
+   "row": 220,
+   "kind": "pred",
+   "question": "Where was Jim Wynorski born?",
+   "answer": "Glen Cove, Long Island, New York",
+   "fact": [
+    "Jim Wynorski",
+    "born_in",
+    "Glen Cove, Long Island, New York"
+   ],
+   "batch": 0,
+   "closed_book": "New York City",
+   "known": false
+  },
+  {
+   "row": 1934,
+   "kind": "pred",
+   "question": "Where was Carlo Giuliani born?",
+   "answer": "Rome",
+   "fact": [
+    "Carlo Giuliani",
+    "born_in",
+    "Rome"
+   ],
+   "batch": 8,
+   "closed_book": "Genoa, Italy",
+   "known": false
+  },
+  {
+   "row": 1319,
+   "kind": "pred",
+   "question": "Where was John Ellis born?",
+   "answer": "Kentish Town, London",
+   "fact": [
+    "John Ellis",
+    "born_in",
+    "Kentish Town, London"
+   ],
+   "batch": 3,
+   "closed_book": "London",
+   "known": false
+  },
+  {
+   "row": 745,
+   "kind": "pred",
+   "question": "Who was Louis, Dauphin of France's father?",
+   "answer": "Louis XV of France",
+   "fact": [
+    "Louis, Dauphin of France",
+    "child_of",
+    "Louis XV of France"
+   ],
+   "batch": 0,
+   "closed_book": "Louis XV",
+   "known": true
+  },
+  {
+   "row": 1391,
+   "kind": "pred",
+   "question": "Where was Aleksander Ford born?",
+   "answer": "Kiev, Russian Empire",
+   "fact": [
+    "Aleksander Ford",
+    "born_in",
+    "Kiev, Russian Empire"
+   ],
+   "batch": 3,
+   "closed_book": "Kiev, Russian Empire",
+   "known": true
+  },
+  {
+   "row": 482,
+   "kind": "pred",
+   "question": "What is Ayumi Hamasaki's birthplace?",
+   "answer": "Fukuoka, Fukuoka Prefecture",
+   "fact": [
+    "Ayumi Hamasaki",
+    "born_in",
+    "Fukuoka, Fukuoka Prefecture"
+   ],
+   "batch": 0,
+   "closed_book": "Fukuoka, Japan",
+   "known": true
+  },
+  {
+   "row": 1736,
+   "kind": "pred",
+   "question": "When was Greencastle released?",
+   "answer": "2012",
+   "fact": [
+    "Greencastle",
+    "release_year",
+    "2012"
+   ],
+   "batch": 0,
+   "closed_book": "Cannot determine without context.",
+   "known": false
+  },
+  {
+   "row": 1890,
+   "kind": "pred",
+   "question": "Where was Frank McDonald born?",
+   "answer": "Baltimore, Maryland",
+   "fact": [
+    "Frank McDonald",
+    "born_in",
+    "Baltimore, Maryland"
+   ],
+   "batch": 0,
+   "closed_book": "Dublin, Ireland",
+   "known": false
+  },
+  {
+   "row": 45,
+   "kind": "pred",
+   "question": "What is Chris Brown's nationality?",
+   "answer": "American",
+   "fact": [
+    "Chris Brown",
+    "has_nationality",
+    "American"
+   ],
+   "batch": 0,
+   "closed_book": "American",
+   "known": true
+  },
+  {
+   "row": 1127,
+   "kind": "pred",
+   "question": "When was Jos\u00e9 Luis Cuerda born?",
+   "answer": "18 February 1947",
+   "fact": [
+    "Jos\u00e9 Luis Cuerda",
+    "born_on",
+    "18 February 1947"
+   ],
+   "batch": 0,
+   "closed_book": "February 18, 1947",
+   "known": true
+  },
+  {
+   "row": 940,
+   "kind": "pred",
+   "question": "Who is Prince Ra'ad bin Zeid's spouse?",
+   "answer": "Princess Majda Ra'ad",
+   "fact": [
+    "Princess Majda Ra'ad",
+    "spouse_of",
+    "Prince Ra'ad bin Zeid"
+   ],
+   "batch": 3,
+   "closed_book": "Princess Majda Ra'ad",
+   "known": true
+  },
+  {
+   "row": 1302,
+   "kind": "pred",
+   "question": "What is the nationality of Nat Ross?",
+   "answer": "American",
+   "fact": [
+    "Nat Ross",
+    "has_nationality",
+    "American"
+   ],
+   "batch": 4,
+   "closed_book": "American",
+   "known": true
+  },
+  {
+   "row": 892,
+   "kind": "pred",
+   "question": "What was the occupation of Sampson Lennard?",
+   "answer": "Member of Parliament",
+   "fact": [
+    "Sampson Lennard",
+    "has_occupation",
+    "Member of Parliament"
+   ],
+   "batch": 0,
+   "closed_book": "Antiquarian and MP",
+   "known": true
+  },
+  {
+   "row": 1801,
+   "kind": "pred",
+   "question": "What was Marion Byron's occupation?",
+   "answer": "movie comedian",
+   "fact": [
+    "Marion Byron",
+    "occupation",
+    "movie comedian"
+   ],
+   "batch": 6,
+   "closed_book": "actress",
+   "known": false
+  },
+  {
+   "row": 2142,
+   "kind": "pred",
+   "question": "When was Our Emden released?",
+   "answer": "1926",
+   "fact": [
+    "Our Emden",
+    "release_year",
+    "1926"
+   ],
+   "batch": 4,
+   "closed_book": "1926",
+   "known": true
+  },
+  {
+   "row": 2138,
+   "kind": "pred",
+   "question": "When was Jack Spring born?",
+   "answer": "March 11, 1933",
+   "fact": [
+    "Jack Spring",
+    "born_on",
+    "March 11, 1933"
+   ],
+   "batch": 3,
+   "closed_book": "March 11, 1933",
+   "known": true
+  },
+  {
+   "row": 2127,
+   "kind": "random_fit",
+   "question": "Who directed La Boum 2?",
+   "answer": "Claude Pinoteau",
+   "fact": [
+    "La Boum 2",
+    "directed_by",
+    "Claude Pinoteau"
+   ],
+   "batch": 2,
+   "closed_book": "Claude Pinoteau",
+   "known": true
+  },
+  {
+   "row": 1755,
+   "kind": "random_fit",
+   "question": "When did Augustus, Duke of Saxe-Weissenfels die?",
+   "answer": "4 June 1680",
+   "fact": [
+    "Augustus, Duke of Saxe-Weissenfels",
+    "died_on",
+    "4 June 1680"
+   ],
+   "batch": 0,
+   "closed_book": "4 June 1680",
+   "known": true
+  },
+  {
+   "row": 351,
+   "kind": "random_fit",
+   "question": "Who created Man on Fire?",
+   "answer": "A. J. Quinnell",
+   "fact": [
+    "Man on Fire",
+    "written_by",
+    "A. J. Quinnell"
+   ],
+   "batch": 2,
+   "closed_book": "A. J. Quinnell",
+   "known": true
+  },
+  {
+   "row": 74,
+   "kind": "random_fit",
+   "question": "What is the occupation of John Tyndall?",
+   "answer": "physicist",
+   "fact": [
+    "John Tyndall",
+    "occupation",
+    "physicist"
+   ],
+   "batch": 1,
+   "closed_book": "Physicist",
+   "known": true
+  },
+  {
+   "row": 1195,
+   "kind": "random_fit",
+   "question": "Which films did William Keighley direct?",
+   "answer": "The Adventures of Robin Hood",
+   "fact": [
+    "The Adventures of Robin Hood",
+    "directed_by",
+    "William Keighley"
+   ],
+   "batch": 5,
+   "closed_book": "The Man Who Came to Dinner, The Adventures of Robin Hood, Bullets or Ballots, Each Dawn I Die, G Men",
+   "known": true
+  },
+  {
+   "row": 2058,
+   "kind": "random_fit",
+   "question": "What is Alexander Herrmann's occupation?",
+   "answer": "magician",
+   "fact": [
+    "Alexander Herrmann",
+    "occupation",
+    "magician"
+   ],
+   "batch": 0,
+   "closed_book": "Magician",
+   "known": true
+  },
+  {
+   "row": 477,
+   "kind": "random_fit",
+   "question": "What is the nationality of Gonzalo Mart\u00ednez Ortega?",
+   "answer": "Mexican",
+   "fact": [
+    "Gonzalo Mart\u00ednez Ortega",
+    "has_nationality",
+    "Mexican"
+   ],
+   "batch": 2,
+   "closed_book": "Mexican",
+   "known": true
+  },
+  {
+   "row": 1085,
+   "kind": "random_fit",
+   "question": "When was Rufus Jones born?",
+   "answer": "17 May 1975",
+   "fact": [
+    "Rufus Jones",
+    "born_on",
+    "17 May 1975"
+   ],
+   "batch": 3,
+   "closed_book": "January 25, 1863",
+   "known": false
+  },
+  {
+   "row": 533,
+   "kind": "random_fit",
+   "question": "Who is William Pett Ridge married to?",
+   "answer": "Olga Hentschel",
+   "fact": [
+    "William Pett Ridge",
+    "spouse",
+    "Olga Hentschel"
+   ],
+   "batch": 2,
+   "closed_book": "Alice Weller",
+   "known": false
+  },
+  {
+   "row": 2296,
+   "kind": "random_fit",
+   "question": "What is Mariano Laurenti's nationality?",
+   "answer": "Italian",
+   "fact": [
+    "Mariano Laurenti",
+    "has_nationality",
+    "Italian"
+   ],
+   "batch": 0,
+   "closed_book": "Italian",
+   "known": true
+  },
+  {
+   "row": 1490,
+   "kind": "random_fit",
+   "question": "When did Chantal Akerman die?",
+   "answer": "5 October 2015",
+   "fact": [
+    "Chantal Akerman",
+    "died_on",
+    "5 October 2015"
+   ],
+   "batch": 1,
+   "closed_book": "October 5, 2015",
+   "known": true
+  },
+  {
+   "row": 463,
+   "kind": "random_fit",
+   "question": "Who was the spouse of Thi\u1ec7u Tr\u1ecb?",
+   "answer": "T\u1eeb D\u1ee5",
+   "fact": [
+    "T\u1eeb D\u1ee5",
+    "spouse_of",
+    "Thi\u1ec7u Tr\u1ecb"
+   ],
+   "batch": 1,
+   "closed_book": "T\u1eeb D\u1ee5",
+   "known": true
+  },
+  {
+   "row": 639,
+   "kind": "random_fit",
+   "question": "When was Ken G. Hall born?",
+   "answer": "22 February 1901",
+   "fact": [
+    "Ken G. Hall",
+    "born_on",
+    "22 February 1901"
+   ],
+   "batch": 7,
+   "closed_book": "22 February 1901",
+   "known": true
+  },
+  {
+   "row": 1199,
+   "kind": "random_fit",
+   "question": "When was Ray Taylor born?",
+   "answer": "1 December 1888",
+   "fact": [
+    "Ray Taylor",
+    "born_on",
+    "1 December 1888"
+   ],
+   "batch": 7,
+   "closed_book": "December 1, 1888",
+   "known": true
+  },
+  {
+   "row": 64,
+   "kind": "random_fit",
+   "question": "What is the birth date of David Elliot?",
+   "answer": "13 November 1969",
+   "fact": [
+    "David Elliot",
+    "born_on",
+    "13 November 1969"
+   ],
+   "batch": 7,
+   "closed_book": "Depends on which David Elliot",
+   "known": false
+  },
+  {
+   "row": 131,
+   "kind": "random_fit",
+   "question": "What is the birthplace of Josh Stolberg?",
+   "answer": "Columbia, South Carolina",
+   "fact": [
+    "Josh Stolberg",
+    "born_in",
+    "Columbia, South Carolina"
+   ],
+   "batch": 1,
+   "closed_book": "New York City",
+   "known": false
+  },
+  {
+   "row": 120,
+   "kind": "random_fit",
+   "question": "When was Fritz Lang born?",
+   "answer": "December 5, 1890",
+   "fact": [
+    "Fritz Lang",
+    "born_on",
+    "December 5, 1890"
+   ],
+   "batch": 0,
+   "closed_book": "December 5, 1890",
+   "known": true
+  },
+  {
+   "row": 848,
+   "kind": "random_fit",
+   "question": "When was Michael Powell born?",
+   "answer": "30 September 1905",
+   "fact": [
+    "Michael Powell",
+    "born_on",
+    "30 September 1905"
+   ],
+   "batch": 4,
+   "closed_book": "30 September 1905",
+   "known": true
+  },
+  {
+   "row": 1092,
+   "kind": "random_fit",
+   "question": "What is the genre of Inside Man?",
+   "answer": "thriller",
+   "fact": [
+    "The Inside Man",
+    "genre",
+    "thriller"
+   ],
+   "batch": 8,
+   "closed_book": "Crime thriller",
+   "known": true
+  },
+  {
+   "row": 1369,
+   "kind": "random_fit",
+   "question": "When did Carlo Giuliani die?",
+   "answer": "2001",
+   "fact": [
+    "Carlo Giuliani",
+    "died_in_year",
+    "2001"
+   ],
+   "batch": 3,
+   "closed_book": "July 20, 2001",
+   "known": true
+  },
+  {
+   "row": 1621,
+   "kind": "random_fit",
+   "question": "What was Edward Sloman's nationality?",
+   "answer": "English",
+   "fact": [
+    "Edward Sloman",
+    "has_nationality",
+    "English"
+   ],
+   "batch": 2,
+   "closed_book": "British",
+   "known": false
+  },
+  {
+   "row": 2111,
+   "kind": "random_fit",
+   "question": "Who was Mar\u00eda Corda's spouse?",
+   "answer": "Alexander Korda",
+   "fact": [
+    "Alexander Korda",
+    "spouse",
+    "Mar\u00eda Corda"
+   ],
+   "batch": 2,
+   "closed_book": "Alexander Korda",
+   "known": true
+  },
+  {
+   "row": 1230,
+   "kind": "random_fit",
+   "question": "When did Ingmar Bergman die?",
+   "answer": "30 July 2007",
+   "fact": [
+    "Ingmar Bergman",
+    "died_on",
+    "30 July 2007"
+   ],
+   "batch": 5,
+   "closed_book": "July 30, 2007",
+   "known": true
+  },
+  {
+   "row": 2060,
+   "kind": "random_fit",
+   "question": "What is the address of Penang Free School?",
+   "answer": "Green Lane, George Town, Penang, Malaysia",
+   "fact": [
+    "Penang Free School",
+    "located_in",
+    "Green Lane, George Town, Penang, Malaysia"
+   ],
+   "batch": 1,
+   "closed_book": "Jalan Masjid Negeri, 11600 George Town, Penang, Malaysia",
+   "known": false
+  },
+  {
+   "row": 1912,
+   "kind": "random_fit",
+   "question": "What is Ron Cobb's nationality?",
+   "answer": "American",
+   "fact": [
+    "Ron Cobb",
+    "has_nationality",
+    "American"
+   ],
+   "batch": 0,
+   "closed_book": "Australian",
+   "known": false
+  },
+  {
+   "row": 72,
+   "kind": "random_fit",
+   "question": "What is the birth date of Ray Taylor?",
+   "answer": "1 December 1888",
+   "fact": [
+    "Ray Taylor",
+    "born_on",
+    "1 December 1888"
+   ],
+   "batch": 2,
+   "closed_book": "December 1, 1888",
+   "known": true
+  },
+  {
+   "row": 1892,
+   "kind": "random_fit",
+   "question": "When was George Archainbaud born?",
+   "answer": "May 7, 1890",
+   "fact": [
+    "George Archainbaud",
+    "born_on",
+    "May 7, 1890"
+   ],
+   "batch": 1,
+   "closed_book": "May 7, 1890",
+   "known": true
+  },
+  {
+   "row": 1651,
+   "kind": "random_fit",
+   "question": "When was Zabou Breitman born?",
+   "answer": "30 October 1959",
+   "fact": [
+    "Zabou Breitman",
+    "born_on",
+    "30 October 1959"
+   ],
+   "batch": 1,
+   "closed_book": "October 30, 1959",
+   "known": true
+  },
+  {
+   "row": 2143,
+   "kind": "random_fit",
+   "question": "What awards did Norman Taurog receive?",
+   "answer": "Academy Award for Best Director",
+   "fact": [
+    "Norman Taurog",
+    "award_received",
+    "Academy Award for Best Director"
+   ],
+   "batch": 1,
+   "closed_book": "Academy Award for Best Director; Hollywood Walk of Fame star",
+   "known": true
+  },
+  {
+   "row": 1507,
+   "kind": "random_fit",
+   "question": "When was Benny Chan born?",
+   "answer": "7 October 1961",
+   "fact": [
+    "Benny Chan",
+    "born_on",
+    "7 October 1961"
+   ],
+   "batch": 4,
+   "closed_book": "October 7, 1961",
+   "known": true
+  },
+  {
+   "row": 1319,
+   "kind": "random_fit",
+   "question": "When was John Ellis born?",
+   "answer": "1 June 1952",
+   "fact": [
+    "John Ellis",
+    "born_on",
+    "1 June 1952"
+   ],
+   "batch": 3,
+   "closed_book": "Cannot be determined without more context.",
+   "known": false
+  },
+  {
+   "row": 1438,
+   "kind": "random_fit",
+   "question": "When was Lawrence Huntington born?",
+   "answer": "9 March 1900",
+   "fact": [
+    "Lawrence Huntington",
+    "born_on",
+    "9 March 1900"
+   ],
+   "batch": 1,
+   "closed_book": "9 March 1900",
+   "known": true
+  },
+  {
+   "row": 1065,
+   "kind": "random_fit",
+   "question": "When was Edward Dillon born?",
+   "answer": "January 1, 1879",
+   "fact": [
+    "Edward Dillon",
+    "born_on",
+    "January 1, 1879"
+   ],
+   "batch": 3,
+   "closed_book": "January 1, 1879",
+   "known": true
+  },
+  {
+   "row": 1543,
+   "kind": "random_fit",
+   "question": "What is Aretha Franklin's nationality?",
+   "answer": "American",
+   "fact": [
+    "Aretha Franklin",
+    "has_nationality",
+    "American"
+   ],
+   "batch": 2,
+   "closed_book": "American",
+   "known": true
+  },
+  {
+   "row": 1391,
+   "kind": "random_fit",
+   "question": "Where did Aleksander Ford die?",
+   "answer": "Naples, Florida, United States",
+   "fact": [
+    "Aleksander Ford",
+    "died_in",
+    "Naples, Florida, United States"
+   ],
+   "batch": 3,
+   "closed_book": "Florida, United States",
+   "known": false
+  },
+  {
+   "row": 2312,
+   "kind": "random_fit",
+   "question": "Who owns or operates Mountain View Airport?",
+   "answer": "City of Mountain View",
+   "fact": [
+    "Mountain View Airport",
+    "owned_by",
+    "City of Mountain View"
+   ],
+   "batch": 2,
+   "closed_book": "Formerly U.S. Navy; now part of Moffett Federal Airfield",
+   "known": false
+  },
+  {
+   "row": 958,
+   "kind": "random_fit",
+   "question": "When was Nemai Ghosh born?",
+   "answer": "1934",
+   "fact": [
+    "Nemai Ghosh",
+    "born_in_year",
+    "1934"
+   ],
+   "batch": 3,
+   "closed_book": "8 May 1934",
+   "known": true
+  },
+  {
+   "row": 1378,
+   "kind": "random_fit",
+   "question": "When did William C. McGann die?",
+   "answer": "November 15, 1977",
+   "fact": [
+    "William C. McGann",
+    "died_on",
+    "November 15, 1977"
+   ],
+   "batch": 5,
+   "closed_book": "1977",
+   "known": false
+  },
+  {
+   "row": 885,
+   "kind": "random_fit",
+   "question": "When was Micha\u0142 Waszy\u0144ski born?",
+   "answer": "29 September 1904",
+   "fact": [
+    "Micha\u0142 Waszy\u0144ski",
+    "born_on",
+    "29 September 1904"
+   ],
+   "batch": 8,
+   "closed_book": "29 September 1904",
+   "known": true
+  },
+  {
+   "row": 788,
+   "kind": "random_fit",
+   "question": "Where was Jerry Brown born?",
+   "answer": "San Francisco",
+   "fact": [
+    "Jerry Brown",
+    "born_in",
+    "San Francisco"
+   ],
+   "batch": 0,
+   "closed_book": "San Francisco, California",
+   "known": true
+  },
+  {
+   "row": 1989,
+   "kind": "random_fit",
+   "question": "What was the cause of death of Archibald Hamilton?",
+   "answer": "killed in action",
+   "fact": [
+    "Archibald Hamilton",
+    "cause_of_death",
+    "killed in action"
+   ],
+   "batch": 8,
+   "closed_book": "natural causes after illness",
+   "known": false
+  },
+  {
+   "row": 1154,
+   "kind": "random_fit",
+   "question": "Who was H. P. Lovecraft married to?",
+   "answer": "Sonia Greene",
+   "fact": [
+    "Sonia Greene",
+    "spouse",
+    "H. P. Lovecraft"
+   ],
+   "batch": 0,
+   "closed_book": "Sonia Greene",
+   "known": true
+  },
+  {
+   "row": 379,
+   "kind": "random_fit",
+   "question": "When was \"One More Time\" first released?",
+   "answer": "1994",
+   "fact": [
+    "One More Time",
+    "released_in_year",
+    "1994"
+   ],
+   "batch": 3,
+   "closed_book": "November 13, 2000",
+   "known": false
+  },
+  {
+   "row": 444,
+   "kind": "random_fit",
+   "question": "What genre is Veliki Prezir?",
+   "answer": "alternative rock",
+   "fact": [
+    "Veliki Prezir",
+    "has_genre",
+    "alternative rock"
+   ],
+   "batch": 4,
+   "closed_book": "Alternative rock",
+   "known": true
+  },
+  {
+   "row": 798,
+   "kind": "random_fit",
+   "question": "What is the birth name of Chuck Berry?",
+   "answer": "Charles Edward Anderson Berry",
+   "fact": [
+    "Chuck Berry",
+    "full_name",
+    "Charles Edward Anderson Berry"
+   ],
+   "batch": 2,
+   "closed_book": "Charles Edward Anderson Berry",
+   "known": true
+  },
+  {
+   "row": 1270,
+   "kind": "random_fit",
+   "question": "What is the nationality of H. C. Potter?",
+   "answer": "American",
+   "fact": [
+    "H. C. Potter",
+    "has_nationality",
+    "American"
+   ],
+   "batch": 5,
+   "closed_book": "American",
+   "known": true
+  },
+  {
+   "row": 586,
+   "kind": "random_fit",
+   "question": "What films has Denys Desjardins directed?",
+   "answer": "The Private Life of Cinema",
+   "fact": [
+    "The Private Life of Cinema",
+    "directed_by",
+    "Denys Desjardins"
+   ],
+   "batch": 2,
+   "closed_book": "The Great Resistance, The Last Days of the Arctic, My Father's Camera, The 4th Life",
+   "known": false
+  },
+  {
+   "row": 29,
+   "kind": "random_fit",
+   "question": "Where was John Francis Dillon born?",
+   "answer": "New York, New York",
+   "fact": [
+    "John Francis Dillon",
+    "born_in",
+    "New York, New York"
+   ],
+   "batch": 2,
+   "closed_book": "New York City",
+   "known": true
+  },
+  {
+   "row": 309,
+   "kind": "random_fit",
+   "question": "When was Jacques Doillon born?",
+   "answer": "15 March 1944",
+   "fact": [
+    "Jacques Doillon",
+    "born_on",
+    "15 March 1944"
+   ],
+   "batch": 4,
+   "closed_book": "March 15, 1944",
+   "known": true
+  },
+  {
+   "row": 343,
+   "kind": "random_fit",
+   "question": "When was Harry Beaumont born?",
+   "answer": "February 10, 1888",
+   "fact": [
+    "Harry Beaumont",
+    "born_on",
+    "February 10, 1888"
+   ],
+   "batch": 0,
+   "closed_book": "February 10, 1888",
+   "known": true
+  },
+  {
+   "row": 534,
+   "kind": "random_fit",
+   "question": "What genre is Shock Treatment?",
+   "answer": "drama",
+   "fact": [
+    "Shock Treatment",
+    "has_genre",
+    "drama"
+   ],
+   "batch": 0,
+   "closed_book": "Musical comedy",
+   "known": false
+  },
+  {
+   "row": 727,
+   "kind": "random_fit",
+   "question": "Where was Bjarne Henning-Jensen born?",
+   "answer": "Copenhagen",
+   "fact": [
+    "Bjarne Henning-Jensen",
+    "born_in",
+    "Copenhagen"
+   ],
+   "batch": 2,
+   "closed_book": "Copenhagen, Denmark",
+   "known": true
+  },
+  {
+   "row": 744,
+   "kind": "random_fit",
+   "question": "Where was Carlo Giuliani born?",
+   "answer": "Rome",
+   "fact": [
+    "Carlo Giuliani",
+    "born_in",
+    "Rome"
+   ],
+   "batch": 3,
+   "closed_book": "Genoa, Italy",
+   "known": false
+  },
+  {
+   "row": 1746,
+   "kind": "random_fit",
+   "question": "When was Bert Jansch born?",
+   "answer": "3 November 1943",
+   "fact": [
+    "Bert Jansch",
+    "born_on",
+    "3 November 1943"
+   ],
+   "batch": 2,
+   "closed_book": "3 November 1943",
+   "known": true
+  },
+  {
+   "row": 785,
+   "kind": "random_fit",
+   "question": "What is the birth date of Ram\u00f3n Hern\u00e1ndez?",
+   "answer": "1 July 1953",
+   "fact": [
+    "Ram\u00f3n Hern\u00e1ndez",
+    "born_on",
+    "1 July 1953"
+   ],
+   "batch": 0,
+   "closed_book": "May 20, 1976",
+   "known": false
+  },
+  {
+   "row": 1545,
+   "kind": "random_fit",
+   "question": "What is the occupation of Ben Sombogaart?",
+   "answer": "film and TV director",
+   "fact": [
+    "Ben Sombogaart",
+    "occupation",
+    "film and TV director"
+   ],
+   "batch": 1,
+   "closed_book": "Film director",
+   "known": true
+  },
+  {
+   "row": 158,
+   "kind": "random_fit",
+   "question": "Where was Charles Crichton born?",
+   "answer": "Wallasey, Cheshire",
+   "fact": [
+    "Charles Crichton",
+    "born_in",
+    "Wallasey, Cheshire"
+   ],
+   "batch": 2,
+   "closed_book": "Wallasey, Cheshire, England",
+   "known": true
+  },
+  {
+   "row": 2078,
+   "kind": "random_fit",
+   "question": "When did James Tinling die?",
+   "answer": "May 14, 1967",
+   "fact": [
+    "James Tinling",
+    "died_on",
+    "May 14, 1967"
+   ],
+   "batch": 2,
+   "closed_book": "1967",
+   "known": false
+  },
+  {
+   "row": 1728,
+   "kind": "random_fit",
+   "question": "What is K. Raghavendra Rao's nationality?",
+   "answer": "Indian",
+   "fact": [
+    "K. Raghavendra Rao",
+    "has_nationality",
+    "Indian"
+   ],
+   "batch": 0,
+   "closed_book": "Indian",
+   "known": true
+  },
+  {
+   "row": 1327,
+   "kind": "random_fit",
+   "question": "Which films did Hans Herwig direct?",
+   "answer": "La fille du torrent",
+   "fact": [
+    "La fille du torrent",
+    "directed_by",
+    "Hans Herwig"
+   ],
+   "batch": 1,
+   "closed_book": "Die Fledermaus, Der letzte Walzer, Die Csikosbarone\u00df, Ein Burschenlied aus Heidelberg",
+   "known": false
+  },
+  {
+   "row": 2268,
+   "kind": "random_fit",
+   "question": "What is Side by side an instance of?",
+   "answer": "studio album",
+   "fact": [
+    "Side by Side",
+    "is_a",
+    "studio album"
+   ],
+   "batch": 3,
+   "closed_book": "juxtaposition",
+   "known": false
+  },
+  {
+   "row": 2186,
+   "kind": "random_fit",
+   "question": "What is the country of origin of The Room?",
+   "answer": "American",
+   "fact": [
+    "The Room",
+    "country_of_origin",
+    "American"
+   ],
+   "batch": 5,
+   "closed_book": "United States",
+   "known": true
+  },
+  {
+   "row": 2020,
+   "kind": "random_fit",
+   "question": "What is the location of Banco de Ponce?",
+   "answer": "San Juan",
+   "fact": [
+    "Banco de Ponce",
+    "located_in",
+    "San Juan"
+   ],
+   "batch": 5,
+   "closed_book": "Ponce, Puerto Rico",
+   "known": false
+  },
+  {
+   "row": 2329,
+   "kind": "random_fit",
+   "question": "Who stars in Return of the Jedi?",
+   "answer": "Warwick Davis",
+   "fact": [
+    "Warwick Davis",
+    "acted_in",
+    "Return of the Jedi"
+   ],
+   "batch": 3,
+   "closed_book": "Mark Hamill, Harrison Ford, Carrie Fisher",
+   "known": false
+  },
+  {
+   "row": 2021,
+   "kind": "random_fit",
+   "question": "What is William Berke's nationality?",
+   "answer": "American",
+   "fact": [
+    "William Berke",
+    "has_nationality",
+    "American"
+   ],
+   "batch": 5,
+   "closed_book": "American",
+   "known": true
+  },
+  {
+   "row": 1265,
+   "kind": "random_fit",
+   "question": "When was \u015eehzade Murad born?",
+   "answer": "1495",
+   "fact": [
+    "\u015eehzade Murad",
+    "born_in_year",
+    "1495"
+   ],
+   "batch": 2,
+   "closed_book": "1404",
+   "known": false
+  },
+  {
+   "row": 2029,
+   "kind": "random_fit",
+   "question": "When was William Rose Ben\u00e9t born?",
+   "answer": "February 2, 1886",
+   "fact": [
+    "William Rose Ben\u00e9t",
+    "born_on",
+    "February 2, 1886"
+   ],
+   "batch": 0,
+   "closed_book": "1886",
+   "known": false
+  },
+  {
+   "row": 771,
+   "kind": "random_fit",
+   "question": "Who was Alexander Korda's spouse?",
+   "answer": "Mar\u00eda Corda",
+   "fact": [
+    "Alexander Korda",
+    "spouse",
+    "Mar\u00eda Corda"
+   ],
+   "batch": 2,
+   "closed_book": "Merle Oberon (among others)",
+   "known": false
+  },
+  {
+   "row": 822,
+   "kind": "random_fit",
+   "question": "Who was Aleksander Koniecpolski's spouse?",
+   "answer": "Anna Sroczycka",
+   "fact": [
+    "Aleksander Koniecpolski",
+    "spouse",
+    "Anna Sroczycka"
+   ],
+   "batch": 3,
+   "closed_book": "Joanna Sienie\u0144ska",
+   "known": false
+  },
+  {
+   "row": 2317,
+   "kind": "random_fit",
+   "question": "When was Marcello Baldi born?",
+   "answer": "August 1, 1923",
+   "fact": [
+    "Marcello Baldi",
+    "born_on",
+    "August 1, 1923"
+   ],
+   "batch": 1,
+   "closed_book": "November 1, 1923",
+   "known": false
+  },
+  {
+   "row": 275,
+   "kind": "random_fit",
+   "question": "Where was Aleksander Ford born?",
+   "answer": "Kiev, Russian Empire",
+   "fact": [
+    "Aleksander Ford",
+    "born_in",
+    "Kiev, Russian Empire"
+   ],
+   "batch": 3,
+   "closed_book": "Kiev, Russian Empire",
+   "known": true
+  },
+  {
+   "row": 614,
+   "kind": "random_fit",
+   "question": "What is William Brereton's occupation?",
+   "answer": "British Army officer",
+   "fact": [
+    "William Brereton (British Army officer)",
+    "occupation",
+    "British Army officer"
+   ],
+   "batch": 0,
+   "closed_book": "Courtier and royal servant",
+   "known": false
+  },
+  {
+   "row": 243,
+   "kind": "random_fit",
+   "question": "Where was Victor Amadeus, Prince of Anhalt-Bernburg born?",
+   "answer": "Harzgerode",
+   "fact": [
+    "Victor Amadeus, Prince of Anhalt-Bernburg",
+    "born_in",
+    "Harzgerode"
+   ],
+   "batch": 0,
+   "closed_book": "Bernburg",
+   "known": false
+  },
+  {
+   "row": 1004,
+   "kind": "random_fit",
+   "question": "When was Henri Lepage born?",
+   "answer": "12 February 1898",
+   "fact": [
+    "Henri Lepage",
+    "born_on",
+    "12 February 1898"
+   ],
+   "batch": 3,
+   "closed_book": "1941",
+   "known": false
+  },
+  {
+   "row": 2230,
+   "kind": "random_fit",
+   "question": "When was Oliver Drake born?",
+   "answer": "May 28, 1903",
+   "fact": [
+    "Oliver Drake",
+    "born_on",
+    "May 28, 1903"
+   ],
+   "batch": 2,
+   "closed_book": "May 28, 1903",
+   "known": true
+  },
+  {
+   "row": 494,
+   "kind": "random_fit",
+   "question": "When did Norman Taurog die?",
+   "answer": "April 7, 1981",
+   "fact": [
+    "Norman Taurog",
+    "died_on",
+    "April 7, 1981"
+   ],
+   "batch": 4,
+   "closed_book": "April 7, 1981",
+   "known": true
+  },
+  {
+   "row": 75,
+   "kind": "random_fit",
+   "question": "When was Henry Hathaway born?",
+   "answer": "March 13, 1898",
+   "fact": [
+    "Henry Hathaway",
+    "born_on",
+    "March 13, 1898"
+   ],
+   "batch": 2,
+   "closed_book": "March 13, 1898",
+   "known": true
+  },
+  {
+   "row": 636,
+   "kind": "random_fit",
+   "question": "What was the occupation of Otto Kanturek?",
+   "answer": "film director (also cameraman and cinematographer)",
+   "fact": [
+    "Otto Kanturek",
+    "has_occupation",
+    "film director"
+   ],
+   "batch": 6,
+   "closed_book": "Cinematographer",
+   "known": false
+  },
+  {
+   "row": 2073,
+   "kind": "random_fit",
+   "question": "What is Walter West's full name?",
+   "answer": "Walter Alabaster West",
+   "fact": [
+    "Walter West",
+    "full_name",
+    "Walter Alabaster West"
+   ],
+   "batch": 2,
+   "closed_book": "Walter West",
+   "known": false
+  },
+  {
+   "row": 1123,
+   "kind": "random_fit",
+   "question": "When was Deep Blue Sea founded or launched?",
+   "answer": "1999",
+   "fact": [
+    "Deep Blue Sea",
+    "release_year",
+    "1999"
+   ],
+   "batch": 5,
+   "closed_book": "July 28, 1999",
+   "known": true
+  },
+  {
+   "row": 1610,
+   "kind": "random_fit",
+   "question": "What was Pedro Lazaga's nationality?",
+   "answer": "Spanish",
+   "fact": [
+    "Pedro Lazaga",
+    "nationality",
+    "Spanish"
+   ],
+   "batch": 0,
+   "closed_book": "Spanish",
+   "known": true
+  },
+  {
+   "row": 110,
+   "kind": "random_fit",
+   "question": "Who was Princess Maria Carolina of Bourbon-Two Sicilies's spouse?",
+   "answer": "Count Andrzej Przemys\u0142aw Zamoyski",
+   "fact": [
+    "Princess Maria Carolina of Bourbon-Two Sicilies",
+    "spouse",
+    "Count Andrzej Przemys\u0142aw Zamoyski"
+   ],
+   "batch": 1,
+   "closed_book": "Prince Henri, Count of Chambord",
+   "known": false
+  },
+  {
+   "row": 626,
+   "kind": "random_fit",
+   "question": "Who directed How Sweet It Is?",
+   "answer": "Brian Herzlinger",
+   "fact": [
+    "How Sweet It Is",
+    "directed_by",
+    "Brian Herzlinger"
+   ],
+   "batch": 0,
+   "closed_book": "Jerry Paris",
+   "known": false
+  },
+  {
+   "row": 836,
+   "kind": "random_fit",
+   "question": "Who was the spouse of Ryan Adams?",
+   "answer": "Mandy Moore",
+   "fact": [
+    "Ryan Adams",
+    "spouse",
+    "Mandy Moore"
+   ],
+   "batch": 1,
+   "closed_book": "Mandy Moore",
+   "known": true
+  },
+  {
+   "row": 722,
+   "kind": "random_fit",
+   "question": "When was Robert G. Vignola born?",
+   "answer": "August 5, 1882",
+   "fact": [
+    "Robert G. Vignola",
+    "born_on",
+    "August 5, 1882"
+   ],
+   "batch": 1,
+   "closed_book": "June 7, 1882",
+   "known": false
+  },
+  {
+   "row": 616,
+   "kind": "random_fit",
+   "question": "What films has Kartal Tibet directed?",
+   "answer": "\u015ealvar Davas\u0131",
+   "fact": [
+    "\u015ealvar Davas\u0131",
+    "directed_by",
+    "Kartal Tibet"
+   ],
+   "batch": 2,
+   "closed_book": "Tosun Pa\u015fa, S\u00fct Karde\u015fler, Hababam S\u0131n\u0131f\u0131 G\u00fcle G\u00fcle",
+   "known": false
+  },
+  {
+   "row": 849,
+   "kind": "random_fit",
+   "question": "Who was Jocelyn Lovell's spouse?",
+   "answer": "Sylvia Burka",
+   "fact": [
+    "Sylvia Burka",
+    "spouse_of",
+    "Jocelyn Lovell"
+   ],
+   "batch": 2,
+   "closed_book": "Sylvia Burka",
+   "known": true
+  },
+  {
+   "row": 207,
+   "kind": "random_fit",
+   "question": "Where was John Middleton born?",
+   "answer": "Rawmarsh",
+   "fact": [
+    "John Middleton",
+    "born_in",
+    "Rawmarsh"
+   ],
+   "batch": 1,
+   "closed_book": "Manchester, England",
+   "known": false
+  },
+  {
+   "row": 190,
+   "kind": "random_fit",
+   "question": "When was Leopoldo Torre Nilsson born?",
+   "answer": "5 May 1924",
+   "fact": [
+    "Leopoldo Torre Nilsson",
+    "born_on",
+    "5 May 1924"
+   ],
+   "batch": 8,
+   "closed_book": "May 5, 1924",
+   "known": true
+  },
+  {
+   "row": 1223,
+   "kind": "random_fit",
+   "question": "What was the occupation of Henry Talbot?",
+   "answer": "rugby union footballer",
+   "fact": [
+    "Henry Talbot",
+    "occupation",
+    "rugby union footballer"
+   ],
+   "batch": 3,
+   "closed_book": "Photographer and inventor",
+   "known": false
+  },
+  {
+   "row": 1017,
+   "kind": "random_fit",
+   "question": "When was Michael Davis born?",
+   "answer": "August 1, 1961",
+   "fact": [
+    "Michael Davis",
+    "born_on",
+    "August 1, 1961"
+   ],
+   "batch": 6,
+   "closed_book": "Insufficient information",
+   "known": false
+  },
+  {
+   "row": 1001,
+   "kind": "random_fit",
+   "question": "What was Louis J. Gasnier's full name?",
+   "answer": "Louis Joseph Gasnier",
+   "fact": [
+    "Louis J. Gasnier",
+    "full_name",
+    "Louis Joseph Gasnier"
+   ],
+   "batch": 4,
+   "closed_book": "Louis Joseph Gasnier",
+   "known": true
+  },
+  {
+   "row": 1934,
+   "kind": "random_fit",
+   "question": "When did Carlo Giuliani die?",
+   "answer": "2001",
+   "fact": [
+    "Carlo Giuliani",
+    "died_in_year",
+    "2001"
+   ],
+   "batch": 8,
+   "closed_book": "July 20, 2001",
+   "known": true
+  },
+  {
+   "row": 745,
+   "kind": "random_fit",
+   "question": "When was Louis, Dauphin of France born?",
+   "answer": "4 September 1729",
+   "fact": [
+    "Louis, Dauphin of France",
+    "born_on",
+    "4 September 1729"
+   ],
+   "batch": 0,
+   "closed_book": "September 4, 1729",
+   "known": true
+  },
+  {
+   "row": 252,
+   "kind": "random_fit",
+   "question": "What is Henry Caldwell's occupation?",
+   "answer": "receiver-general of Lower Canada",
+   "fact": [
+    "Henry Caldwell",
+    "has_occupation",
+    "receiver-general of Lower Canada"
+   ],
+   "batch": 1,
+   "closed_book": "seigneur and politician",
+   "known": false
+  },
+  {
+   "row": 1968,
+   "kind": "random_fit",
+   "question": "Where was Ertem E\u011filmez born?",
+   "answer": "Trabzon",
+   "fact": [
+    "Ertem E\u011filmez",
+    "born_in",
+    "Trabzon"
+   ],
+   "batch": 7,
+   "closed_book": "Trabzon, Turkey",
+   "known": true
+  },
+  {
+   "row": 2331,
+   "kind": "random_fit",
+   "question": "When did Christopher Addison, 1st Viscount Addison die?",
+   "answer": "11 December 1951",
+   "fact": [
+    "Christopher Addison, 1st Viscount Addison",
+    "died_on",
+    "11 December 1951"
+   ],
+   "batch": 2,
+   "closed_book": "11 December 1951",
+   "known": true
+  },
+  {
+   "row": 1069,
+   "kind": "random_fit",
+   "question": "Where was Louis Ralph born?",
+   "answer": "Graz, Styria, Austria-Hungary (now Austria)",
+   "fact": [
+    "Louis Ralph",
+    "born_in",
+    "Graz, Styria, Austria-Hungary (now Austria)"
+   ],
+   "batch": 4,
+   "closed_book": "Melbourne, Australia",
+   "known": false
+  },
+  {
+   "row": 880,
+   "kind": "random_fit",
+   "question": "Who directed The Picture of Dorian Gray?",
+   "answer": "Fred W. Durrant",
+   "fact": [
+    "The Picture of Dorian Gray",
+    "directed_by",
+    "Fred W. Durrant"
+   ],
+   "batch": 5,
+   "closed_book": "Albert Lewin (1945 film)",
+   "known": false
+  },
+  {
+   "row": 1890,
+   "kind": "random_fit",
+   "question": "When was Frank McDonald born?",
+   "answer": "November 9, 1899",
+   "fact": [
+    "Frank McDonald",
+    "born_on",
+    "November 9, 1899"
+   ],
+   "batch": 0,
+   "closed_book": "Cannot be determined without more context",
+   "known": false
+  },
+  {
+   "row": 1685,
+   "kind": "random_fit",
+   "question": "Where was Carly Rae Jepsen born?",
+   "answer": "Mission, British Columbia",
+   "fact": [
+    "Carly Rae Jepsen",
+    "born_in",
+    "Mission, British Columbia"
+   ],
+   "batch": 4,
+   "closed_book": "Mission, British Columbia",
+   "known": true
+  },
+  {
+   "row": 1994,
+   "kind": "random_fit",
+   "question": "What is Alberto Lattuada's nationality?",
+   "answer": "Italian",
+   "fact": [
+    "Alberto Lattuada",
+    "has_nationality",
+    "Italian"
+   ],
+   "batch": 1,
+   "closed_book": "Italian",
+   "known": true
+  },
+  {
+   "row": 345,
+   "kind": "random_fit",
+   "question": "Who was Anny Ondra married to?",
+   "answer": "Max Schmeling",
+   "fact": [
+    "Anny Ondra",
+    "spouse_of",
+    "Max Schmeling"
+   ],
+   "batch": 2,
+   "closed_book": "Max Schmeling",
+   "known": true
+  },
+  {
+   "row": 357,
+   "kind": "random_fit",
+   "question": "When was Ramiro S\u00e1nchez born?",
+   "answer": "1070",
+   "fact": [
+    "Ramiro S\u00e1nchez",
+    "born_in_year",
+    "1070"
+   ],
+   "batch": 2,
+   "closed_book": "c. 1070",
+   "known": true
+  },
+  {
+   "row": 1346,
+   "kind": "random_fit",
+   "question": "What was Zhang Ye's nationality?",
+   "answer": "Chinese",
+   "fact": [
+    "Zhang Ye",
+    "has_nationality",
+    "Chinese"
+   ],
+   "batch": 3,
+   "closed_book": "Chinese",
+   "known": true
+  },
+  {
+   "row": 1225,
+   "kind": "random_fit",
+   "question": "When was Sunil Dutt born?",
+   "answer": "6 June 1929",
+   "fact": [
+    "Sunil Dutt",
+    "born_on",
+    "6 June 1929"
+   ],
+   "batch": 1,
+   "closed_book": "June 6, 1929",
+   "known": true
+  },
+  {
+   "row": 2227,
+   "kind": "random_fit",
+   "question": "When was William Keighley born?",
+   "answer": "August 4, 1889",
+   "fact": [
+    "William Keighley",
+    "born_on",
+    "August 4, 1889"
+   ],
+   "batch": 4,
+   "closed_book": "August 4, 1889",
+   "known": true
+  },
+  {
+   "row": 2104,
+   "kind": "random_fit",
+   "question": "When was G\u00fclbahar Hatun born?",
+   "answer": "1453",
+   "fact": [
+    "G\u00fclbahar Hatun",
+    "born_in_year",
+    "1453"
+   ],
+   "batch": 2,
+   "closed_book": "c. 1432 (disputed)",
+   "known": false
+  },
+  {
+   "row": 142,
+   "kind": "random_fit",
+   "question": "What is William D. MacGillivray's occupation?",
+   "answer": "film director",
+   "fact": [
+    "William D. MacGillivray",
+    "occupation",
+    "film director"
+   ],
+   "batch": 0,
+   "closed_book": "film director",
+   "known": true
+  },
+  {
+   "row": 107,
+   "kind": "random_fit",
+   "question": "What is Rex Ingram's occupation?",
+   "answer": "film director, actor, producer, writer",
+   "fact": [
+    "Rex Ingram",
+    "has_occupation",
+    "film director"
+   ],
+   "batch": 1,
+   "closed_book": "Film director and actor",
+   "known": false
+  },
+  {
+   "row": 2266,
+   "kind": "random_fit",
+   "question": "Where was Daniel Flynn born?",
+   "answer": "Evesham, Worcestershire",
+   "fact": [
+    "Daniel Flynn",
+    "born_in",
+    "Evesham, Worcestershire"
+   ],
+   "batch": 1,
+   "closed_book": "Auckland, New Zealand",
+   "known": false
+  },
+  {
+   "row": 412,
+   "kind": "random_fit",
+   "question": "Where was Amalia of Solms-Braunfels born?",
+   "answer": "Braunfels",
+   "fact": [
+    "Amalia of Solms-Braunfels",
+    "born_in",
+    "Braunfels"
+   ],
+   "batch": 2,
+   "closed_book": "Braunfels",
+   "known": true
+  },
+  {
+   "row": 461,
+   "kind": "random_fit",
+   "question": "What is Philipp Albrecht, Duke of W\u00fcrttemberg's full name?",
+   "answer": "George Philipp Albrecht Carl Maria Joseph Ludwig Hubertus Stanislaus Leopold Herzog von W\u00fcrttemberg",
+   "fact": [
+    "Philipp Albrecht, Duke of W\u00fcrttemberg",
+    "full_name",
+    "George Philipp Albrecht Carl Maria Joseph Ludwig Hubertus Stanislaus Leopold Herzog von W\u00fcrttemberg"
+   ],
+   "batch": 0,
+   "closed_book": "Philipp Albrecht Carl Maria Joseph Wilhelm Ludwig Hubertus Stanislaus Leopold",
+   "known": false
+  },
+  {
+   "row": 106,
+   "kind": "random_fit",
+   "question": "What was Don Medford's occupation?",
+   "answer": "television director",
+   "fact": [
+    "Don Medford",
+    "occupation",
+    "television director"
+   ],
+   "batch": 2,
+   "closed_book": "Television director",
+   "known": true
+  },
+  {
+   "row": 802,
+   "kind": "random_fit",
+   "question": "Where was Princess Maria Carolina of Bourbon-Two Sicilies born?",
+   "answer": "Naples, Kingdom of the Two Sicilies",
+   "fact": [
+    "Princess Maria Carolina of Bourbon-Two Sicilies",
+    "born_in",
+    "Naples, Kingdom of the Two Sicilies"
+   ],
+   "batch": 1,
+   "closed_book": "Rome, Italy",
+   "known": false
+  },
+  {
+   "row": 2028,
+   "kind": "random_fit",
+   "question": "When was Princess Fahrelnissa Zeid born?",
+   "answer": "7 January 1901",
+   "fact": [
+    "Princess Fahrelnissa Zeid",
+    "born_on",
+    "7 January 1901"
+   ],
+   "batch": 3,
+   "closed_book": "7 January 1901",
+   "known": true
+  },
+  {
+   "row": 1740,
+   "kind": "random_fit",
+   "question": "What is Hans Eysenck's occupation?",
+   "answer": "personality psychologist",
+   "fact": [
+    "Hans Eysenck",
+    "occupation",
+    "personality psychologist"
+   ],
+   "batch": 0,
+   "closed_book": "Psychologist",
+   "known": false
+  },
+  {
+   "row": 818,
+   "kind": "random_fit",
+   "question": "Who directed 'Nightwatching'?",
+   "answer": "Reinier van Brummelen",
+   "fact": [
+    "Nightwatching",
+    "directed_by",
+    "Reinier van Brummelen"
+   ],
+   "batch": 0,
+   "closed_book": "Peter Greenaway",
+   "known": false
+  },
+  {
+   "row": 2280,
+   "kind": "random_fit",
+   "question": "When was Ruslana born?",
+   "answer": "24 May 1973",
+   "fact": [
+    "Ruslana",
+    "born_on",
+    "24 May 1973"
+   ],
+   "batch": 1,
+   "closed_book": "24 May 1973",
+   "known": true
+  },
+  {
+   "row": 2248,
+   "kind": "random_fit",
+   "question": "Who founded Society for the History of Technology?",
+   "answer": "Melvin Kranzberg",
+   "fact": [
+    "Melvin Kranzberg",
+    "founded",
+    "Society for the History of Technology"
+   ],
+   "batch": 1,
+   "closed_book": "Melvin Kranzberg and Cyril Stanley Smith",
+   "known": false
+  },
+  {
+   "row": 1839,
+   "kind": "random_fit",
+   "question": "What is the genre of Taxi zum Klo?",
+   "answer": "dark comedy of manners",
+   "fact": [
+    "Taxi zum Klo",
+    "genre",
+    "dark comedy of manners"
+   ],
+   "batch": 4,
+   "closed_book": "Gay comedy-drama",
+   "known": false
+  },
+  {
+   "row": 913,
+   "kind": "random_fit",
+   "question": "When was Jerry Warren born?",
+   "answer": "March 10, 1925",
+   "fact": [
+    "Jerry Warren",
+    "born_on",
+    "March 10, 1925"
+   ],
+   "batch": 5,
+   "closed_book": "March 10, 1925",
+   "known": true
+  },
+  {
+   "row": 1054,
+   "kind": "random_fit",
+   "question": "What is Dasari Narayana Rao's nationality?",
+   "answer": "Indian",
+   "fact": [
+    "Dasari Narayana Rao",
+    "nationality",
+    "Indian"
+   ],
+   "batch": 1,
+   "closed_book": "Indian",
+   "known": true
+  },
+  {
+   "row": 1845,
+   "kind": "random_fit",
+   "question": "When was Ingmar Bergman born?",
+   "answer": "14 July 1918",
+   "fact": [
+    "Ingmar Bergman",
+    "born_on",
+    "14 July 1918"
+   ],
+   "batch": 8,
+   "closed_book": "July 14, 1918",
+   "known": true
+  },
+  {
+   "row": 454,
+   "kind": "random_fit",
+   "question": "When was Shawn Levy born?",
+   "answer": "July 23, 1968",
+   "fact": [
+    "Shawn Levy",
+    "born_on",
+    "July 23, 1968"
+   ],
+   "batch": 6,
+   "closed_book": "July 23, 1968",
+   "known": true
+  },
+  {
+   "row": 867,
+   "kind": "random_fit",
+   "question": "When was Stuart Townsend born?",
+   "answer": "15 December 1972",
+   "fact": [
+    "Stuart Townsend",
+    "born_on",
+    "15 December 1972"
+   ],
+   "batch": 1,
+   "closed_book": "December 15, 1972",
+   "known": true
+  },
+  {
+   "row": 1409,
+   "kind": "random_fit",
+   "question": "When was D. Ross Lederman born?",
+   "answer": "December 12, 1894",
+   "fact": [
+    "D. Ross Lederman",
+    "born_on",
+    "December 12, 1894"
+   ],
+   "batch": 3,
+   "closed_book": "December 12, 1894",
+   "known": true
+  },
+  {
+   "row": 1965,
+   "kind": "random_fit",
+   "question": "Where was Claude Pinoteau born?",
+   "answer": "Boulogne-Billancourt, Hauts de Seine, \u00cele-de-France, France",
+   "fact": [
+    "Claude Pinoteau",
+    "born_in",
+    "Boulogne-Billancourt, Hauts de Seine, \u00cele-de-France, France"
+   ],
+   "batch": 2,
+   "closed_book": "Boulogne-Billancourt, France",
+   "known": true
+  },
+  {
+   "row": 1439,
+   "kind": "random_fit",
+   "question": "When was John Tyndall born?",
+   "answer": "2 August 1820",
+   "fact": [
+    "John Tyndall",
+    "born_on",
+    "2 August 1820"
+   ],
+   "batch": 1,
+   "closed_book": "August 2, 1820",
+   "known": true
+  },
+  {
+   "row": 512,
+   "kind": "random_fit",
+   "question": "What was the cause of Martin Fri\u010d's death?",
+   "answer": "cancer",
+   "fact": [
+    "Martin Fri\u010d",
+    "cause_of_death",
+    "cancer"
+   ],
+   "batch": 0,
+   "closed_book": "heart attack",
+   "known": false
+  },
+  {
+   "row": 1464,
+   "kind": "random_fit",
+   "question": "What genre is Brides of Blood?",
+   "answer": "horror",
+   "fact": [
+    "Brides of Blood",
+    "has_genre",
+    "horror"
+   ],
+   "batch": 1,
+   "closed_book": "Horror",
+   "known": true
+  },
+  {
+   "row": 884,
+   "kind": "random_fit",
+   "question": "What was Sergio Gobbi's nationality?",
+   "answer": "Italian-French",
+   "fact": [
+    "Sergio Gobbi",
+    "has_nationality",
+    "Italian-French"
+   ],
+   "batch": 2,
+   "closed_book": "French (Italian-born)",
+   "known": false
+  },
+  {
+   "row": 400,
+   "kind": "random_fit",
+   "question": "When was Robert North Bradbury born?",
+   "answer": "March 23, 1886",
+   "fact": [
+    "Robert North Bradbury",
+    "born_on",
+    "March 23, 1886"
+   ],
+   "batch": 0,
+   "closed_book": "1886",
+   "known": false
+  },
+  {
+   "row": 762,
+   "kind": "random_fit",
+   "question": "When was Mark Pellington born?",
+   "answer": "March 17, 1962",
+   "fact": [
+    "Mark Pellington",
+    "born_on",
+    "March 17, 1962"
+   ],
+   "batch": 1,
+   "closed_book": "March 17, 1962",
+   "known": true
+  },
+  {
+   "row": 2154,
+   "kind": "random_fit",
+   "question": "When was Luke Goss born?",
+   "answer": "29 September 1968",
+   "fact": [
+    "Luke Goss",
+    "born_on",
+    "29 September 1968"
+   ],
+   "batch": 7,
+   "closed_book": "September 5, 1968",
+   "known": false
+  },
+  {
+   "row": 1419,
+   "kind": "random_fit",
+   "question": "What is the location of Banco de Ponce?",
+   "answer": "San Juan",
+   "fact": [
+    "Banco de Ponce",
+    "located_in",
+    "San Juan"
+   ],
+   "batch": 5,
+   "closed_book": "Ponce, Puerto Rico",
+   "known": false
+  },
+  {
+   "row": 58,
+   "kind": "random_fit",
+   "question": "Who directed Gaby: A True Story?",
+   "answer": "Luis Mandoki",
+   "fact": [
+    "Luis Mandoki",
+    "directed",
+    "Gaby: A True Story"
+   ],
+   "batch": 3,
+   "closed_book": "Luis Mandoki",
+   "known": true
+  },
+  {
+   "row": 1126,
+   "kind": "random_fit",
+   "question": "When did Michael Curtiz die?",
+   "answer": "April 11, 1962",
+   "fact": [
+    "Michael Curtiz",
+    "died_on",
+    "April 11, 1962"
+   ],
+   "batch": 4,
+   "closed_book": "1962",
+   "known": false
+  },
+  {
+   "row": 934,
+   "kind": "random_fit",
+   "question": "When did H. Bruce Humberstone die?",
+   "answer": "October 11, 1984",
+   "fact": [
+    "H. Bruce Humberstone",
+    "died_on",
+    "October 11, 1984"
+   ],
+   "batch": 3,
+   "closed_book": "October 11, 1984",
+   "known": true
+  },
+  {
+   "row": 426,
+   "kind": "random_fit",
+   "question": "Who was Lothair II's spouse?",
+   "answer": "Teutberga",
+   "fact": [
+    "Teutberga",
+    "spouse_of",
+    "Lothair II"
+   ],
+   "batch": 5,
+   "closed_book": "Teutberga",
+   "known": true
+  },
+  {
+   "row": 244,
+   "kind": "random_fit",
+   "question": "When was Victor Sj\u00f6str\u00f6m born?",
+   "answer": "20 September 1879",
+   "fact": [
+    "Victor Sj\u00f6str\u00f6m",
+    "born_on",
+    "20 September 1879"
+   ],
+   "batch": 0,
+   "closed_book": "September 20, 1879",
+   "known": true
+  },
+  {
+   "row": 1494,
+   "kind": "random_fit",
+   "question": "What is the occupation of Martin Fri\u010d?",
+   "answer": "film director",
+   "fact": [
+    "Martin Fri\u010d",
+    "has_occupation",
+    "film director"
+   ],
+   "batch": 0,
+   "closed_book": "Film director",
+   "known": true
+  },
+  {
+   "row": 1819,
+   "kind": "random_fit",
+   "question": "Who was the spouse of Hugh IV, Duke of Burgundy?",
+   "answer": "Beatrice of Navarre, Duchess of Burgundy",
+   "fact": [
+    "Beatrice of Navarre, Duchess of Burgundy",
+    "spouse_of",
+    "Hugh IV, Duke of Burgundy"
+   ],
+   "batch": 8,
+   "closed_book": "Beatrice of Navarre",
+   "known": true
+  },
+  {
+   "row": 510,
+   "kind": "random_fit",
+   "question": "What is the country of origin of The Picture of Dorian Gray?",
+   "answer": "American",
+   "fact": [
+    "The Picture of Dorian Gray",
+    "country_of_origin",
+    "American"
+   ],
+   "batch": 5,
+   "closed_book": "Ireland (or the United Kingdom)",
+   "known": false
+  },
+  {
+   "row": 2209,
+   "kind": "random_fit",
+   "question": "When was The Trail of the Lonesome Pine published?",
+   "answer": "1913",
+   "fact": [
+    "The Trail of the Lonesome Pine",
+    "published_in_year",
+    "1913"
+   ],
+   "batch": 4,
+   "closed_book": "1908",
+   "known": false
+  },
+  {
+   "row": 1864,
+   "kind": "random_fit",
+   "question": "Who was Bernardo Bertolucci married to?",
+   "answer": "Clare Peploe",
+   "fact": [
+    "Bernardo Bertolucci",
+    "spouse",
+    "Clare Peploe"
+   ],
+   "batch": 4,
+   "closed_book": "Clare Peploe",
+   "known": true
+  },
+  {
+   "row": 1296,
+   "kind": "random_fit",
+   "question": "Where was Christian II, Prince of Anhalt-Bernburg born?",
+   "answer": "Amberg",
+   "fact": [
+    "Christian II, Prince of Anhalt-Bernburg",
+    "born_in",
+    "Amberg"
+   ],
+   "batch": 3,
+   "closed_book": "Bernburg",
+   "known": false
+  },
+  {
+   "row": 335,
+   "kind": "random_fit",
+   "question": "What is the location of the Inka Pirqa?",
+   "answer": "Cusco Region",
+   "fact": [
+    "Inka Pirqa",
+    "located_in",
+    "Cusco Region"
+   ],
+   "batch": 0,
+   "closed_book": "Cusco Region, Peru",
+   "known": true
+  },
+  {
+   "row": 192,
+   "kind": "random_fit",
+   "question": "When was Alex Cox born?",
+   "answer": "15 December 1954",
+   "fact": [
+    "Alex Cox",
+    "born_on",
+    "15 December 1954"
+   ],
+   "batch": 4,
+   "closed_book": "December 13, 1954",
+   "known": false
+  },
+  {
+   "row": 1335,
+   "kind": "random_fit",
+   "question": "When was Damon Fox born?",
+   "answer": "May 17, 1966",
+   "fact": [
+    "Damon Fox",
+    "born_on",
+    "May 17, 1966"
+   ],
+   "batch": 3,
+   "closed_book": "September 16, 1968",
+   "known": false
+  },
+  {
+   "row": 2285,
+   "kind": "random_fit",
+   "question": "Where was William of Nassau born?",
+   "answer": "The Hague",
+   "fact": [
+    "William of Nassau",
+    "born_in",
+    "The Hague"
+   ],
+   "batch": 1,
+   "closed_book": "Dillenburg",
+   "known": false
+  },
+  {
+   "row": 391,
+   "kind": "random_fit",
+   "question": "What is Ralph L. Thomas's full date of birth?",
+   "answer": "September 8, 1939",
+   "fact": [
+    "Ralph L. Thomas",
+    "born_on",
+    "September 8, 1939"
+   ],
+   "batch": 3,
+   "closed_book": "Unknown",
+   "known": false
+  },
+  {
+   "row": 381,
+   "kind": "random_fit",
+   "question": "What was Michael Hurst's full name?",
+   "answer": "Michael Eric Hurst",
+   "fact": [
+    "Michael Hurst",
+    "full_name",
+    "Michael Eric Hurst"
+   ],
+   "batch": 0,
+   "closed_book": "Michael Eric Hurst",
+   "known": true
+  },
+  {
+   "row": 1858,
+   "kind": "random_fit",
+   "question": "When was Matthias Drawe born?",
+   "answer": "4 February 1963",
+   "fact": [
+    "Matthias Drawe",
+    "born_on",
+    "4 February 1963"
+   ],
+   "batch": 1,
+   "closed_book": "I don't know the exact date.",
+   "known": false
+  },
+  {
+   "row": 2249,
+   "kind": "random_fit",
+   "question": "Where did Robert A. Stemmle die?",
+   "answer": "Baden-Baden, Germany",
+   "fact": [
+    "Robert A. Stemmle",
+    "died_in",
+    "Baden-Baden, Germany"
+   ],
+   "batch": 1,
+   "closed_book": "West Berlin",
+   "known": false
+  },
+  {
+   "row": 111,
+   "kind": "random_fit",
+   "question": "When was One More Time released?",
+   "answer": "1994",
+   "fact": [
+    "One More Time",
+    "released_in_year",
+    "1994"
+   ],
+   "batch": 8,
+   "closed_book": "November 13, 2000",
+   "known": false
+  },
+  {
+   "row": 81,
+   "kind": "random_fit",
+   "question": "When was Tom Harper born?",
+   "answer": "7 January 1980",
+   "fact": [
+    "Tom Harper",
+    "born_on",
+    "7 January 1980"
+   ],
+   "batch": 0,
+   "closed_book": "26 January 1988",
+   "known": false
+  },
+  {
+   "row": 1645,
+   "kind": "random_fit",
+   "question": "Where was Maximilian II Emanuel, Elector of Bavaria born?",
+   "answer": "Munich",
+   "fact": [
+    "Maximilian II Emanuel, Elector of Bavaria",
+    "born_in",
+    "Munich"
+   ],
+   "batch": 6,
+   "closed_book": "Munich",
+   "known": true
+  },
+  {
+   "row": 502,
+   "kind": "random_fit",
+   "question": "Who starred in Robin Hood?",
+   "answer": "William Garwood",
+   "fact": [
+    "William Garwood",
+    "stars",
+    "Robin Hood"
+   ],
+   "batch": 2,
+   "closed_book": "Errol Flynn, Kevin Costner, Russell Crowe, and others",
+   "known": false
+  },
+  {
+   "row": 1689,
+   "kind": "random_fit",
+   "question": "When was Archibald Hamilton born?",
+   "answer": "1790",
+   "fact": [
+    "Archibald Hamilton",
+    "born_in_year",
+    "1790"
+   ],
+   "batch": 4,
+   "closed_book": "Depends on the person; e.g., 1740 or 1769",
+   "known": false
+  },
+  {
+   "row": 547,
+   "kind": "random_fit",
+   "question": "When was Ravi Chopra born?",
+   "answer": "27 September 1946",
+   "fact": [
+    "Ravi Chopra",
+    "born_on",
+    "27 September 1946"
+   ],
+   "batch": 0,
+   "closed_book": "27 September 1946",
+   "known": true
+  },
+  {
+   "row": 1149,
+   "kind": "random_fit",
+   "question": "When was P. S. Ramakrishna Rao born?",
+   "answer": "12 October 1918",
+   "fact": [
+    "P. S. Ramakrishna Rao",
+    "born_on",
+    "12 October 1918"
+   ],
+   "batch": 6,
+   "closed_book": "1918",
+   "known": false
+  },
+  {
+   "row": 664,
+   "kind": "random_fit",
+   "question": "When did Tim Burstall die?",
+   "answer": "19 April 2004",
+   "fact": [
+    "Tim Burstall",
+    "died_on",
+    "19 April 2004"
+   ],
+   "batch": 2,
+   "closed_book": "April 19, 2004",
+   "known": true
+  },
+  {
+   "row": 2120,
+   "kind": "random_fit",
+   "question": "Where is Banco de Ponce located?",
+   "answer": "San Juan",
+   "fact": [
+    "Banco de Ponce",
+    "located_in",
+    "San Juan"
+   ],
+   "batch": 5,
+   "closed_book": "Ponce, Puerto Rico",
+   "known": false
+  },
+  {
+   "row": 448,
+   "kind": "random_fit",
+   "question": "Who was Frederick IV's spouse?",
+   "answer": "Gertrude of Bavaria",
+   "fact": [
+    "Gertrude of Bavaria",
+    "spouse_of",
+    "Frederick IV"
+   ],
+   "batch": 4,
+   "closed_book": "Eleanor of Portugal",
+   "known": false
+  },
+  {
+   "row": 1242,
+   "kind": "random_fit",
+   "question": "When was \u00c9douard Molinaro born?",
+   "answer": "13 May 1928",
+   "fact": [
+    "\u00c9douard Molinaro",
+    "born_on",
+    "13 May 1928"
+   ],
+   "batch": 4,
+   "closed_book": "May 13, 1928",
+   "known": true
+  },
+  {
+   "row": 505,
+   "kind": "random_fit",
+   "question": "When was Marlon Riggs born?",
+   "answer": "February 3, 1957",
+   "fact": [
+    "Marlon Riggs",
+    "born_on",
+    "February 3, 1957"
+   ],
+   "batch": 2,
+   "closed_book": "February 3, 1957",
+   "known": true
+  },
+  {
+   "row": 1938,
+   "kind": "random_fit",
+   "question": "When was Princess Jos\u00e9phine Marie of Belgium born?",
+   "answer": "30 November 1870",
+   "fact": [
+    "Princess Jos\u00e9phine Marie of Belgium",
+    "born_on",
+    "30 November 1870"
+   ],
+   "batch": 2,
+   "closed_book": "30 November 1870",
+   "known": true
+  },
+  {
+   "row": 1855,
+   "kind": "random_fit",
+   "question": "When was Roger Richeb\u00e9 born?",
+   "answer": "3 December 1897",
+   "fact": [
+    "Roger Richeb\u00e9",
+    "born_on",
+    "3 December 1897"
+   ],
+   "batch": 6,
+   "closed_book": "20 December 1897",
+   "known": false
+  },
+  {
+   "row": 1644,
+   "kind": "random_fit",
+   "question": "What is Istv\u00e1n Szab\u00f3's nationality?",
+   "answer": "Hungarian",
+   "fact": [
+    "Istv\u00e1n Szab\u00f3",
+    "has_nationality",
+    "Hungarian"
+   ],
+   "batch": 3,
+   "closed_book": "Hungarian",
+   "known": true
+  },
+  {
+   "row": 2293,
+   "kind": "random_fit",
+   "question": "What films did Ventura Pons direct?",
+   "answer": "Caresses",
+   "fact": [
+    "Caresses",
+    "directed_by",
+    "Ventura Pons"
+   ],
+   "batch": 1,
+   "closed_book": "Oca\u00f1a, retrat intermitent; El perqu\u00e8 de tot plegat; Morir (o no); Anita no perd el tren; Barcelona (un mapa)",
+   "known": false
+  },
+  {
+   "row": 1570,
+   "kind": "random_fit",
+   "question": "When was Ray Taylor born?",
+   "answer": "1 December 1888",
+   "fact": [
+    "Ray Taylor",
+    "born_on",
+    "1 December 1888"
+   ],
+   "batch": 5,
+   "closed_book": "December 1, 1888",
+   "known": true
+  },
+  {
+   "row": 904,
+   "kind": "random_fit",
+   "question": "What is the nationality of Per Wind?",
+   "answer": "Danish",
+   "fact": [
+    "Per Wind",
+    "has_nationality",
+    "Danish"
+   ],
+   "batch": 1,
+   "closed_book": "Danish",
+   "known": true
+  },
+  {
+   "row": 1473,
+   "kind": "random_fit",
+   "question": "When was Leopoldo Torre Nilsson born?",
+   "answer": "5 May 1924",
+   "fact": [
+    "Leopoldo Torre Nilsson",
+    "born_on",
+    "5 May 1924"
+   ],
+   "batch": 3,
+   "closed_book": "May 5, 1924",
+   "known": true
+  },
+  {
+   "row": 2335,
+   "kind": "random_fit",
+   "question": "When was Richard Eichberg born?",
+   "answer": "27 October 1888",
+   "fact": [
+    "Richard Eichberg",
+    "born_on",
+    "27 October 1888"
+   ],
+   "batch": 1,
+   "closed_book": "27 October 1888",
+   "known": true
+  },
+  {
+   "row": 1525,
+   "kind": "random_fit",
+   "question": "What is the nationality of Ajay Devgn?",
+   "answer": "Indian",
+   "fact": [
+    "Ajay Devgn",
+    "has_nationality",
+    "Indian"
+   ],
+   "batch": 0,
+   "closed_book": "Indian",
+   "known": true
+  },
+  {
+   "row": 1712,
+   "kind": "random_fit",
+   "question": "When was Ray Taylor born?",
+   "answer": "1 December 1888",
+   "fact": [
+    "Ray Taylor",
+    "born_on",
+    "1 December 1888"
+   ],
+   "batch": 6,
+   "closed_book": "December 1, 1888",
+   "known": true
+  },
+  {
+   "row": 224,
+   "kind": "random_fit",
+   "question": "What awards did Bing Crosby receive?",
+   "answer": "Oscar for Best Actor",
+   "fact": [
+    "Bing Crosby",
+    "won_award",
+    "Oscar for Best Actor"
+   ],
+   "batch": 1,
+   "closed_book": "Oscar, Grammy Lifetime Achievement, Emmy, Hollywood Walk of Fame star",
+   "known": false
+  },
+  {
+   "row": 20,
+   "kind": "random_fit",
+   "question": "Where was William of Nassau born?",
+   "answer": "The Hague",
+   "fact": [
+    "William of Nassau",
+    "born_in",
+    "The Hague"
+   ],
+   "batch": 1,
+   "closed_book": "Dillenburg",
+   "known": false
+  },
+  {
+   "row": 359,
+   "kind": "random_fit",
+   "question": "What is the genre of Slave of Love?",
+   "answer": "romantic comedy-drama",
+   "fact": [
+    "A Slave of Love",
+    "genre",
+    "romantic comedy-drama"
+   ],
+   "batch": 1,
+   "closed_book": "Romantic drama",
+   "known": false
+  },
+  {
+   "row": 760,
+   "kind": "random_fit",
+   "question": "What is the nationality of Zhang Ye?",
+   "answer": "Chinese",
+   "fact": [
+    "Zhang Ye",
+    "has_nationality",
+    "Chinese"
+   ],
+   "batch": 3,
+   "closed_book": "Chinese",
+   "known": true
+  },
+  {
+   "row": 346,
+   "kind": "random_fit",
+   "question": "When was William Clemens born?",
+   "answer": "September 10, 1905",
+   "fact": [
+    "William Clemens",
+    "born_on",
+    "September 10, 1905"
+   ],
+   "batch": 3,
+   "closed_book": "10 July 1937",
+   "known": false
+  },
+  {
+   "row": 864,
+   "kind": "random_fit",
+   "question": "When was Francesca Comencini born?",
+   "answer": "19 August 1961",
+   "fact": [
+    "Francesca Comencini",
+    "born_on",
+    "19 August 1961"
+   ],
+   "batch": 5,
+   "closed_book": "August 19, 1961",
+   "known": true
+  },
+  {
+   "row": 52,
+   "kind": "random_fit",
+   "question": "Who directed Sarah Prefers to Run?",
+   "answer": "Chlo\u00e9 Robichaud",
+   "fact": [
+    "Sarah Prefers to Run",
+    "directed_by",
+    "Chlo\u00e9 Robichaud"
+   ],
+   "batch": 0,
+   "closed_book": "Chlo\u00e9 Robichaud",
+   "known": true
+  },
+  {
+   "row": 523,
+   "kind": "random_fit",
+   "question": "What is the birth date of Catherine Breillat?",
+   "answer": "13 July 1948",
+   "fact": [
+    "Catherine Breillat",
+    "born_on",
+    "13 July 1948"
+   ],
+   "batch": 6,
+   "closed_book": "13 July 1948",
+   "known": true
+  },
+  {
+   "row": 943,
+   "kind": "random_fit",
+   "question": "What is Charles Frank's full name?",
+   "answer": "Charles Reser Frank",
+   "fact": [
+    "Charles Frank",
+    "full_name",
+    "Charles Reser Frank"
+   ],
+   "batch": 3,
+   "closed_book": "Frederick Charles Frank",
+   "known": false
+  },
+  {
+   "row": 254,
+   "kind": "random_fit",
+   "question": "Where was Elvis Presley born?",
+   "answer": "Tupelo, Mississippi",
+   "fact": [
+    "Elvis Presley",
+    "born_in",
+    "Tupelo, Mississippi"
+   ],
+   "batch": 0,
+   "closed_book": "Tupelo, Mississippi",
+   "known": true
+  },
+  {
+   "row": 1479,
+   "kind": "random_fit",
+   "question": "Where was George Willoughby, 7th Baron Willoughby of Parham born?",
+   "answer": "Belvoir Castle, Leicestershire, England",
+   "fact": [
+    "George Willoughby, 7th Baron Willoughby of Parham",
+    "born_in",
+    "Belvoir Castle, Leicestershire, England"
+   ],
+   "batch": 0,
+   "closed_book": "Parham, Sussex, England",
+   "known": false
+  },
+  {
+   "row": 993,
+   "kind": "random_fit",
+   "question": "Where was Elliot Silverstein born?",
+   "answer": "Boston, Massachusetts",
+   "fact": [
+    "Elliot Silverstein",
+    "born_in",
+    "Boston, Massachusetts"
+   ],
+   "batch": 3,
+   "closed_book": "Boston, Massachusetts",
+   "known": true
+  },
+  {
+   "row": 1021,
+   "kind": "random_fit",
+   "question": "What was Ray Taylor's nationality?",
+   "answer": "American",
+   "fact": [
+    "Ray Taylor",
+    "has_nationality",
+    "American"
+   ],
+   "batch": 6,
+   "closed_book": "American",
+   "known": true
+  },
+  {
+   "row": 2138,
+   "kind": "random_fit",
+   "question": "What is Jack Spring's occupation?",
+   "answer": "Major League Baseball relief pitcher",
+   "fact": [
+    "Jack Spring",
+    "occupation",
+    "Major League Baseball relief pitcher"
+   ],
+   "batch": 3,
+   "closed_book": "footballer",
+   "known": false
+  },
+  {
+   "row": 1070,
+   "kind": "random_fit",
+   "question": "Where was Glenn Tryon born?",
+   "answer": "Juliaetta, Idaho",
+   "fact": [
+    "Glenn Tryon",
+    "born_in",
+    "Juliaetta, Idaho"
+   ],
+   "batch": 2,
+   "closed_book": "Orlando, Florida",
+   "known": false
+  },
+  {
+   "row": 478,
+   "kind": "random_fit",
+   "question": "Who was Leopoldo Torre Nilsson married to?",
+   "answer": "Beatriz Guido",
+   "fact": [
+    "Leopoldo Torre Nilsson",
+    "spouse_of",
+    "Beatriz Guido"
+   ],
+   "batch": 8,
+   "closed_book": "Beatriz Guido",
+   "known": true
+  },
+  {
+   "row": 61,
+   "kind": "random_fit",
+   "question": "What is the release year of Small World?",
+   "answer": "2003",
+   "fact": [
+    "Small World",
+    "release_year",
+    "2003"
+   ],
+   "batch": 1,
+   "closed_book": "2009",
+   "known": false
+  },
+  {
+   "row": 1083,
+   "kind": "random_fit",
+   "question": "When was Frederick VI, Margrave of Baden-Durlach born?",
+   "answer": "16 November 1617",
+   "fact": [
+    "Frederick VI, Margrave of Baden-Durlach",
+    "born_on",
+    "16 November 1617"
+   ],
+   "batch": 1,
+   "closed_book": "November 6, 1617",
+   "known": false
+  },
+  {
+   "row": 1449,
+   "kind": "random_fit",
+   "question": "When was Roy Rowland born?",
+   "answer": "December 31, 1910",
+   "fact": [
+    "Roy Rowland",
+    "born_on",
+    "December 31, 1910"
+   ],
+   "batch": 1,
+   "closed_book": "December 31, 1910",
+   "known": true
+  },
+  {
+   "row": 53,
+   "kind": "random_fit",
+   "question": "What is the nationality of Maclean Rogers?",
+   "answer": "British",
+   "fact": [
+    "Maclean Rogers",
+    "nationality",
+    "British"
+   ],
+   "batch": 0,
+   "closed_book": "British",
+   "known": true
+  },
+  {
+   "row": 697,
+   "kind": "random_fit",
+   "question": "Who starred in Nightwatching?",
+   "answer": "Martin Freeman",
+   "fact": [
+    "Nightwatching",
+    "stars",
+    "Martin Freeman"
+   ],
+   "batch": 0,
+   "closed_book": "Martin Freeman",
+   "known": true
+  },
+  {
+   "row": 2233,
+   "kind": "random_fit",
+   "question": "Where was Jacques Doillon born?",
+   "answer": "Paris",
+   "fact": [
+    "Jacques Doillon",
+    "born_in",
+    "Paris"
+   ],
+   "batch": 4,
+   "closed_book": "Paris, France",
+   "known": true
+  },
+  {
+   "row": 1801,
+   "kind": "random_fit",
+   "question": "Where was Marion Byron born?",
+   "answer": "Dayton, Ohio",
+   "fact": [
+    "Marion Byron",
+    "born_in",
+    "Dayton, Ohio"
+   ],
+   "batch": 6,
+   "closed_book": "Dayton, Ohio",
+   "known": true
+  },
+  {
+   "row": 2284,
+   "kind": "random_fit",
+   "question": "What is the country of origin of Lost in the Stratosphere?",
+   "answer": "American",
+   "fact": [
+    "Lost in the Stratosphere",
+    "country_of_origin",
+    "American"
+   ],
+   "batch": 0,
+   "closed_book": "United States",
+   "known": true
+  },
+  {
+   "row": 1847,
+   "kind": "random_fit",
+   "question": "When was Tim Burstall born?",
+   "answer": "20 April 1927",
+   "fact": [
+    "Tim Burstall",
+    "born_on",
+    "20 April 1927"
+   ],
+   "batch": 2,
+   "closed_book": "1 April 1929",
+   "known": false
+  },
+  {
+   "row": 799,
+   "kind": "random_fit",
+   "question": "Who directed Altid ballade?",
+   "answer": "Gabriel Axel",
+   "fact": [
+    "Altid ballade",
+    "directed_by",
+    "Gabriel Axel"
+   ],
+   "batch": 0,
+   "closed_book": "Gabriel Axel",
+   "known": true
+  },
+  {
+   "row": 462,
+   "kind": "random_fit",
+   "question": "Who directed Agar Tum Na Hote?",
+   "answer": "Lekh Tandon",
+   "fact": [
+    "Lekh Tandon",
+    "directed",
+    "Agar Tum Na Hote"
+   ],
+   "batch": 0,
+   "closed_book": "Lekh Tandon",
+   "known": true
+  },
+  {
+   "row": 2215,
+   "kind": "random_fit",
+   "question": "What is Max Neufeld's occupation?",
+   "answer": "actor, film director, screenwriter",
+   "fact": [
+    "Max Neufeld",
+    "has_occupation",
+    "actor"
+   ],
+   "batch": 1,
+   "closed_book": "Film director",
+   "known": false
+  },
+  {
+   "row": 2255,
+   "kind": "random_fit",
+   "question": "When did Claude Pinoteau die?",
+   "answer": "5 October 2012",
+   "fact": [
+    "Claude Pinoteau",
+    "died_on",
+    "5 October 2012"
+   ],
+   "batch": 8,
+   "closed_book": "October 5, 2012",
+   "known": true
+  },
+  {
+   "row": 889,
+   "kind": "random_fit",
+   "question": "Who stars in The Wilby Conspiracy?",
+   "answer": "Rijk de Gooyer",
+   "fact": [
+    "Rijk de Gooyer",
+    "acted_in",
+    "The Wilby Conspiracy"
+   ],
+   "batch": 3,
+   "closed_book": "Sidney Poitier and Michael Caine",
+   "known": false
+  },
+  {
+   "row": 1317,
+   "kind": "random_fit",
+   "question": "Who won the J. C. Daniel Award?",
+   "answer": "P. Bhaskaran",
+   "fact": [
+    "P. Bhaskaran",
+    "award_received",
+    "J. C. Daniel Award"
+   ],
+   "batch": 0,
+   "closed_book": "Multiple winners annually",
+   "known": false
+  },
+  {
+   "row": 388,
+   "kind": "random_fit",
+   "question": "Where was Chris Kraus born?",
+   "answer": "G\u00f6ttingen",
+   "fact": [
+    "Chris Kraus",
+    "born_in",
+    "G\u00f6ttingen"
+   ],
+   "batch": 5,
+   "closed_book": "New York City",
+   "known": false
+  },
+  {
+   "row": 506,
+   "kind": "random_fit",
+   "question": "When was R. G. Springsteen born?",
+   "answer": "September 8, 1904",
+   "fact": [
+    "R. G. Springsteen",
+    "born_on",
+    "September 8, 1904"
+   ],
+   "batch": 3,
+   "closed_book": "September 8, 1904",
+   "known": true
+  },
+  {
+   "row": 2051,
+   "kind": "random_fit",
+   "question": "Who is Papianilla's spouse?",
+   "answer": "Tonantius Ferreolus",
+   "fact": [
+    "Papianilla",
+    "spouse_of",
+    "Tonantius Ferreolus"
+   ],
+   "batch": 0,
+   "closed_book": "Sidonius Apollinaris",
+   "known": false
+  },
+  {
+   "row": 655,
+   "kind": "random_fit",
+   "question": "Where was Archduchess Maria Theresa of Austria born?",
+   "answer": "Alt-Bunzlau, Bohemia, Austrian Empire",
+   "fact": [
+    "Archduchess Maria Theresa of Austria",
+    "born_in",
+    "Alt-Bunzlau, Bohemia, Austrian Empire"
+   ],
+   "batch": 6,
+   "closed_book": "Hofburg Palace, Vienna",
+   "known": false
+  },
+  {
+   "row": 1828,
+   "kind": "random_fit",
+   "question": "What was Seymour Friedman's occupation?",
+   "answer": "production manager",
+   "fact": [
+    "Seymour Friedman",
+    "occupation",
+    "production manager"
+   ],
+   "batch": 0,
+   "closed_book": "Film director",
+   "known": false
+  },
+  {
+   "row": 318,
+   "kind": "random_fit",
+   "question": "Who directed Torn from the Flag?",
+   "answer": "Klaudia Kov\u00e1cs",
+   "fact": [
+    "Torn from the Flag",
+    "directed_by",
+    "Klaudia Kov\u00e1cs"
+   ],
+   "batch": 2,
+   "closed_book": "Klaudia Kov\u00e1cs",
+   "known": true
+  },
+  {
+   "row": 1762,
+   "kind": "random_fit",
+   "question": "What is the nationality of Rob Margolies?",
+   "answer": "American",
+   "fact": [
+    "Rob Margolies",
+    "has_nationality",
+    "American"
+   ],
+   "batch": 5,
+   "closed_book": "American",
+   "known": true
+  },
+  {
+   "row": 1448,
+   "kind": "random_fit",
+   "question": "When was Malcolm St. Clair born?",
+   "answer": "May 17, 1897",
+   "fact": [
+    "Malcolm St. Clair",
+    "born_on",
+    "May 17, 1897"
+   ],
+   "batch": 1,
+   "closed_book": "May 17, 1897",
+   "known": true
+  },
+  {
+   "row": 2116,
+   "kind": "random_fit",
+   "question": "When was Henrik Ruben Genz born?",
+   "answer": "7 November 1959",
+   "fact": [
+    "Henrik Ruben Genz",
+    "born_on",
+    "7 November 1959"
+   ],
+   "batch": 1,
+   "closed_book": "1959",
+   "known": false
+  },
+  {
+   "row": 1318,
+   "kind": "random_fit",
+   "question": "Where was Chris Kraus born?",
+   "answer": "G\u00f6ttingen",
+   "fact": [
+    "Chris Kraus",
+    "born_in",
+    "G\u00f6ttingen"
+   ],
+   "batch": 5,
+   "closed_book": "New York City",
+   "known": false
+  },
+  {
+   "row": 1800,
+   "kind": "random_fit",
+   "question": "What was Joshua Marston's occupation?",
+   "answer": "film director",
+   "fact": [
+    "Joshua Marston",
+    "has_occupation",
+    "film director"
+   ],
+   "batch": 5,
+   "closed_book": "Film director and screenwriter",
+   "known": true
+  },
+  {
+   "row": 1322,
+   "kind": "random_fit",
+   "question": "When was Prince Karl of Leiningen born?",
+   "answer": "2 January 1928",
+   "fact": [
+    "Prince Karl of Leiningen",
+    "born_on",
+    "2 January 1928"
+   ],
+   "batch": 5,
+   "closed_book": "12 June 1804",
+   "known": false
+  },
+  {
+   "row": 824,
+   "kind": "random_fit",
+   "question": "When was Alexander Korda born?",
+   "answer": "16 September 1893",
+   "fact": [
+    "Alexander Korda",
+    "born_on",
+    "16 September 1893"
+   ],
+   "batch": 3,
+   "closed_book": "16 September 1893",
+   "known": true
+  },
+  {
+   "row": 844,
+   "kind": "random_fit",
+   "question": "When did G\u00e9rard Oury die?",
+   "answer": "20 July 2006",
+   "fact": [
+    "G\u00e9rard Oury",
+    "died_on",
+    "20 July 2006"
+   ],
+   "batch": 5,
+   "closed_book": "July 20, 2006",
+   "known": true
+  },
+  {
+   "row": 1323,
+   "kind": "random_fit",
+   "question": "Who directed Jingle All the Way 2?",
+   "answer": "Alex Zamm",
+   "fact": [
+    "Jingle All the Way 2",
+    "directed_by",
+    "Alex Zamm"
+   ],
+   "batch": 1,
+   "closed_book": "Alex Zamm",
+   "known": true
+  },
+  {
+   "row": 1628,
+   "kind": "random_fit",
+   "question": "When was Karel Lama\u010d born?",
+   "answer": "27 January 1897",
+   "fact": [
+    "Karel Lama\u010d",
+    "born_on",
+    "27 January 1897"
+   ],
+   "batch": 2,
+   "closed_book": "27 January 1897",
+   "known": true
+  },
+  {
+   "row": 1248,
+   "kind": "random_fit",
+   "question": "Where was Christian II, Prince of Anhalt-Bernburg born?",
+   "answer": "Amberg",
+   "fact": [
+    "Christian II, Prince of Anhalt-Bernburg",
+    "born_in",
+    "Amberg"
+   ],
+   "batch": 3,
+   "closed_book": "Bernburg",
+   "known": false
+  },
+  {
+   "row": 991,
+   "kind": "random_fit",
+   "question": "Where was Archduchess Maria Theresa of Austria born?",
+   "answer": "Alt-Bunzlau, Bohemia, Austrian Empire",
+   "fact": [
+    "Archduchess Maria Theresa of Austria",
+    "born_in",
+    "Alt-Bunzlau, Bohemia, Austrian Empire"
+   ],
+   "batch": 3,
+   "closed_book": "Hofburg Palace, Vienna",
+   "known": false
+  },
+  {
+   "row": 2093,
+   "kind": "random_fit",
+   "question": "When was Francesca Comencini born?",
+   "answer": "19 August 1961",
+   "fact": [
+    "Francesca Comencini",
+    "born_on",
+    "19 August 1961"
+   ],
+   "batch": 5,
+   "closed_book": "August 19, 1961",
+   "known": true
+  },
+  {
+   "row": 284,
+   "kind": "random_fit",
+   "question": "What was William A. Wellman's occupation?",
+   "answer": "film director",
+   "fact": [
+    "William A. Wellman",
+    "has_occupation",
+    "film director"
+   ],
+   "batch": 3,
+   "closed_book": "Film director",
+   "known": true
+  },
+  {
+   "row": 1081,
+   "kind": "random_fit",
+   "question": "When did Oscar Wilde die?",
+   "answer": "30 November 1900",
+   "fact": [
+    "Oscar Wilde",
+    "died_on",
+    "30 November 1900"
+   ],
+   "batch": 0,
+   "closed_book": "November 30, 1900",
+   "known": true
+  },
+  {
+   "row": 1155,
+   "kind": "random_fit",
+   "question": "When did Nunzio Malasomma die?",
+   "answer": "12 January 1974",
+   "fact": [
+    "Nunzio Malasomma",
+    "died_on",
+    "12 January 1974"
+   ],
+   "batch": 0,
+   "closed_book": "1974",
+   "known": false
+  },
+  {
+   "row": 1130,
+   "kind": "random_fit",
+   "question": "Who directed Time of Your Life?",
+   "answer": "H. C. Potter",
+   "fact": [
+    "The Time of Your Life",
+    "directed_by",
+    "H. C. Potter"
+   ],
+   "batch": 4,
+   "closed_book": "H. C. Potter",
+   "known": true
+  },
+  {
+   "row": 174,
+   "kind": "random_fit",
+   "question": "What is the genre of Blood, Sweat & Tears?",
+   "answer": "R&B/soul, jazz-rock, blues, rock, pop music, big band, 20th-century classical, jazz improvisation, small combo jazz",
+   "fact": [
+    "Blood, Sweat & Tears",
+    "has_genre",
+    "R&B/soul"
+   ],
+   "batch": 4,
+   "closed_book": "jazz rock",
+   "known": false
+  },
+  {
+   "row": 2302,
+   "kind": "random_fit",
+   "question": "What is Vasili Pichul's full name?",
+   "answer": "Vasili Vladimirovich Pichul",
+   "fact": [
+    "Vasili Pichul",
+    "full_name",
+    "Vasili Vladimirovich Pichul"
+   ],
+   "batch": 2,
+   "closed_book": "Vasili Vladimirovich Pichul",
+   "known": true
+  },
+  {
+   "row": 2160,
+   "kind": "random_fit",
+   "question": "When was Maclean Rogers born?",
+   "answer": "13 July 1899",
+   "fact": [
+    "Maclean Rogers",
+    "born_on",
+    "13 July 1899"
+   ],
+   "batch": 1,
+   "closed_book": "1897",
+   "known": false
+  },
+  {
+   "row": 99,
+   "kind": "random_fit",
+   "question": "When was Get Carter released?",
+   "answer": "1971",
+   "fact": [
+    "Get Carter",
+    "release_year",
+    "1971"
+   ],
+   "batch": 3,
+   "closed_book": "1971",
+   "known": true
+  },
+  {
+   "row": 583,
+   "kind": "random_fit",
+   "question": "Who was the father of Karan Johar?",
+   "answer": "Yash Johar",
+   "fact": [
+    "Karan Johar",
+    "child_of",
+    "Yash Johar"
+   ],
+   "batch": 4,
+   "closed_book": "Yash Johar",
+   "known": true
+  },
+  {
+   "row": 11,
+   "kind": "random_fit",
+   "question": "When was Ray Taylor born?",
+   "answer": "1 December 1888",
+   "fact": [
+    "Ray Taylor",
+    "born_on",
+    "1 December 1888"
+   ],
+   "batch": 6,
+   "closed_book": "December 1, 1888",
+   "known": true
+  },
+  {
+   "row": 2324,
+   "kind": "random_fit",
+   "question": "When was George Sherman born?",
+   "answer": "July 14, 1908",
+   "fact": [
+    "George Sherman",
+    "born_on",
+    "July 14, 1908"
+   ],
+   "batch": 1,
+   "closed_book": "July 14, 1908",
+   "known": true
+  },
+  {
+   "row": 2172,
+   "kind": "random_fit",
+   "question": "Who founded Apeejay Education Society?",
+   "answer": "Dr. Stya Paul",
+   "fact": [
+    "Apeejay Education Society",
+    "founded_by",
+    "Dr. Stya Paul"
+   ],
+   "batch": 3,
+   "closed_book": "Dr. Stya Paul",
+   "known": true
+  },
+  {
+   "row": 753,
+   "kind": "random_fit",
+   "question": "When was Alain Jessua born?",
+   "answer": "16 January 1932",
+   "fact": [
+    "Alain Jessua",
+    "born_on",
+    "16 January 1932"
+   ],
+   "batch": 7,
+   "closed_book": "January 16, 1932",
+   "known": true
+  },
+  {
+   "row": 981,
+   "kind": "random_fit",
+   "question": "What is Pupi Avati's nationality?",
+   "answer": "Italian",
+   "fact": [
+    "Pupi Avati",
+    "has_nationality",
+    "Italian"
+   ],
+   "batch": 5,
+   "closed_book": "Italian",
+   "known": true
+  },
+  {
+   "row": 1302,
+   "kind": "random_fit",
+   "question": "When was Nat Ross born?",
+   "answer": "June 13, 1902",
+   "fact": [
+    "Nat Ross",
+    "born_on",
+    "June 13, 1902"
+   ],
+   "batch": 4,
+   "closed_book": "June 13, 1891",
+   "known": false
+  },
+  {
+   "row": 2098,
+   "kind": "random_fit",
+   "question": "What is Harry S. Webb's occupation?",
+   "answer": "screenwriter, director, film producer",
+   "fact": [
+    "Harry S. Webb",
+    "occupation",
+    "screenwriter"
+   ],
+   "batch": 2,
+   "closed_book": "film director and producer",
+   "known": false
+  },
+  {
+   "row": 1536,
+   "kind": "random_fit",
+   "question": "What is the genre of Dark River?",
+   "answer": "drama",
+   "fact": [
+    "Dark River",
+    "has_genre",
+    "drama"
+   ],
+   "batch": 3,
+   "closed_book": "Drama / psychological drama",
+   "known": true
+  },
+  {
+   "row": 2022,
+   "kind": "random_fit",
+   "question": "Who directed the film Goopy Gyne Bagha Byne?",
+   "answer": "Satyajit Ray",
+   "fact": [
+    "Goopy Gyne Bagha Byne",
+    "directed_by",
+    "Satyajit Ray"
+   ],
+   "batch": 2,
+   "closed_book": "Satyajit Ray",
+   "known": true
+  },
+  {
+   "row": 1707,
+   "kind": "random_fit",
+   "question": "What is the birth date of Pupi Avati?",
+   "answer": "3 November 1938",
+   "fact": [
+    "Pupi Avati",
+    "born_on",
+    "3 November 1938"
+   ],
+   "batch": 6,
+   "closed_book": "November 3, 1938",
+   "known": true
+  },
+  {
+   "row": 1574,
+   "kind": "random_fit",
+   "question": "What is the genre of The Nice Guys?",
+   "answer": "neo-noir crime black comedy",
+   "fact": [
+    "The Nice Guys",
+    "has_genre",
+    "neo-noir crime black comedy"
+   ],
+   "batch": 0,
+   "closed_book": "Neo-noir buddy action comedy",
+   "known": false
+  },
+  {
+   "row": 1483,
+   "kind": "random_fit",
+   "question": "When was Dancing in the Rain released or published?",
+   "answer": "1961",
+   "fact": [
+    "Dancing in the Rain",
+    "release_year",
+    "1961"
+   ],
+   "batch": 4,
+   "closed_book": "18 February 2014",
+   "known": false
+  },
+  {
+   "row": 361,
+   "kind": "random_fit",
+   "question": "When was The Man Without a Country released?",
+   "answer": "September 9, 1917",
+   "fact": [
+    "The Man Without a Country",
+    "released_on",
+    "September 9, 1917"
+   ],
+   "batch": 6,
+   "closed_book": "1863",
+   "known": false
+  },
+  {
+   "row": 2306,
+   "kind": "random_fit",
+   "question": "Where was Borys Lankosz born?",
+   "answer": "Cracow",
+   "fact": [
+    "Borys Lankosz",
+    "born_in",
+    "Cracow"
+   ],
+   "batch": 3,
+   "closed_book": "Krak\u00f3w, Poland",
+   "known": true
+  },
+  {
+   "row": 2205,
+   "kind": "random_fit",
+   "question": "When did Elvis Presley die?",
+   "answer": "August 16, 1977",
+   "fact": [
+    "Elvis Presley",
+    "died_on",
+    "August 16, 1977"
+   ],
+   "batch": 6,
+   "closed_book": "August 16, 1977",
+   "known": true
+  },
+  {
+   "row": 1697,
+   "kind": "random_fit",
+   "question": "When was Sergei Prokofiev born?",
+   "answer": "27 April 1891",
+   "fact": [
+    "Sergei Prokofiev",
+    "born_on",
+    "27 April 1891"
+   ],
+   "batch": 4,
+   "closed_book": "April 23, 1891",
+   "known": false
+  },
+  {
+   "row": 1252,
+   "kind": "random_fit",
+   "question": "When was Anna Rajecka born?",
+   "answer": "c.1762",
+   "fact": [
+    "Anna Rajecka",
+    "born_on",
+    "c.1762"
+   ],
+   "batch": 3,
+   "closed_book": "c. 1762",
+   "known": true
+  },
+  {
+   "row": 1730,
+   "kind": "random_fit",
+   "question": "Who directed Three Live Ghosts?",
+   "answer": "H. Bruce Humberstone",
+   "fact": [
+    "Three Live Ghosts",
+    "directed_by",
+    "H. Bruce Humberstone"
+   ],
+   "batch": 1,
+   "closed_book": "Thornton Freeland",
+   "known": false
+  },
+  {
+   "row": 536,
+   "kind": "random_fit",
+   "question": "When was John H. Auer born?",
+   "answer": "August 3, 1906",
+   "fact": [
+    "John H. Auer",
+    "born_on",
+    "August 3, 1906"
+   ],
+   "batch": 7,
+   "closed_book": "August 3, 1906",
+   "known": true
+  },
+  {
+   "row": 2074,
+   "kind": "random_fit",
+   "question": "When was Ralph Nelson born?",
+   "answer": "August 12, 1916",
+   "fact": [
+    "Ralph Nelson",
+    "born_on",
+    "August 12, 1916"
+   ],
+   "batch": 3,
+   "closed_book": "August 10, 1916",
+   "known": false
+  },
+  {
+   "row": 1162,
+   "kind": "random_fit",
+   "question": "When were the Deep Blue Sea published?",
+   "answer": "1999",
+   "fact": [
+    "Deep Blue Sea",
+    "release_year",
+    "1999"
+   ],
+   "batch": 5,
+   "closed_book": "1952",
+   "known": false
+  },
+  {
+   "row": 751,
+   "kind": "random_fit",
+   "question": "What is the occupation of W. Bruce Cameron?",
+   "answer": "author, humorist, columnist",
+   "fact": [
+    "W. Bruce Cameron",
+    "has_occupation",
+    "author"
+   ],
+   "batch": 4,
+   "closed_book": "Author and writer",
+   "known": false
+  },
+  {
+   "row": 1683,
+   "kind": "random_fit",
+   "question": "Where was Philipp Albrecht, Duke of W\u00fcrttemberg born?",
+   "answer": "Stuttgart",
+   "fact": [
+    "Philipp Albrecht, Duke of W\u00fcrttemberg",
+    "born_in",
+    "Stuttgart"
+   ],
+   "batch": 0,
+   "closed_book": "Stuttgart, Germany",
+   "known": true
+  },
+  {
+   "row": 1936,
+   "kind": "random_fit",
+   "question": "When was Edsel Ford born?",
+   "answer": "December 30, 1928",
+   "fact": [
+    "Edsel Ford",
+    "born_on",
+    "December 30, 1928"
+   ],
+   "batch": 0,
+   "closed_book": "November 6, 1893",
+   "known": false
+  },
+  {
+   "row": 2108,
+   "kind": "random_fit",
+   "question": "When was Destruction Force released?",
+   "answer": "1977",
+   "fact": [
+    "Destruction Force",
+    "release_year",
+    "1977"
+   ],
+   "batch": 0,
+   "closed_book": "1977",
+   "known": true
+  },
+  {
+   "row": 544,
+   "kind": "random_fit",
+   "question": "When was Yvan Chiffre born?",
+   "answer": "3 March 1936",
+   "fact": [
+    "Yvan Chiffre",
+    "born_on",
+    "3 March 1936"
+   ],
+   "batch": 0,
+   "closed_book": "3 March 1936",
+   "known": true
+  },
+  {
+   "row": 54,
+   "kind": "random_fit",
+   "question": "Who was Johann Christoph Bach married to?",
+   "answer": "Maria Elisabeth Wiedemann",
+   "fact": [
+    "Johann Christoph Bach",
+    "spouse",
+    "Maria Elisabeth Wiedemann"
+   ],
+   "batch": 3,
+   "closed_book": "Dorothea von Hof",
+   "known": false
+  },
+  {
+   "row": 1459,
+   "kind": "random_fit",
+   "question": "When was Alexander Singer born?",
+   "answer": "18 April 1928",
+   "fact": [
+    "Alexander Singer",
+    "born_on",
+    "18 April 1928"
+   ],
+   "batch": 0,
+   "closed_book": "April 25, 1928",
+   "known": false
+  },
+  {
+   "row": 774,
+   "kind": "random_fit",
+   "question": "What is the nationality of John Francis Dillon?",
+   "answer": "American",
+   "fact": [
+    "John Francis Dillon",
+    "nationality",
+    "American"
+   ],
+   "batch": 2,
+   "closed_book": "American",
+   "known": true
+  },
+  {
+   "row": 1691,
+   "kind": "random_fit",
+   "question": "What is the nationality of Carl Schultz?",
+   "answer": "Hungarian-Australian",
+   "fact": [
+    "Carl Schultz",
+    "has_nationality",
+    "Hungarian-Australian"
+   ],
+   "batch": 0,
+   "closed_book": "Australian",
+   "known": false
+  },
+  {
+   "row": 1375,
+   "kind": "random_fit",
+   "question": "When was Lino Brocka born?",
+   "answer": "April 3, 1939",
+   "fact": [
+    "Lino Brocka",
+    "born_on",
+    "April 3, 1939"
+   ],
+   "batch": 3,
+   "closed_book": "April 3, 1939",
+   "known": true
+  },
+  {
+   "row": 435,
+   "kind": "random_fit",
+   "question": "Where was Dorothy Fadiman born?",
+   "answer": "Pennsylvania",
+   "fact": [
+    "Dorothy Fadiman",
+    "born_in",
+    "Pennsylvania"
+   ],
+   "batch": 1,
+   "closed_book": "New York City",
+   "known": false
+  },
+  {
+   "row": 2131,
+   "kind": "random_fit",
+   "question": "What is Piero Schivazappa's nationality?",
+   "answer": "Italian",
+   "fact": [
+    "Piero Schivazappa",
+    "has_nationality",
+    "Italian"
+   ],
+   "batch": 0,
+   "closed_book": "Italian",
+   "known": true
+  },
+  {
+   "row": 35,
+   "kind": "random_fit",
+   "question": "What was Lawson Harris's nationality?",
+   "answer": "American",
+   "fact": [
+    "Lawson Harris",
+    "has_nationality",
+    "American"
+   ],
+   "batch": 0,
+   "closed_book": "American",
+   "known": true
+  },
+  {
+   "row": 1471,
+   "kind": "random_fit",
+   "question": "What was Jason Michael Brescia's occupation?",
+   "answer": "writer-director",
+   "fact": [
+    "Jason Michael Brescia",
+    "has_occupation",
+    "writer-director"
+   ],
+   "batch": 2,
+   "closed_book": "filmmaker (director, writer, producer)",
+   "known": true
+  },
+  {
+   "row": 2299,
+   "kind": "random_fit",
+   "question": "When was Isa bin Salman Al Khalifa born?",
+   "answer": "3 June 1931",
+   "fact": [
+    "Isa bin Salman Al Khalifa",
+    "born_on",
+    "3 June 1931"
+   ],
+   "batch": 0,
+   "closed_book": "1933",
+   "known": false
+  },
+  {
+   "row": 1196,
+   "kind": "random_fit",
+   "question": "When was Bigas Luna born?",
+   "answer": "19 March 1946",
+   "fact": [
+    "Bigas Luna",
+    "born_on",
+    "19 March 1946"
+   ],
+   "batch": 0,
+   "closed_book": "March 19, 1946",
+   "known": true
+  },
+  {
+   "row": 109,
+   "kind": "random_fit",
+   "question": "What is the nationality of Benny Chan?",
+   "answer": "Hong Kong",
+   "fact": [
+    "Benny Chan",
+    "has_nationality",
+    "Hong Kong"
+   ],
+   "batch": 4,
+   "closed_book": "Hong Kong Chinese",
+   "known": true
+  },
+  {
+   "row": 806,
+   "kind": "random_fit",
+   "question": "What is the nationality of Ameena Begum?",
+   "answer": "Bangladeshi",
+   "fact": [
+    "Ameena Begum",
+    "has_nationality",
+    "Bangladeshi"
+   ],
+   "batch": 2,
+   "closed_book": "American",
+   "known": false
+  },
+  {
+   "row": 701,
+   "kind": "random_fit",
+   "question": "When was Sam Newfield born?",
+   "answer": "December 6, 1899",
+   "fact": [
+    "Sam Newfield",
+    "born_on",
+    "December 6, 1899"
+   ],
+   "batch": 7,
+   "closed_book": "July 6, 1899",
+   "known": false
+  }
+ ]
+}

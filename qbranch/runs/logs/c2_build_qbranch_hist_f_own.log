@@ -1,0 +1,67 @@
+{
+ "run_dir": "runs/2wikimultihopqa_nall",
+ "variant": "qbranch_hist_f",
+ "open_slots": 17978,
+ "passages": 6119,
+ "open_slots_per_passage": 2.9380617747998037,
+ "slots_with_a_later_batch": 16168,
+ "batches": 10,
+ "ceiling_some_later_fact": 0.17429490351311233,
+ "memory_ceiling_some_earlier_fact": 0.14961652647204354,
+ "sample_with_later_facts": 2818,
+ "fit_found": 0.9840312278211497,
+ "all_rows": {
+  "random_any": null,
+  "random_type": null,
+  "random_fit": {
+   "n": 2773,
+   "pred": 0.1579516768842409,
+   "control": 0.13342949873782906,
+   "diff": [
+    0.02452217814641183,
+    0.009736747205192933,
+    0.03930760908763072
+   ]
+  },
+  "random_fit_shared": {
+   "n": 2776,
+   "pred": 0.1585014409221902,
+   "control": 0.11707492795389049,
+   "diff": [
+    0.04142651296829971,
+    0.026296829971181556,
+    0.0569164265129683
+   ]
+  }
+ },
+ "pool_rows": 49,
+ "rows_without_pool_entity": {
+  "random_any": null,
+  "random_type": null,
+  "random_fit": {
+   "n": 2727,
+   "pred": 0.15658232489915658,
+   "control": 0.13054638797213056,
+   "diff": [
+    0.026035936927026035,
+    0.010634396773010634,
+    0.04107077374404107
+   ]
+  },
+  "random_fit_shared": {
+   "n": 2728,
+   "pred": 0.15725806451612903,
+   "control": 0.11473607038123167,
+   "diff": [
+    0.04252199413489736,
+    0.027126099706744868,
+    0.05718475073313783
+   ]
+  }
+ },
+ "pred_over_all_slots": 0.027461652647204356,
+ "already_in_memory_over_all_slots": null,
+ "memory_given_earlier_facts": null,
+ "batch_gap_mean": 3.725225225225225,
+ "cost_usd": 0.3527
+}

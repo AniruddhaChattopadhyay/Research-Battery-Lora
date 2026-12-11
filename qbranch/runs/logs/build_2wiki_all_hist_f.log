@@ -1,0 +1,34 @@
+2wikimultihopqa: 1000 questions, 6119 passages, 10 batches -> /Users/aniruddha/Documents/research/qbranch/src/../runs/2wikimultihopqa_nall/build_qbranch_hist_f
+batch 0: 612 passages, 0 failed, 1083 relation names
+batch 1: 612 passages, 0 failed, 1245 relation names
+batch 2: 612 passages, 0 failed, 1342 relation names
+batch 3: 612 passages, 0 failed, 1425 relation names
+batch 4: 612 passages, 0 failed, 1514 relation names
+batch 5: 612 passages, 0 failed, 1587 relation names
+batch 6: 612 passages, 0 failed, 1678 relation names
+batch 7: 612 passages, 0 failed, 1756 relation names
+batch 8: 612 passages, 0 failed, 1849 relation names
+batch 9: 611 passages, 0 failed, 1924 relation names
+{
+ "by_model": {
+  "deepseek/deepseek-v4.1-flash": {
+   "calls": 6128,
+   "cached_calls": 0,
+   "prompt": 6562607,
+   "completion": 5105727,
+   "reasoning": 0,
+   "cost": 3.578503585803995
+  },
+  "google/gemini-embedding-2": {
+   "calls": 277,
+   "cached_calls": 0,
+   "prompt": 217958,
+   "completion": 0,
+   "reasoning": 0,
+   "cost": 0.04359160000000002
+  }
+ },
+ "total_cost_usd": 3.6221,
+ "build_cost_from_records_usd": 3.5596,
+ "model": "deepseek/deepseek-v4.1-flash"
+}

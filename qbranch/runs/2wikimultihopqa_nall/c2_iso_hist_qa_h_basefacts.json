@@ -1,0 +1,147 @@
+{
+ "mode": "diff",
+ "files": [
+  "runs/2wikimultihopqa_nall/c2_qbranch_confirm.json",
+  "runs/2wikimultihopqa_nall/c2_qbranch_hist_qa_h_basefacts.json"
+ ],
+ "min_batch": 1,
+ "name_only_rule": true,
+ "base": {
+  "rows": 1927,
+  "entities": 1028,
+  "pred": [
+   0.1349,
+   0.1169,
+   0.1535
+  ],
+  "ctrl": [
+   0.1147,
+   0.0985,
+   0.1314
+  ],
+  "gap": [
+   0.0202,
+   0.0031,
+   0.0375
+  ],
+  "gap_n": 1927,
+  "gap_new": [
+   0.0223,
+   0.0056,
+   0.0392
+  ],
+  "gap_new_n": 1927,
+  "gap_shared": [
+   0.0202,
+   0.0031,
+   0.0375
+  ],
+  "gap_shared_n": 1927,
+  "gap_nopool": [
+   0.0206,
+   0.0032,
+   0.038
+  ],
+  "gap_nopool_n": 1894,
+  "pred_new": [
+   0.1323,
+   0.1146,
+   0.151
+  ],
+  "pred_nopool": [
+   0.1315,
+   0.1138,
+   0.1501
+  ]
+ },
+ "new": {
+  "rows": 2393,
+  "entities": 1112,
+  "pred": [
+   0.1893,
+   0.1683,
+   0.2108
+  ],
+  "ctrl": [
+   0.13,
+   0.1134,
+   0.1471
+  ],
+  "gap": [
+   0.0593,
+   0.0397,
+   0.0795
+  ],
+  "gap_n": 2393,
+  "gap_new": [
+   0.0598,
+   0.0403,
+   0.0798
+  ],
+  "gap_new_n": 2393,
+  "gap_shared": [
+   0.0593,
+   0.0397,
+   0.0795
+  ],
+  "gap_shared_n": 2393,
+  "gap_nopool": [
+   0.0588,
+   0.039,
+   0.0793
+  ],
+  "gap_nopool_n": 2345,
+  "pred_new": [
+   0.1855,
+   0.1646,
+   0.207
+  ],
+  "pred_nopool": [
+   0.1881,
+   0.167,
+   0.2098
+  ]
+ },
+ "shared_entities": 819,
+ "new_minus_base_gap": [
+  0.0391,
+  0.0149,
+  0.064
+ ],
+ "new_minus_base_pred": [
+  0.0544,
+  0.0344,
+  0.0746
+ ],
+ "new_minus_base_gap_shared": [
+  0.0391,
+  0.0149,
+  0.064
+ ],
+ "new_minus_base_gap_new": [
+  0.0374,
+  0.0137,
+  0.0623
+ ],
+ "new_minus_base_gap_nopool": [
+  0.0383,
+  0.014,
+  0.0633
+ ],
+ "new_minus_base_pred_new": [
+  0.0532,
+  0.0332,
+  0.0734
+ ],
+ "new_minus_base_pred_nopool": [
+  0.0566,
+  0.0368,
+  0.0767
+ ],
+ "name_only_answers_removed": {
+  "c2_qbranch_confirm.json pred": 1,
+  "c2_qbranch_confirm.json random_fit": 2,
+  "c2_qbranch_hist_qa_h_basefacts.json pred": 3,
+  "c2_qbranch_hist_qa_h_basefacts.json random_fit": 2
+ }
+}

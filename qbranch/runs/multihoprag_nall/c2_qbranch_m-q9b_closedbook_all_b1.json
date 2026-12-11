@@ -1,0 +1,3173 @@
+{
+ "file": "runs/multihoprag_nall/c2_qbranch_m-q9b.json",
+ "model": "qwen/qwen3.5-9b",
+ "min_batch": 1,
+ "pred": {
+  "n": 107,
+  "known_closed_book": [
+   0.4299,
+   0.3364,
+   0.5234
+  ]
+ },
+ "random_fit": {
+  "n": 116,
+  "known_closed_book": [
+   0.5,
+   0.4138,
+   0.5948
+  ]
+ },
+ "rows": 2108,
+ "entities": 729,
+ "gap": [
+  -0.0043,
+  -0.019,
+  0.0109
+ ],
+ "gap_known": [
+  -0.0057,
+  -0.016,
+  0.0037
+ ],
+ "gap_not_known": [
+  0.0014,
+  -0.0096,
+  0.0127
+ ],
+ "pred_not_known": [
+  0.0289,
+  0.0187,
+  0.0399
+ ],
+ "ctrl_not_known": [
+  0.0275,
+  0.0189,
+  0.0367
+ ],
+ "cost_usd": 0.0092,
+ "answers": [
+  {
+   "row": 1229,
+   "kind": "pred",
+   "question": "Who is Connor Bedard?",
+   "answer": "Hockey's Brightest Young Star",
+   "fact": [
+    "Connor Bedard",
+    "is",
+    "Hockey's Brightest Young Star"
+   ],
+   "batch": 2,
+   "closed_book": "Chicago Blackhawks center",
+   "known": false
+  },
+  {
+   "row": 2244,
+   "kind": "pred",
+   "question": "Who is Caroline Ellison?",
+   "answer": "Ex-girlfriend of Sam Bankman-Fried",
+   "fact": [
+    "Caroline Ellison",
+    "is",
+    "ex-girlfriend of Sam Bankman-Fried"
+   ],
+   "batch": 1,
+   "closed_book": "Former FTX CFO",
+   "known": false
+  },
+  {
+   "row": 1330,
+   "kind": "pred",
+   "question": "What was the final score of the match?",
+   "answer": "1-1",
+   "fact": [
+    "Match",
+    "final_score",
+    "1-1"
+   ],
+   "batch": 5,
+   "closed_book": "Information missing",
+   "known": false
+  },
+  {
+   "row": 72,
+   "kind": "pred",
+   "question": "When did the game between the Jets and Raiders take place?",
+   "answer": "Sunday, Nov. 12",
+   "fact": [
+    "Jets vs. Raiders game",
+    "date",
+    "Sunday, Nov. 12"
+   ],
+   "batch": 5,
+   "closed_book": "Multiple dates since 2020",
+   "known": false
+  },
+  {
+   "row": 868,
+   "kind": "pred",
+   "question": "Who is the coach of the Detroit Lions?",
+   "answer": "Dan Campbell",
+   "fact": [
+    "Detroit Lions",
+    "coach",
+    "Dan Campbell"
+   ],
+   "batch": 4,
+   "closed_book": "Dan Campbell",
+   "known": true
+  },
+  {
+   "row": 1538,
+   "kind": "pred",
+   "question": "What is the battery life of the Sony WH-1000XM4 headphones?",
+   "answer": "up to 30 hours",
+   "fact": [
+    "Sony WH-1000XM4",
+    "has_feature",
+    "up to 30 hours of battery life"
+   ],
+   "batch": 1,
+   "closed_book": "30 hours",
+   "known": true
+  },
+  {
+   "row": 1464,
+   "kind": "pred",
+   "question": "Who is the developer or publisher of Fortnite?",
+   "answer": "Epic Games",
+   "fact": [
+    "Epic Games",
+    "created",
+    "Fortnite"
+   ],
+   "batch": 4,
+   "closed_book": "Epic Games",
+   "known": true
+  },
+  {
+   "row": 1248,
+   "kind": "pred",
+   "question": "What is Tye Brady's occupation?",
+   "answer": "Chief technologist for robotics",
+   "fact": [
+    "Tye Brady",
+    "position",
+    "chief technologist for robotics"
+   ],
+   "batch": 4,
+   "closed_book": "NFL wide receiver",
+   "known": false
+  },
+  {
+   "row": 957,
+   "kind": "pred",
+   "question": "Who is the coach of Manchester United mentioned in the passage?",
+   "answer": "Ten Hag",
+   "fact": [
+    "Manchester United",
+    "coach",
+    "Ten Hag"
+   ],
+   "batch": 5,
+   "closed_book": "Cannot determine without passage",
+   "known": false
+  },
+  {
+   "row": 1456,
+   "kind": "pred",
+   "question": "Who is the coach of the Vikings?",
+   "answer": "Kevin O'Connell",
+   "fact": [
+    "Vikings",
+    "coach",
+    "Kevin O'Connell"
+   ],
+   "batch": 6,
+   "closed_book": "Kevin O'Connell",
+   "known": true
+  },
+  {
+   "row": 1169,
+   "kind": "pred",
+   "question": "What is the projected performance or reason to be cautious about Kenneth Walker III?",
+   "answer": "An oblique injury",
+   "fact": [
+    "Kenneth Walker III",
+    "has_feature",
+    "oblique injury"
+   ],
+   "batch": 6,
+   "closed_book": "Injury risk and pass protection",
+   "known": false
+  },
+  {
+   "row": 1669,
+   "kind": "pred",
+   "question": "Who does Logan Thomas play for?",
+   "answer": "Commanders",
+   "fact": [
+    "Logan Thomas",
+    "works_for",
+    "Commanders"
+   ],
+   "batch": 2,
+   "closed_book": "Washington Commanders",
+   "known": true
+  },
+  {
+   "row": 713,
+   "kind": "pred",
+   "question": "What is Erling Haaland's nationality?",
+   "answer": "Norway",
+   "fact": [
+    "Erling Haaland",
+    "nationality",
+    "Norway"
+   ],
+   "batch": 6,
+   "closed_book": "Norwegian",
+   "known": true
+  },
+  {
+   "row": 1493,
+   "kind": "pred",
+   "question": "Who is the CEO of OpenAI?",
+   "answer": "Sam Altman",
+   "fact": [
+    "OpenAI",
+    "has_ceo",
+    "Sam Altman"
+   ],
+   "batch": 7,
+   "closed_book": "Sam Altman",
+   "known": true
+  },
+  {
+   "row": 561,
+   "kind": "pred",
+   "question": "What team does Patrick Mahomes play for?",
+   "answer": "Kansas City Chiefs",
+   "fact": [
+    "Patrick Mahomes",
+    "works_for",
+    "Kansas City Chiefs"
+   ],
+   "batch": 2,
+   "closed_book": "Kansas City Chiefs",
+   "known": true
+  },
+  {
+   "row": 941,
+   "kind": "pred",
+   "question": "Who is the CEO of the Miami Dolphins?",
+   "answer": "Tua Tagovailoa",
+   "fact": [
+    "Miami Dolphins",
+    "has_ceo",
+    "Tua Tagovailoa"
+   ],
+   "batch": 3,
+   "closed_book": "Stephen M. Ross",
+   "known": false
+  },
+  {
+   "row": 2076,
+   "kind": "pred",
+   "question": "Who is the CEO of Meta?",
+   "answer": "Mark Zuckerberg",
+   "fact": [
+    "Meta",
+    "has_ceo",
+    "Mark Zuckerberg"
+   ],
+   "batch": 2,
+   "closed_book": "Mark Zuckerberg",
+   "known": true
+  },
+  {
+   "row": 252,
+   "kind": "pred",
+   "question": "What are the features offered by BetMGM Sportsbook?",
+   "answer": "Boosted bets, in-game betting, and Same Game Parlays",
+   "fact": [
+    "BetMGM",
+    "has_feature",
+    "boosted bets, in-game betting, Same Game Parlays"
+   ],
+   "batch": 1,
+   "closed_book": "Live betting, same-game parlays, cash-out",
+   "known": false
+  },
+  {
+   "row": 1754,
+   "kind": "pred",
+   "question": "Who is the owner of Chelsea?",
+   "answer": "Todd Boehly",
+   "fact": [
+    "Chelsea",
+    "owned_by",
+    "Todd Boehly"
+   ],
+   "batch": 5,
+   "closed_book": "Clearlake Capital",
+   "known": false
+  },
+  {
+   "row": 844,
+   "kind": "pred",
+   "question": "Who does McCaffrey play for?",
+   "answer": "49ers",
+   "fact": [
+    "Christian McCaffrey",
+    "works_for",
+    "49ers"
+   ],
+   "batch": 2,
+   "closed_book": "San Francisco 49ers",
+   "known": true
+  },
+  {
+   "row": 1587,
+   "kind": "pred",
+   "question": "Who is the coach of the Los Angeles Rams?",
+   "answer": "Sean McVay",
+   "fact": [
+    "Sean McVay",
+    "coach",
+    "Los Angeles Rams"
+   ],
+   "batch": 8,
+   "closed_book": "Sean McVay",
+   "known": true
+  },
+  {
+   "row": 1718,
+   "kind": "pred",
+   "question": "What is the full name of the husband mentioned in the passage?",
+   "answer": "Liam Neeson",
+   "fact": [
+    "Liam Neeson",
+    "positioned_as",
+    "husband"
+   ],
+   "batch": 7,
+   "closed_book": "Cannot determine without text",
+   "known": false
+  },
+  {
+   "row": 591,
+   "kind": "pred",
+   "question": "Who is the coach of the Panthers?",
+   "answer": "Thomas Brown",
+   "fact": [
+    "Panthers",
+    "coach",
+    "Thomas Brown"
+   ],
+   "batch": 5,
+   "closed_book": "Depends on the sport",
+   "known": false
+  },
+  {
+   "row": 959,
+   "kind": "pred",
+   "question": "What is Sam Bankman-Fried's occupation?",
+   "answer": "good guy",
+   "fact": [
+    "Sam Bankman-Fried",
+    "occupation",
+    "good guy"
+   ],
+   "batch": 2,
+   "closed_book": "Former crypto executive",
+   "known": false
+  },
+  {
+   "row": 1992,
+   "kind": "pred",
+   "question": "Who is the manager of the USMNT?",
+   "answer": "Gregg Berhalter",
+   "fact": [
+    "Gregg Berhalter",
+    "coach",
+    "USMNT"
+   ],
+   "batch": 2,
+   "closed_book": "Greg Ryan",
+   "known": false
+  },
+  {
+   "row": 193,
+   "kind": "pred",
+   "question": "Who is the CEO of Chelsea?",
+   "answer": "Mauricio Pochettino",
+   "fact": [
+    "Chelsea",
+    "has_ceo",
+    "Mauricio Pochettino"
+   ],
+   "batch": 6,
+   "closed_book": "Richard Masters",
+   "known": false
+  },
+  {
+   "row": 1066,
+   "kind": "pred",
+   "question": "Who is the manager of Manchester United?",
+   "answer": "Ten Hag",
+   "fact": [
+    "Manchester United",
+    "managed_by",
+    "Ten Hag"
+   ],
+   "batch": 7,
+   "closed_book": "No permanent manager",
+   "known": false
+  },
+  {
+   "row": 1415,
+   "kind": "pred",
+   "question": "What is the nationality of Lionel Scaloni?",
+   "answer": "Argentine",
+   "fact": [
+    "Lionel Scaloni",
+    "nationality",
+    "Argentine"
+   ],
+   "batch": 2,
+   "closed_book": "Argentine",
+   "known": true
+  },
+  {
+   "row": 1662,
+   "kind": "pred",
+   "question": "What is the birthplace of Cole Palmer?",
+   "answer": "Wythenshawe",
+   "fact": [
+    "Cole Palmer",
+    "born_in",
+    "Wythenshawe"
+   ],
+   "batch": 5,
+   "closed_book": "Croydon, London",
+   "known": false
+  },
+  {
+   "row": 1817,
+   "kind": "pred",
+   "question": "Who is the coach of Ohio State?",
+   "answer": "Ryan Day",
+   "fact": [
+    "Ohio State",
+    "coach",
+    "Ryan Day"
+   ],
+   "batch": 5,
+   "closed_book": "Ryan Day",
+   "known": true
+  },
+  {
+   "row": 2236,
+   "kind": "pred",
+   "question": "What is the occupation of Tye Brady?",
+   "answer": "Chief technologist for robotics",
+   "fact": [
+    "Tye Brady",
+    "position",
+    "chief technologist for robotics"
+   ],
+   "batch": 4,
+   "closed_book": "NFL Wide Receiver",
+   "known": false
+  },
+  {
+   "row": 1358,
+   "kind": "pred",
+   "question": "What is the occupation of Geno Smith?",
+   "answer": "quarterback",
+   "fact": [
+    "Geno Smith",
+    "positioned_as",
+    "quarterback"
+   ],
+   "batch": 7,
+   "closed_book": "Professional Football Player",
+   "known": false
+  },
+  {
+   "row": 967,
+   "kind": "pred",
+   "question": "What is the nationality of Erik ten Hag?",
+   "answer": "Dutch",
+   "fact": [
+    "Erik ten Hag",
+    "nationality",
+    "Dutch"
+   ],
+   "batch": 8,
+   "closed_book": "Dutch",
+   "known": true
+  },
+  {
+   "row": 698,
+   "kind": "pred",
+   "question": "What is the occupation of Courtland Sutton?",
+   "answer": "wide receiver",
+   "fact": [
+    "Courtland Sutton",
+    "position",
+    "wide receiver"
+   ],
+   "batch": 6,
+   "closed_book": "NFL wide receiver",
+   "known": true
+  },
+  {
+   "row": 1649,
+   "kind": "pred",
+   "question": "What is the lowest price tracked for the Apple Watch Ultra 2?",
+   "answer": "$69",
+   "fact": [
+    "Apple Watch Ultra 2",
+    "price",
+    "$69"
+   ],
+   "batch": 2,
+   "closed_book": "$799",
+   "known": false
+  },
+  {
+   "row": 2439,
+   "kind": "pred",
+   "question": "Which team does the player Jaylen Waddle play for?",
+   "answer": "Miami Dolphins",
+   "fact": [
+    "Jaylen Waddle",
+    "plays_for",
+    "Miami Dolphins"
+   ],
+   "batch": 2,
+   "closed_book": "Miami Dolphins",
+   "known": true
+  },
+  {
+   "row": 1359,
+   "kind": "pred",
+   "question": "When was Super Mario Bros. Wonder released?",
+   "answer": "2012",
+   "fact": [
+    "Super Mario Bros. Wonder",
+    "released_in_year",
+    "2012"
+   ],
+   "batch": 3,
+   "closed_book": "October 28, 2023",
+   "known": false
+  },
+  {
+   "row": 1543,
+   "kind": "pred",
+   "question": "What is the release date of Diablo 4?",
+   "answer": "2023-10-31",
+   "fact": [
+    "Diablo 4",
+    "release_date",
+    "2023-10-31"
+   ],
+   "batch": 3,
+   "closed_book": "June 6, 2023",
+   "known": false
+  },
+  {
+   "row": 2354,
+   "kind": "pred",
+   "question": "What is the source of the article?",
+   "answer": "Fortune",
+   "fact": [
+    "Article",
+    "published_by",
+    "Fortune"
+   ],
+   "batch": 8,
+   "closed_book": "Insufficient information",
+   "known": false
+  },
+  {
+   "row": 134,
+   "kind": "pred",
+   "question": "What is the genre of Anatomy of a Fall?",
+   "answer": "courtroom thriller",
+   "fact": [
+    "Anatomy of a Fall",
+    "genre",
+    "courtroom thriller"
+   ],
+   "batch": 1,
+   "closed_book": "Crime thriller drama",
+   "known": false
+  },
+  {
+   "row": 35,
+   "kind": "pred",
+   "question": "Which specific health sensors does the Apple Watch SE lack?",
+   "answer": "Blood oxygen sensing",
+   "fact": [
+    "Apple Watch SE",
+    "lacks_feature",
+    "blood oxygen sensing"
+   ],
+   "batch": 7,
+   "closed_book": "ECG, SpO2, temperature",
+   "known": false
+  },
+  {
+   "row": 221,
+   "kind": "pred",
+   "question": "What is the current status of the NCAA investigation into the sign-stealing operation?",
+   "answer": "will continue",
+   "fact": [
+    "NCAA investigation",
+    "status",
+    "will continue"
+   ],
+   "batch": 5,
+   "closed_book": "Closed with penalties",
+   "known": false
+  },
+  {
+   "row": 2257,
+   "kind": "pred",
+   "question": "Who is the CEO of Epic Games?",
+   "answer": "Tim Sweeney",
+   "fact": [
+    "Tim Sweeney",
+    "has_ceo",
+    "Epic Games"
+   ],
+   "batch": 5,
+   "closed_book": "Tim Sweeney",
+   "known": true
+  },
+  {
+   "row": 8,
+   "kind": "pred",
+   "question": "Who authored the article?",
+   "answer": "Sean Hollister",
+   "fact": [
+    "article",
+    "written_by",
+    "Sean Hollister"
+   ],
+   "batch": 6,
+   "closed_book": "Need article title",
+   "known": false
+  },
+  {
+   "row": 1857,
+   "kind": "pred",
+   "question": "Who is the CEO of Inter Miami?",
+   "answer": "Chris Henderson",
+   "fact": [
+    "Inter Miami",
+    "has_ceo",
+    "Chris Henderson"
+   ],
+   "batch": 1,
+   "closed_book": "Jorge Mas",
+   "known": false
+  },
+  {
+   "row": 823,
+   "kind": "pred",
+   "question": "Which company developed Super Mario Bros. Wonder?",
+   "answer": "Nintendo EPD",
+   "fact": [
+    "Super Mario Bros. Wonder",
+    "developer",
+    "Nintendo EPD"
+   ],
+   "batch": 3,
+   "closed_book": "Nintendo",
+   "known": false
+  },
+  {
+   "row": 1295,
+   "kind": "pred",
+   "question": "Who are the creators of Super Mario Bros. Wonder?",
+   "answer": "Nintendo EPD",
+   "fact": [
+    "Super Mario Bros. Wonder",
+    "developer",
+    "Nintendo EPD"
+   ],
+   "batch": 3,
+   "closed_book": "Shuntaro Furukawa and Takashi Tezuka",
+   "known": false
+  },
+  {
+   "row": 1700,
+   "kind": "pred",
+   "question": "What is the projected point total for Shohei Ohtani?",
+   "answer": "600000000",
+   "fact": [
+    "Shohei Ohtani",
+    "projected_points",
+    "600000000"
+   ],
+   "batch": 7,
+   "closed_book": "140-160 points",
+   "known": false
+  },
+  {
+   "row": 648,
+   "kind": "pred",
+   "question": "When was Tears of the Kingdom released?",
+   "answer": "2023",
+   "fact": [
+    "Tears of the Kingdom",
+    "released_in_year",
+    "2023"
+   ],
+   "batch": 3,
+   "closed_book": "May 12, 2023",
+   "known": true
+  },
+  {
+   "row": 450,
+   "kind": "pred",
+   "question": "What is the full name of the news source that published this article?",
+   "answer": "Fortune",
+   "fact": [
+    "Article",
+    "published_by",
+    "Fortune"
+   ],
+   "batch": 8,
+   "closed_book": "Unable to determine",
+   "known": false
+  },
+  {
+   "row": 1176,
+   "kind": "pred",
+   "question": "What is the specific release date of the Diablo 4 game mentioned?",
+   "answer": "2023-10-31",
+   "fact": [
+    "Diablo 4",
+    "release_date",
+    "2023-10-31"
+   ],
+   "batch": 3,
+   "closed_book": "June 6, 2023",
+   "known": false
+  },
+  {
+   "row": 637,
+   "kind": "pred",
+   "question": "Which organization does Tye Brady work for?",
+   "answer": "Amazon",
+   "fact": [
+    "Tye Brady",
+    "works_for",
+    "Amazon"
+   ],
+   "batch": 4,
+   "closed_book": "Arizona Cardinals",
+   "known": false
+  },
+  {
+   "row": 1701,
+   "kind": "pred",
+   "question": "Which team does Shohei Ohtani play for now?",
+   "answer": "Los Angeles Dodgers",
+   "fact": [
+    "Shohei Ohtani",
+    "team",
+    "Los Angeles Dodgers"
+   ],
+   "batch": 8,
+   "closed_book": "Los Angeles Dodgers",
+   "known": true
+  },
+  {
+   "row": 70,
+   "kind": "pred",
+   "question": "What is Travis Kelce's profession?",
+   "answer": "tight end",
+   "fact": [
+    "Travis Kelce",
+    "position",
+    "tight end"
+   ],
+   "batch": 8,
+   "closed_book": "Professional football player",
+   "known": false
+  },
+  {
+   "row": 1894,
+   "kind": "pred",
+   "question": "What is the release year of Diablo 4?",
+   "answer": "2023",
+   "fact": [
+    "Diablo 4",
+    "release_date",
+    "2023-10-31"
+   ],
+   "batch": 3,
+   "closed_book": "2023",
+   "known": true
+  },
+  {
+   "row": 2020,
+   "kind": "pred",
+   "question": "Who is the CEO of Pebble?",
+   "answer": "Gabor Cselle",
+   "fact": [
+    "Pebble",
+    "has_ceo",
+    "Gabor Cselle"
+   ],
+   "batch": 3,
+   "closed_book": "Eric Migicovsky",
+   "known": false
+  },
+  {
+   "row": 441,
+   "kind": "pred",
+   "question": "Who is the coach of the San Francisco 49ers?",
+   "answer": "Kyle Shanahan",
+   "fact": [
+    "Kyle Shanahan",
+    "coach",
+    "San Francisco 49ers"
+   ],
+   "batch": 3,
+   "closed_book": "None",
+   "known": false
+  },
+  {
+   "row": 1368,
+   "kind": "pred",
+   "question": "What is the specific amount of money Shohei Ohtani will receive in his new contract?",
+   "answer": "$700 million",
+   "fact": [
+    "Shohei Ohtani",
+    "contract_value",
+    "$700 million"
+   ],
+   "batch": 7,
+   "closed_book": "$700 million",
+   "known": true
+  },
+  {
+   "row": 1796,
+   "kind": "pred",
+   "question": "What is the nationality of Erik ten Hag?",
+   "answer": "Dutch",
+   "fact": [
+    "Erik ten Hag",
+    "nationality",
+    "Dutch"
+   ],
+   "batch": 8,
+   "closed_book": "Dutch",
+   "known": true
+  },
+  {
+   "row": 930,
+   "kind": "pred",
+   "question": "Who is the CEO of Epic Games?",
+   "answer": "Tim Sweeney",
+   "fact": [
+    "Tim Sweeney",
+    "has_ceo",
+    "Epic Games"
+   ],
+   "batch": 4,
+   "closed_book": "Tim Sweeney",
+   "known": true
+  },
+  {
+   "row": 736,
+   "kind": "pred",
+   "question": "What is the price of the Anker MagGo 637?",
+   "answer": "$60",
+   "fact": [
+    "Anker MagGo 637",
+    "price",
+    "$60"
+   ],
+   "batch": 2,
+   "closed_book": "$40-$60 USD",
+   "known": false
+  },
+  {
+   "row": 2381,
+   "kind": "pred",
+   "question": "What is the current status of Will Smith and Jada Pinkett Smith's relationship?",
+   "answer": "Separated",
+   "fact": [
+    "Will Smith",
+    "separated_from",
+    "Jada Pinkett Smith"
+   ],
+   "batch": 2,
+   "closed_book": "Separated",
+   "known": true
+  },
+  {
+   "row": 1351,
+   "kind": "pred",
+   "question": "What is the win-loss record of the Seattle Seahawks?",
+   "answer": "6-7",
+   "fact": [
+    "Seattle Seahawks",
+    "status",
+    "6-7"
+   ],
+   "batch": 8,
+   "closed_book": "200+ wins, 200+ losses",
+   "known": false
+  },
+  {
+   "row": 1387,
+   "kind": "pred",
+   "question": "What is the full name of the company that owns Google?",
+   "answer": "Alphabet",
+   "fact": [
+    "Google",
+    "parent_company",
+    "Alphabet"
+   ],
+   "batch": 5,
+   "closed_book": "Alphabet Inc.",
+   "known": true
+  },
+  {
+   "row": 1923,
+   "kind": "pred",
+   "question": "When was Super Mario Bros. Wonder released?",
+   "answer": "2012",
+   "fact": [
+    "Super Mario Bros. Wonder",
+    "released_in_year",
+    "2012"
+   ],
+   "batch": 3,
+   "closed_book": "October 28, 2023",
+   "known": false
+  },
+  {
+   "row": 1745,
+   "kind": "pred",
+   "question": "What is the nationality of Erik ten Hag?",
+   "answer": "Dutch",
+   "fact": [
+    "Erik ten Hag",
+    "nationality",
+    "Dutch"
+   ],
+   "batch": 8,
+   "closed_book": "Dutch",
+   "known": true
+  },
+  {
+   "row": 119,
+   "kind": "pred",
+   "question": "What is the maximum charging wattage for the Anker MagGo 637?",
+   "answer": "140W",
+   "fact": [
+    "Anker MagGo 637",
+    "has_feature",
+    "140W"
+   ],
+   "batch": 2,
+   "closed_book": "15W",
+   "known": false
+  },
+  {
+   "row": 620,
+   "kind": "pred",
+   "question": "When did the Apple Watch Series 9 debut?",
+   "answer": "2023",
+   "fact": [
+    "Apple Watch Series 9",
+    "released_in_year",
+    "2023"
+   ],
+   "batch": 6,
+   "closed_book": "September 22, 2023",
+   "known": true
+  },
+  {
+   "row": 934,
+   "kind": "pred",
+   "question": "Where is Soldier Field located?",
+   "answer": "Chicago",
+   "fact": [
+    "Soldier Field",
+    "located_in",
+    "Chicago"
+   ],
+   "batch": 1,
+   "closed_book": "Chicago, Illinois",
+   "known": true
+  },
+  {
+   "row": 1877,
+   "kind": "pred",
+   "question": "Who is the CEO of OpenAI?",
+   "answer": "Sam Altman",
+   "fact": [
+    "OpenAI",
+    "has_ceo",
+    "Sam Altman"
+   ],
+   "batch": 7,
+   "closed_book": "Sam Altman",
+   "known": true
+  },
+  {
+   "row": 1551,
+   "kind": "pred",
+   "question": "Which team does the player Wilson play for?",
+   "answer": "Jets",
+   "fact": [
+    "Wilson",
+    "team",
+    "Jets"
+   ],
+   "batch": 1,
+   "closed_book": "Cannot be determined",
+   "known": false
+  },
+  {
+   "row": 2247,
+   "kind": "pred",
+   "question": "Who is the CEO of OpenAI?",
+   "answer": "Sam Altman",
+   "fact": [
+    "OpenAI",
+    "has_ceo",
+    "Sam Altman"
+   ],
+   "batch": 6,
+   "closed_book": "Sam Altman",
+   "known": true
+  },
+  {
+   "row": 1379,
+   "kind": "pred",
+   "question": "What is the price of the ESR travel kit?",
+   "answer": "$40",
+   "fact": [
+    "ESR travel kit",
+    "price",
+    "$40"
+   ],
+   "batch": 2,
+   "closed_book": "$15 to $40",
+   "known": false
+  },
+  {
+   "row": 350,
+   "kind": "pred",
+   "question": "Who is the host of the show Morning Kombat?",
+   "answer": "Brian Campbell and Luke Thomas",
+   "fact": [
+    "Morning Kombat",
+    "hosted_by",
+    "Brian Campbell"
+   ],
+   "batch": 7,
+   "closed_book": "Steve Price and Mark Hammond",
+   "known": false
+  },
+  {
+   "row": 955,
+   "kind": "pred",
+   "question": "What company does Tye Brady work for?",
+   "answer": "Amazon",
+   "fact": [
+    "Tye Brady",
+    "works_for",
+    "Amazon"
+   ],
+   "batch": 4,
+   "closed_book": "Indianapolis Colts",
+   "known": false
+  },
+  {
+   "row": 1663,
+   "kind": "pred",
+   "question": "Which company does Tye Brady work for?",
+   "answer": "Amazon",
+   "fact": [
+    "Tye Brady",
+    "works_for",
+    "Amazon"
+   ],
+   "batch": 4,
+   "closed_book": "New York Giants",
+   "known": false
+  },
+  {
+   "row": 63,
+   "kind": "pred",
+   "question": "Who developed Super Mario Bros. Wonder?",
+   "answer": "Nintendo EPD",
+   "fact": [
+    "Super Mario Bros. Wonder",
+    "developer",
+    "Nintendo EPD"
+   ],
+   "batch": 3,
+   "closed_book": "Nintendo EPD",
+   "known": true
+  },
+  {
+   "row": 2324,
+   "kind": "pred",
+   "question": "When exactly did the attack occur?",
+   "answer": "2023-10-07",
+   "fact": [
+    "Hamas",
+    "invaded_on_date",
+    "2023-10-07"
+   ],
+   "batch": 1,
+   "closed_book": "Insufficient information",
+   "known": false
+  },
+  {
+   "row": 696,
+   "kind": "pred",
+   "question": "What injury did Kenneth Walker III suffer?",
+   "answer": "oblique injury",
+   "fact": [
+    "Kenneth Walker III",
+    "has_feature",
+    "oblique injury"
+   ],
+   "batch": 7,
+   "closed_book": "Torn right ACL",
+   "known": false
+  },
+  {
+   "row": 1927,
+   "kind": "pred",
+   "question": "When was Operation Protective Edge conducted?",
+   "answer": "2014",
+   "fact": [
+    "Operation Protective Edge",
+    "occurred_in_year",
+    "2014"
+   ],
+   "batch": 5,
+   "closed_book": "July 8 to August 26, 2014",
+   "known": true
+  },
+  {
+   "row": 220,
+   "kind": "pred",
+   "question": "Who is the CEO of Epic Games?",
+   "answer": "Tim Sweeney",
+   "fact": [
+    "Tim Sweeney",
+    "has_ceo",
+    "Epic Games"
+   ],
+   "batch": 5,
+   "closed_book": "Tim Sweeney",
+   "known": true
+  },
+  {
+   "row": 1769,
+   "kind": "pred",
+   "question": "Who is the CEO of Inter Miami?",
+   "answer": "Chris Henderson",
+   "fact": [
+    "Inter Miami",
+    "has_ceo",
+    "Chris Henderson"
+   ],
+   "batch": 1,
+   "closed_book": "Jorge Mas",
+   "known": false
+  },
+  {
+   "row": 2099,
+   "kind": "pred",
+   "question": "What is the specific occupation of Jeseo Park?",
+   "answer": "economist",
+   "fact": [
+    "Jeseo Park",
+    "occupation",
+    "economist"
+   ],
+   "batch": 1,
+   "closed_book": "Singer and actress",
+   "known": false
+  },
+  {
+   "row": 1189,
+   "kind": "pred",
+   "question": "Where was the game played?",
+   "answer": "Lambeau Field",
+   "fact": [
+    "Game",
+    "located_in",
+    "Lambeau Field"
+   ],
+   "batch": 6,
+   "closed_book": "Unknown context",
+   "known": false
+  },
+  {
+   "row": 1145,
+   "kind": "pred",
+   "question": "Who is the CEO of Inter Miami?",
+   "answer": "Chris Henderson",
+   "fact": [
+    "Inter Miami",
+    "has_ceo",
+    "Chris Henderson"
+   ],
+   "batch": 1,
+   "closed_book": "Jorge Mas",
+   "known": false
+  },
+  {
+   "row": 2162,
+   "kind": "pred",
+   "question": "What is the full name of the person who is the CEO of X?",
+   "answer": "Elon Musk",
+   "fact": [
+    "X",
+    "has_ceo",
+    "Elon Musk"
+   ],
+   "batch": 2,
+   "closed_book": "Elon Musk",
+   "known": true
+  },
+  {
+   "row": 655,
+   "kind": "pred",
+   "question": "Who developed or published Super Mario Bros. Wonder?",
+   "answer": "Nintendo EPD",
+   "fact": [
+    "Super Mario Bros. Wonder",
+    "developer",
+    "Nintendo EPD"
+   ],
+   "batch": 3,
+   "closed_book": "Nintendo",
+   "known": false
+  },
+  {
+   "row": 1623,
+   "kind": "pred",
+   "question": "What is the specific occupation of Tye Brady?",
+   "answer": "chief technologist for robotics",
+   "fact": [
+    "Tye Brady",
+    "position",
+    "chief technologist for robotics"
+   ],
+   "batch": 4,
+   "closed_book": "NFL Wide Receiver",
+   "known": false
+  },
+  {
+   "row": 149,
+   "kind": "pred",
+   "question": "What is the nationality of Yann LeCun?",
+   "answer": "French",
+   "fact": [
+    "Yann LeCun",
+    "nationality",
+    "French"
+   ],
+   "batch": 5,
+   "closed_book": "French",
+   "known": true
+  },
+  {
+   "row": 2501,
+   "kind": "pred",
+   "question": "Who is the CEO of Meta?",
+   "answer": "Mark Zuckerberg",
+   "fact": [
+    "Meta",
+    "has_ceo",
+    "Mark Zuckerberg"
+   ],
+   "batch": 3,
+   "closed_book": "Mark Zuckerberg",
+   "known": true
+  },
+  {
+   "row": 809,
+   "kind": "pred",
+   "question": "Who created Super Mario Bros. Wonder?",
+   "answer": "Nintendo EPD",
+   "fact": [
+    "Super Mario Bros. Wonder",
+    "developer",
+    "Nintendo EPD"
+   ],
+   "batch": 3,
+   "closed_book": "Nintendo EPD",
+   "known": true
+  },
+  {
+   "row": 500,
+   "kind": "pred",
+   "question": "Where is Manchester United located?",
+   "answer": "Manchester",
+   "fact": [
+    "Manchester United",
+    "located_in",
+    "Manchester"
+   ],
+   "batch": 4,
+   "closed_book": "Manchester, England",
+   "known": true
+  },
+  {
+   "row": 1668,
+   "kind": "pred",
+   "question": "What is the nationality of Yoshinobu Yamamoto?",
+   "answer": "Japanese",
+   "fact": [
+    "Yoshinobu Yamamoto",
+    "nationality",
+    "Japanese"
+   ],
+   "batch": 8,
+   "closed_book": "Japanese",
+   "known": true
+  },
+  {
+   "row": 2139,
+   "kind": "pred",
+   "question": "What is the price of the Echo Show 8?",
+   "answer": "$105",
+   "fact": [
+    "Echo Show 8",
+    "price",
+    "$105"
+   ],
+   "batch": 1,
+   "closed_book": "$99.99 to $129.99",
+   "known": false
+  },
+  {
+   "row": 2017,
+   "kind": "pred",
+   "question": "What team does Joe Mixon play for?",
+   "answer": "Cincinnati Bengals",
+   "fact": [
+    "Joe Mixon",
+    "works_for",
+    "Cincinnati Bengals"
+   ],
+   "batch": 5,
+   "closed_book": "Cincinnati Bengals",
+   "known": true
+  },
+  {
+   "row": 1919,
+   "kind": "pred",
+   "question": "Who is the CEO of Inter Miami?",
+   "answer": "Chris Henderson",
+   "fact": [
+    "Inter Miami",
+    "has_ceo",
+    "Chris Henderson"
+   ],
+   "batch": 1,
+   "closed_book": "Jorge Mas",
+   "known": false
+  },
+  {
+   "row": 1475,
+   "kind": "pred",
+   "question": "Which platforms is Super Mario Bros. Wonder available on?",
+   "answer": "Nintendo Switch",
+   "fact": [
+    "Super Mario Bros. Wonder",
+    "available_on",
+    "Nintendo Switch"
+   ],
+   "batch": 3,
+   "closed_book": "Nintendo Switch",
+   "known": true
+  },
+  {
+   "row": 794,
+   "kind": "pred",
+   "question": "Where is Alameda Research located?",
+   "answer": "Alameda County",
+   "fact": [
+    "Alameda Research",
+    "located_in",
+    "Alameda County"
+   ],
+   "batch": 2,
+   "closed_book": "Miami, Florida",
+   "known": false
+  },
+  {
+   "row": 1049,
+   "kind": "pred",
+   "question": "Who is Taylor Swift's partner mentioned in the rumors?",
+   "answer": "Travis Kelce",
+   "fact": [
+    "Travis Kelce",
+    "partnered_with",
+    "Taylor Swift"
+   ],
+   "batch": 8,
+   "closed_book": "Travis Kelce",
+   "known": true
+  },
+  {
+   "row": 1182,
+   "kind": "pred",
+   "question": "Who does Lawrence play for?",
+   "answer": "Jacksonville Jaguars",
+   "fact": [
+    "Trevor Lawrence",
+    "works_for",
+    "Jacksonville Jaguars"
+   ],
+   "batch": 2,
+   "closed_book": "Depends on the specific person",
+   "known": false
+  },
+  {
+   "row": 676,
+   "kind": "pred",
+   "question": "Who is the coach of the Panthers?",
+   "answer": "Thomas Brown",
+   "fact": [
+    "Panthers",
+    "coach",
+    "Thomas Brown"
+   ],
+   "batch": 5,
+   "closed_book": "Depends on the sport",
+   "known": false
+  },
+  {
+   "row": 1095,
+   "kind": "pred",
+   "question": "Who is the manager of Newcastle United?",
+   "answer": "Eddie Howe",
+   "fact": [
+    "Eddie Howe",
+    "coach",
+    "Newcastle United"
+   ],
+   "batch": 8,
+   "closed_book": "Eddie Howe",
+   "known": true
+  },
+  {
+   "row": 2416,
+   "kind": "pred",
+   "question": "What is CeeDee Lamb's team?",
+   "answer": "Dallas Cowboys",
+   "fact": [
+    "CeeDee Lamb",
+    "team",
+    "Dallas Cowboys"
+   ],
+   "batch": 8,
+   "closed_book": "Dallas Cowboys",
+   "known": true
+  },
+  {
+   "row": 2339,
+   "kind": "pred",
+   "question": "Who is the head coach of the Vikings?",
+   "answer": "Kevin O'Connell",
+   "fact": [
+    "Vikings",
+    "coach",
+    "Kevin O'Connell"
+   ],
+   "batch": 6,
+   "closed_book": "Kevin O'Connell",
+   "known": true
+  },
+  {
+   "row": 65,
+   "kind": "pred",
+   "question": "When was Anthropic founded?",
+   "answer": "2021",
+   "fact": [
+    "Anthropic",
+    "founded_in_year",
+    "2021"
+   ],
+   "batch": 7,
+   "closed_book": "2021",
+   "known": true
+  },
+  {
+   "row": 1247,
+   "kind": "pred",
+   "question": "What is the projected performance or reason to be cautious about Devin Singletary?",
+   "answer": "Projected for 8.7 points",
+   "fact": [
+    "Devin Singletary",
+    "projected_points",
+    "8.7"
+   ],
+   "batch": 6,
+   "closed_book": "Durability and reduced role",
+   "known": false
+  },
+  {
+   "row": 659,
+   "kind": "pred",
+   "question": "Who is the CEO of Inter Miami?",
+   "answer": "Chris Henderson",
+   "fact": [
+    "Inter Miami",
+    "has_ceo",
+    "Chris Henderson"
+   ],
+   "batch": 2,
+   "closed_book": "Jorge Mas",
+   "known": false
+  },
+  {
+   "row": 2518,
+   "kind": "random_fit",
+   "question": "Who is the coach of the Newcastle United?",
+   "answer": "Eddie Howe",
+   "fact": [
+    "Eddie Howe",
+    "coach",
+    "Newcastle United"
+   ],
+   "batch": 8,
+   "closed_book": "Eddie Howe",
+   "known": true
+  },
+  {
+   "row": 2110,
+   "kind": "random_fit",
+   "question": "Where can the Tekton Everybit Tech Rescue Kit be purchased?",
+   "answer": "Amazon",
+   "fact": [
+    "Tekton Everybit Tech Rescue Kit",
+    "available_on",
+    "Amazon"
+   ],
+   "batch": 6,
+   "closed_book": "Official website, Amazon, auto parts stores",
+   "known": false
+  },
+  {
+   "row": 1894,
+   "kind": "random_fit",
+   "question": "Who developed Diablo 4?",
+   "answer": "Blizzard Entertainment",
+   "fact": [
+    "Diablo 4",
+    "developer",
+    "Blizzard Entertainment"
+   ],
+   "batch": 3,
+   "closed_book": "Blizzard Entertainment",
+   "known": true
+  },
+  {
+   "row": 2385,
+   "kind": "random_fit",
+   "question": "When was Manchester United founded?",
+   "answer": "1993",
+   "fact": [
+    "Manchester United",
+    "founded_in_year",
+    "1993"
+   ],
+   "batch": 3,
+   "closed_book": "1878",
+   "known": false
+  },
+  {
+   "row": 1314,
+   "kind": "random_fit",
+   "question": "What is the specific date of the Jets vs. Raiders game mentioned in the article?",
+   "answer": "Sunday, Nov. 12",
+   "fact": [
+    "Jets vs. Raiders game",
+    "date",
+    "Sunday, Nov. 12"
+   ],
+   "batch": 5,
+   "closed_book": "Cannot determine without article",
+   "known": false
+  },
+  {
+   "row": 1862,
+   "kind": "random_fit",
+   "question": "When was Super Mario Bros. Wonder released?",
+   "answer": "2012",
+   "fact": [
+    "Super Mario Bros. Wonder",
+    "released_in_year",
+    "2012"
+   ],
+   "batch": 3,
+   "closed_book": "October 28, 2023",
+   "known": false
+  },
+  {
+   "row": 877,
+   "kind": "random_fit",
+   "question": "What is the occupation of Sam Altman?",
+   "answer": "CEO",
+   "fact": [
+    "Sam Altman",
+    "position",
+    "CEO"
+   ],
+   "batch": 6,
+   "closed_book": "CEO of OpenAI",
+   "known": true
+  },
+  {
+   "row": 1376,
+   "kind": "random_fit",
+   "question": "Who is the developer of Super Mario Bros. Wonder?",
+   "answer": "Nintendo EPD",
+   "fact": [
+    "Super Mario Bros. Wonder",
+    "developer",
+    "Nintendo EPD"
+   ],
+   "batch": 3,
+   "closed_book": "Nintendo EPD",
+   "known": true
+  },
+  {
+   "row": 1648,
+   "kind": "random_fit",
+   "question": "Who is the CEO of Meta?",
+   "answer": "Mark Zuckerberg",
+   "fact": [
+    "Meta",
+    "has_ceo",
+    "Mark Zuckerberg"
+   ],
+   "batch": 4,
+   "closed_book": "Mark Zuckerberg",
+   "known": true
+  },
+  {
+   "row": 2099,
+   "kind": "random_fit",
+   "question": "Where does Jeseo Park work?",
+   "answer": "BofA Research",
+   "fact": [
+    "Jeseo Park",
+    "works_for",
+    "BofA Research"
+   ],
+   "batch": 1,
+   "closed_book": "South Korea",
+   "known": false
+  },
+  {
+   "row": 2064,
+   "kind": "random_fit",
+   "question": "What is the nationality of Lionel Scaloni?",
+   "answer": "Argentine",
+   "fact": [
+    "Lionel Scaloni",
+    "nationality",
+    "Argentine"
+   ],
+   "batch": 2,
+   "closed_book": "Argentine",
+   "known": true
+  },
+  {
+   "row": 2129,
+   "kind": "random_fit",
+   "question": "Who is the head coach of the Chiefs?",
+   "answer": "Steve Spagnuolo",
+   "fact": [
+    "Chiefs",
+    "coach",
+    "Steve Spagnuolo"
+   ],
+   "batch": 5,
+   "closed_book": "Andy Reid",
+   "known": false
+  },
+  {
+   "row": 2290,
+   "kind": "random_fit",
+   "question": "What is the full name of the chief executive of Meta?",
+   "answer": "Mark Zuckerberg",
+   "fact": [
+    "Meta",
+    "has_ceo",
+    "Mark Zuckerberg"
+   ],
+   "batch": 4,
+   "closed_book": "Mark Zuckerberg",
+   "known": true
+  },
+  {
+   "row": 1135,
+   "kind": "random_fit",
+   "question": "On which platforms is the Super Mario Bros. Wonder remake available?",
+   "answer": "Nintendo Switch",
+   "fact": [
+    "Super Mario Bros. Wonder",
+    "available_on",
+    "Nintendo Switch"
+   ],
+   "batch": 3,
+   "closed_book": "Nintendo Switch only",
+   "known": true
+  },
+  {
+   "row": 264,
+   "kind": "random_fit",
+   "question": "Who developed Fortnite?",
+   "answer": "Epic Games",
+   "fact": [
+    "Epic Games",
+    "created",
+    "Fortnite"
+   ],
+   "batch": 3,
+   "closed_book": "Epic Games",
+   "known": true
+  },
+  {
+   "row": 1096,
+   "kind": "random_fit",
+   "question": "What is the specific name of the article mentioned in the passage?",
+   "answer": "200+ of the best deals from Amazon's Cyber Monday sale",
+   "fact": [
+    "Article",
+    "name",
+    "200+ of the best deals from Amazon's Cyber Monday sale"
+   ],
+   "batch": 4,
+   "closed_book": "Unable to determine without passage",
+   "known": false
+  },
+  {
+   "row": 1941,
+   "kind": "random_fit",
+   "question": "What is the genre of Anatomy of a Fall?",
+   "answer": "courtroom thriller",
+   "fact": [
+    "Anatomy of a Fall",
+    "genre",
+    "courtroom thriller"
+   ],
+   "batch": 1,
+   "closed_book": "Crime thriller drama",
+   "known": false
+  },
+  {
+   "row": 339,
+   "kind": "random_fit",
+   "question": "Where is OpenAI based?",
+   "answer": "A converted truck factory",
+   "fact": [
+    "OpenAI",
+    "located_in",
+    "converted truck factory"
+   ],
+   "batch": 7,
+   "closed_book": "San Francisco, California",
+   "known": false
+  },
+  {
+   "row": 1589,
+   "kind": "random_fit",
+   "question": "Who is the CEO of OpenAI?",
+   "answer": "Sam Altman",
+   "fact": [
+    "OpenAI",
+    "has_ceo",
+    "Sam Altman"
+   ],
+   "batch": 6,
+   "closed_book": "Sam Altman",
+   "known": true
+  },
+  {
+   "row": 2507,
+   "kind": "random_fit",
+   "question": "Who is the CEO of OpenAI?",
+   "answer": "Sam Altman",
+   "fact": [
+    "OpenAI",
+    "has_ceo",
+    "Sam Altman"
+   ],
+   "batch": 6,
+   "closed_book": "Sam Altman",
+   "known": true
+  },
+  {
+   "row": 2009,
+   "kind": "random_fit",
+   "question": "What is the occupation of President Biden?",
+   "answer": "president",
+   "fact": [
+    "President Biden",
+    "position",
+    "president"
+   ],
+   "batch": 2,
+   "closed_book": "President of the United States",
+   "known": true
+  },
+  {
+   "row": 1097,
+   "kind": "random_fit",
+   "question": "Who is the coach of Arsenal?",
+   "answer": "Mikel Arteta",
+   "fact": [
+    "Arsenal",
+    "coach",
+    "Mikel Arteta"
+   ],
+   "batch": 3,
+   "closed_book": "Mikel Arteta",
+   "known": true
+  },
+  {
+   "row": 609,
+   "kind": "random_fit",
+   "question": "What is the release date of Fortnite?",
+   "answer": "2017",
+   "fact": [
+    "Fortnite",
+    "released_in_year",
+    "2017"
+   ],
+   "batch": 2,
+   "closed_book": "July 25, 2017",
+   "known": true
+  },
+  {
+   "row": 725,
+   "kind": "random_fit",
+   "question": "Who is the owner of the Manchester United mentioned in the passage?",
+   "answer": "The Glazer family",
+   "fact": [
+    "Manchester United",
+    "owned_by",
+    "The Glazer family"
+   ],
+   "batch": 5,
+   "closed_book": "The Glazer family",
+   "known": true
+  },
+  {
+   "row": 28,
+   "kind": "random_fit",
+   "question": "What is the occupation of Tye Brady?",
+   "answer": "Chief technologist for robotics",
+   "fact": [
+    "Tye Brady",
+    "position",
+    "chief technologist for robotics"
+   ],
+   "batch": 4,
+   "closed_book": "NFL Wide Receiver",
+   "known": false
+  },
+  {
+   "row": 876,
+   "kind": "random_fit",
+   "question": "What is the name of the company where Cole Kmet works?",
+   "answer": "Chicago Bears",
+   "fact": [
+    "Cole Kmet",
+    "works_for",
+    "Chicago Bears"
+   ],
+   "batch": 2,
+   "closed_book": "Chicago Bears",
+   "known": true
+  },
+  {
+   "row": 2226,
+   "kind": "random_fit",
+   "question": "Who is the CEO of Epic Games?",
+   "answer": "Tim Sweeney",
+   "fact": [
+    "Tim Sweeney",
+    "has_ceo",
+    "Epic Games"
+   ],
+   "batch": 5,
+   "closed_book": "Tim Sweeney",
+   "known": true
+  },
+  {
+   "row": 653,
+   "kind": "random_fit",
+   "question": "What is the nationality of Erik ten Hag?",
+   "answer": "Dutch",
+   "fact": [
+    "Erik ten Hag",
+    "nationality",
+    "Dutch"
+   ],
+   "batch": 8,
+   "closed_book": "Dutch",
+   "known": true
+  },
+  {
+   "row": 1191,
+   "kind": "random_fit",
+   "question": "What is the nationality of Erik ten Hag?",
+   "answer": "Dutch",
+   "fact": [
+    "Erik ten Hag",
+    "nationality",
+    "Dutch"
+   ],
+   "batch": 8,
+   "closed_book": "Dutch",
+   "known": true
+  },
+  {
+   "row": 531,
+   "kind": "random_fit",
+   "question": "When was the Tesla Cybertruck first released?",
+   "answer": "2023",
+   "fact": [
+    "Tesla Cybertruck",
+    "released_in_year",
+    "2023"
+   ],
+   "batch": 7,
+   "closed_book": "November 2023",
+   "known": true
+  },
+  {
+   "row": 2209,
+   "kind": "random_fit",
+   "question": "What is the occupation of Gary Wang?",
+   "answer": "chief technology officer",
+   "fact": [
+    "Gary Wang",
+    "position",
+    "chief technology officer"
+   ],
+   "batch": 1,
+   "closed_book": "Musician, songwriter, and producer",
+   "known": false
+  },
+  {
+   "row": 1341,
+   "kind": "random_fit",
+   "question": "What is the name of the company where Sam Altman works?",
+   "answer": "OpenAI",
+   "fact": [
+    "Sam Altman",
+    "works_for",
+    "OpenAI"
+   ],
+   "batch": 6,
+   "closed_book": "OpenAI",
+   "known": true
+  },
+  {
+   "row": 213,
+   "kind": "random_fit",
+   "question": "What is the release date of the Google Pixel Buds Pro?",
+   "answer": "2023-11-19",
+   "fact": [
+    "Google Pixel Buds Pro",
+    "available_on_date",
+    "2023-11-19"
+   ],
+   "batch": 1,
+   "closed_book": "October 20, 2022",
+   "known": false
+  },
+  {
+   "row": 288,
+   "kind": "random_fit",
+   "question": "What is the occupation of Travis Kelce?",
+   "answer": "football star",
+   "fact": [
+    "Travis Kelce",
+    "occupation",
+    "football star"
+   ],
+   "batch": 2,
+   "closed_book": "NFL Tight End",
+   "known": true
+  },
+  {
+   "row": 433,
+   "kind": "random_fit",
+   "question": "What is the nationality of Shohei Ohtani?",
+   "answer": "Japanese",
+   "fact": [
+    "Shohei Ohtani",
+    "nationality",
+    "Japanese"
+   ],
+   "batch": 6,
+   "closed_book": "Japanese",
+   "known": true
+  },
+  {
+   "row": 2126,
+   "kind": "random_fit",
+   "question": "What is the occupation of Sam Altman?",
+   "answer": "CEO",
+   "fact": [
+    "Sam Altman",
+    "position",
+    "CEO"
+   ],
+   "batch": 6,
+   "closed_book": "CEO of OpenAI",
+   "known": true
+  },
+  {
+   "row": 98,
+   "kind": "random_fit",
+   "question": "Who is Breton?",
+   "answer": "EU executive",
+   "fact": [
+    "Breton",
+    "position",
+    "EU executive"
+   ],
+   "batch": 2,
+   "closed_book": "A person from Brittany or a surname",
+   "known": false
+  },
+  {
+   "row": 1847,
+   "kind": "random_fit",
+   "question": "Who is the coach of the San Francisco 49ers?",
+   "answer": "Kyle Shanahan",
+   "fact": [
+    "Kyle Shanahan",
+    "coach",
+    "San Francisco 49ers"
+   ],
+   "batch": 1,
+   "closed_book": "None",
+   "known": false
+  },
+  {
+   "row": 1777,
+   "kind": "random_fit",
+   "question": "What is the specific name of the article mentioned in the passage?",
+   "answer": "200+ of the best deals from Amazon's Cyber Monday sale",
+   "fact": [
+    "Article",
+    "name",
+    "200+ of the best deals from Amazon's Cyber Monday sale"
+   ],
+   "batch": 3,
+   "closed_book": "Unable to determine without passage",
+   "known": false
+  },
+  {
+   "row": 238,
+   "kind": "random_fit",
+   "question": "What is the specific name of the article mentioned in the passage?",
+   "answer": "200+ of the best deals from Amazon's Cyber Monday sale",
+   "fact": [
+    "Article",
+    "name",
+    "200+ of the best deals from Amazon's Cyber Monday sale"
+   ],
+   "batch": 5,
+   "closed_book": "Unable to determine without passage",
+   "known": false
+  },
+  {
+   "row": 73,
+   "kind": "random_fit",
+   "question": "What organization does the person referred to as 'Purdy' work for?",
+   "answer": "San Francisco 49ers",
+   "fact": [
+    "Purdy",
+    "played_for",
+    "San Francisco 49ers"
+   ],
+   "batch": 1,
+   "closed_book": "Unknown",
+   "known": false
+  },
+  {
+   "row": 349,
+   "kind": "random_fit",
+   "question": "Who is the head coach of the Seahawks?",
+   "answer": "Pete Carroll",
+   "fact": [
+    "Pete Carroll",
+    "coach",
+    "Seahawks"
+   ],
+   "batch": 5,
+   "closed_book": "Pete Carroll",
+   "known": true
+  },
+  {
+   "row": 2186,
+   "kind": "random_fit",
+   "question": "Who won the game?",
+   "answer": "Browns",
+   "fact": [
+    "Browns",
+    "won",
+    "game"
+   ],
+   "batch": 7,
+   "closed_book": "Need game details",
+   "known": false
+  },
+  {
+   "row": 2491,
+   "kind": "random_fit",
+   "question": "What is the occupation of Sam Altman?",
+   "answer": "CEO",
+   "fact": [
+    "Sam Altman",
+    "position",
+    "CEO"
+   ],
+   "batch": 6,
+   "closed_book": "CEO of OpenAI",
+   "known": true
+  },
+  {
+   "row": 1256,
+   "kind": "random_fit",
+   "question": "Where does Mike McDaniel work?",
+   "answer": "Dolphins",
+   "fact": [
+    "Mike McDaniel",
+    "works_for",
+    "Dolphins"
+   ],
+   "batch": 1,
+   "closed_book": "Miami Dolphins",
+   "known": true
+  },
+  {
+   "row": 266,
+   "kind": "random_fit",
+   "question": "What is the full name of the person referred to as Ellison?",
+   "answer": "Sarah Ellison",
+   "fact": [
+    "Sarah Ellison",
+    "full_name",
+    "Ellison"
+   ],
+   "batch": 1,
+   "closed_book": "Ralph Ellison",
+   "known": false
+  },
+  {
+   "row": 2112,
+   "kind": "random_fit",
+   "question": "Who is the CEO or leader of Inter Miami?",
+   "answer": "Chris Henderson",
+   "fact": [
+    "Inter Miami",
+    "has_ceo",
+    "Chris Henderson"
+   ],
+   "batch": 1,
+   "closed_book": "Gilad Lavie",
+   "known": false
+  },
+  {
+   "row": 2364,
+   "kind": "random_fit",
+   "question": "What is the specific team affiliation of the player referred to as Geno Smith?",
+   "answer": "Seattle Seahawks",
+   "fact": [
+    "Geno Smith",
+    "team",
+    "Seattle Seahawks"
+   ],
+   "batch": 6,
+   "closed_book": "Buffalo Bills",
+   "known": false
+  },
+  {
+   "row": 94,
+   "kind": "random_fit",
+   "question": "What is the nationality of Shohei Ohtani?",
+   "answer": "Japanese",
+   "fact": [
+    "Shohei Ohtani",
+    "nationality",
+    "Japanese"
+   ],
+   "batch": 7,
+   "closed_book": "Japanese",
+   "known": true
+  },
+  {
+   "row": 2161,
+   "kind": "random_fit",
+   "question": "Where is Dubai located?",
+   "answer": "United Arab Emirates",
+   "fact": [
+    "Dubai",
+    "located_in",
+    "United Arab Emirates"
+   ],
+   "batch": 6,
+   "closed_book": "United Arab Emirates",
+   "known": true
+  },
+  {
+   "row": 2282,
+   "kind": "random_fit",
+   "question": "Who is the coach of the Manchester United?",
+   "answer": "Ten Hag",
+   "fact": [
+    "Manchester United",
+    "coach",
+    "Ten Hag"
+   ],
+   "batch": 7,
+   "closed_book": "Ruben Amorim",
+   "known": false
+  },
+  {
+   "row": 591,
+   "kind": "random_fit",
+   "question": "Who is the coach of Panthers?",
+   "answer": "Thomas Brown",
+   "fact": [
+    "Panthers",
+    "coach",
+    "Thomas Brown"
+   ],
+   "batch": 5,
+   "closed_book": "Frank Reich or Paul Maurice",
+   "known": false
+  },
+  {
+   "row": 1844,
+   "kind": "random_fit",
+   "question": "What is the occupation of the speaker of the article?",
+   "answer": "Product leader",
+   "fact": [
+    "speaker",
+    "position",
+    "product leader"
+   ],
+   "batch": 1,
+   "closed_book": "Cannot determine without context",
+   "known": false
+  },
+  {
+   "row": 719,
+   "kind": "random_fit",
+   "question": "Who is the CEO of the OpenAI?",
+   "answer": "Sam Altman",
+   "fact": [
+    "OpenAI",
+    "has_ceo",
+    "Sam Altman"
+   ],
+   "batch": 7,
+   "closed_book": "Sam Altman",
+   "known": true
+  },
+  {
+   "row": 323,
+   "kind": "random_fit",
+   "question": "Who are the founders of FTX mentioned in the passage?",
+   "answer": "Sam Bankman-Fried",
+   "fact": [
+    "Sam Bankman-Fried",
+    "founded",
+    "FTX"
+   ],
+   "batch": 1,
+   "closed_book": "Sam Bankman-Fried and Caroline Ellison",
+   "known": false
+  },
+  {
+   "row": 1166,
+   "kind": "random_fit",
+   "question": "What is the full name of the organization Tim Sweeney works for?",
+   "answer": "Epic Games",
+   "fact": [
+    "Tim Sweeney",
+    "works_for",
+    "Epic Games"
+   ],
+   "batch": 5,
+   "closed_book": "Epic Games",
+   "known": true
+  },
+  {
+   "row": 1303,
+   "kind": "random_fit",
+   "question": "What is the specific name of the article mentioned in the passage?",
+   "answer": "200+ of the best deals from Amazon's Cyber Monday sale",
+   "fact": [
+    "Article",
+    "name",
+    "200+ of the best deals from Amazon's Cyber Monday sale"
+   ],
+   "batch": 5,
+   "closed_book": "Unable to determine without passage",
+   "known": false
+  },
+  {
+   "row": 2220,
+   "kind": "random_fit",
+   "question": "Who owns the Meta mentioned in the passage?",
+   "answer": "Facebook",
+   "fact": [
+    "Meta",
+    "owned_by",
+    "Facebook"
+   ],
+   "batch": 4,
+   "closed_book": "Mark Zuckerberg and shareholders",
+   "known": false
+  },
+  {
+   "row": 1110,
+   "kind": "random_fit",
+   "question": "What is the nationality of Shohei Ohtani?",
+   "answer": "Japanese",
+   "fact": [
+    "Shohei Ohtani",
+    "nationality",
+    "Japanese"
+   ],
+   "batch": 6,
+   "closed_book": "Japanese",
+   "known": true
+  },
+  {
+   "row": 14,
+   "kind": "random_fit",
+   "question": "What is the full name of the organization that Alvin Kamara works for?",
+   "answer": "New Orleans Saints",
+   "fact": [
+    "Alvin Kamara",
+    "team",
+    "New Orleans Saints"
+   ],
+   "batch": 3,
+   "closed_book": "New Orleans Saints",
+   "known": true
+  },
+  {
+   "row": 2158,
+   "kind": "random_fit",
+   "question": "What is the occupation of Doug Pederson?",
+   "answer": "head coach",
+   "fact": [
+    "Doug Pederson",
+    "position",
+    "head coach"
+   ],
+   "batch": 3,
+   "closed_book": "Former NFL player and coach",
+   "known": false
+  },
+  {
+   "row": 647,
+   "kind": "random_fit",
+   "question": "What is the position of the player Brock Bowers?",
+   "answer": "TE",
+   "fact": [
+    "Brock Bowers",
+    "position",
+    "TE"
+   ],
+   "batch": 5,
+   "closed_book": "Tight end",
+   "known": true
+  },
+  {
+   "row": 1035,
+   "kind": "random_fit",
+   "question": "What is the release date of the Google Pixel Tablet?",
+   "answer": "2023-11-19",
+   "fact": [
+    "Google Pixel Tablet",
+    "available_on_date",
+    "2023-11-19"
+   ],
+   "batch": 1,
+   "closed_book": "October 13, 2023",
+   "known": false
+  },
+  {
+   "row": 203,
+   "kind": "random_fit",
+   "question": "What is the current price of the Ray-Ban Meta smart glasses?",
+   "answer": "$299",
+   "fact": [
+    "Ray-Ban Meta Smart Glasses",
+    "price",
+    "$299"
+   ],
+   "batch": 3,
+   "closed_book": "$299 to $399",
+   "known": false
+  },
+  {
+   "row": 351,
+   "kind": "random_fit",
+   "question": "What is the price of the Ray-Ban Meta smart glasses?",
+   "answer": "$299",
+   "fact": [
+    "Ray-Ban Meta Smart Glasses",
+    "price",
+    "$299"
+   ],
+   "batch": 3,
+   "closed_book": "$299 or $399",
+   "known": false
+  },
+  {
+   "row": 1739,
+   "kind": "random_fit",
+   "question": "Who is the manager of the Ireland?",
+   "answer": "Joe Schmidt",
+   "fact": [
+    "Joe Schmidt",
+    "coach",
+    "Ireland"
+   ],
+   "batch": 2,
+   "closed_book": "Stephen Kenny (football) or Andy Farrell (rugby)",
+   "known": false
+  },
+  {
+   "row": 1927,
+   "kind": "random_fit",
+   "question": "When is the Operation Protective Edge taking place?",
+   "answer": "2014",
+   "fact": [
+    "Operation Protective Edge",
+    "occurred_in_year",
+    "2014"
+   ],
+   "batch": 5,
+   "closed_book": "July 8 \u2013 August 26, 2014",
+   "known": true
+  },
+  {
+   "row": 1840,
+   "kind": "random_fit",
+   "question": "What is Postecoglou's profession?",
+   "answer": "coach",
+   "fact": [
+    "Postecoglou",
+    "position",
+    "coach"
+   ],
+   "batch": 5,
+   "closed_book": "Football manager",
+   "known": true
+  },
+  {
+   "row": 2286,
+   "kind": "random_fit",
+   "question": "What is the specific injury affecting Trevor Lawrence?",
+   "answer": "ankle injury",
+   "fact": [
+    "Trevor Lawrence",
+    "has_feature",
+    "ankle injury"
+   ],
+   "batch": 3,
+   "closed_book": "Varies by season",
+   "known": false
+  },
+  {
+   "row": 493,
+   "kind": "random_fit",
+   "question": "What does Tua Tagovailoa do for a living?",
+   "answer": "QB (quarterback)",
+   "fact": [
+    "Tua Tagovailoa",
+    "positioned_as",
+    "QB"
+   ],
+   "batch": 3,
+   "closed_book": "Professional Football Player",
+   "known": true
+  },
+  {
+   "row": 558,
+   "kind": "random_fit",
+   "question": "What is the full name of the character Kevin?",
+   "answer": "Kevin Warren",
+   "fact": [
+    "Kevin (Warren)",
+    "full_name",
+    "Kevin Warren"
+   ],
+   "batch": 2,
+   "closed_book": "Depends on context",
+   "known": false
+  },
+  {
+   "row": 2418,
+   "kind": "random_fit",
+   "question": "Who reviewed the Apple iPad (9th Gen)?",
+   "answer": "Engadget",
+   "fact": [
+    "Apple iPad (9th generation)",
+    "recommended_by_source",
+    "Engadget"
+   ],
+   "batch": 6,
+   "closed_book": "CNET, The Verge, TechRadar",
+   "known": false
+  },
+  {
+   "row": 1794,
+   "kind": "random_fit",
+   "question": "Who is Kenneth Walker III?",
+   "answer": "A running back",
+   "fact": [
+    "Kenneth Walker III",
+    "positioned_as",
+    "running back"
+   ],
+   "batch": 6,
+   "closed_book": "Former NBA player",
+   "known": false
+  },
+  {
+   "row": 1423,
+   "kind": "random_fit",
+   "question": "What is the birthplace of Levy, the plaintiff?",
+   "answer": "England",
+   "fact": [
+    "Levy",
+    "born_in",
+    "England"
+   ],
+   "batch": 7,
+   "closed_book": "New Orleans",
+   "known": false
+  },
+  {
+   "row": 749,
+   "kind": "random_fit",
+   "question": "Who is Sam Altman?",
+   "answer": "Leader of OpenAI",
+   "fact": [
+    "Sam Altman",
+    "is",
+    "leader of OpenAI"
+   ],
+   "batch": 6,
+   "closed_book": "CEO of OpenAI",
+   "known": true
+  },
+  {
+   "row": 683,
+   "kind": "random_fit",
+   "question": "Who is the CEO of the Meta?",
+   "answer": "Mark Zuckerberg",
+   "fact": [
+    "Mark Zuckerberg",
+    "has_ceo",
+    "Meta"
+   ],
+   "batch": 8,
+   "closed_book": "Mark Zuckerberg",
+   "known": true
+  },
+  {
+   "row": 1719,
+   "kind": "random_fit",
+   "question": "When does the BetMGM site go live?",
+   "answer": "2023-10-24",
+   "fact": [
+    "BetMGM",
+    "available_on_date",
+    "2023-10-24"
+   ],
+   "batch": 2,
+   "closed_book": "Varies by state",
+   "known": false
+  },
+  {
+   "row": 981,
+   "kind": "random_fit",
+   "question": "What is the occupation of Tyler Lockett?",
+   "answer": "player",
+   "fact": [
+    "Tyler Lockett",
+    "is_a",
+    "player"
+   ],
+   "batch": 7,
+   "closed_book": "NFL Wide Receiver",
+   "known": true
+  },
+  {
+   "row": 1304,
+   "kind": "random_fit",
+   "question": "Who owns the X mentioned in the passage?",
+   "answer": "Elon Musk",
+   "fact": [
+    "X",
+    "owned_by",
+    "Elon Musk"
+   ],
+   "batch": 2,
+   "closed_book": "Cannot determine",
+   "known": false
+  },
+  {
+   "row": 620,
+   "kind": "random_fit",
+   "question": "What is the price of the Apple Watch Series 9?",
+   "answer": "$330",
+   "fact": [
+    "Apple Watch Series 9",
+    "price",
+    "$330"
+   ],
+   "batch": 6,
+   "closed_book": "$399 to $599",
+   "known": false
+  },
+  {
+   "row": 2501,
+   "kind": "random_fit",
+   "question": "What is the current CEO of Meta?",
+   "answer": "Mark Zuckerberg",
+   "fact": [
+    "Meta",
+    "has_ceo",
+    "Mark Zuckerberg"
+   ],
+   "batch": 3,
+   "closed_book": "Mark Zuckerberg",
+   "known": true
+  },
+  {
+   "row": 1464,
+   "kind": "random_fit",
+   "question": "Which team created the game Fortnite?",
+   "answer": "Epic Games",
+   "fact": [
+    "Epic Games",
+    "created",
+    "Fortnite"
+   ],
+   "batch": 4,
+   "closed_book": "Epic Games",
+   "known": true
+  },
+  {
+   "row": 2327,
+   "kind": "random_fit",
+   "question": "What is the full name of the specific article mentioned in the passage?",
+   "answer": "200+ of the best deals from Amazon's Cyber Monday sale",
+   "fact": [
+    "Article",
+    "name",
+    "200+ of the best deals from Amazon's Cyber Monday sale"
+   ],
+   "batch": 2,
+   "closed_book": "Unable to determine without passage",
+   "known": false
+  },
+  {
+   "row": 2224,
+   "kind": "random_fit",
+   "question": "What is the nationality of Erling Haaland?",
+   "answer": "Norway",
+   "fact": [
+    "Erling Haaland",
+    "nationality",
+    "Norway"
+   ],
+   "batch": 5,
+   "closed_book": "Norwegian",
+   "known": true
+  },
+  {
+   "row": 2338,
+   "kind": "random_fit",
+   "question": "When was Fortnite released?",
+   "answer": "2017",
+   "fact": [
+    "Fortnite",
+    "released_in_year",
+    "2017"
+   ],
+   "batch": 3,
+   "closed_book": "July 2017",
+   "known": true
+  },
+  {
+   "row": 849,
+   "kind": "random_fit",
+   "question": "What is the birthplace of Tommy DeVito?",
+   "answer": "Cedar Grove, New Jersey",
+   "fact": [
+    "Tommy DeVito",
+    "born_in",
+    "Cedar Grove, New Jersey"
+   ],
+   "batch": 7,
+   "closed_book": "Philadelphia, Pennsylvania",
+   "known": false
+  },
+  {
+   "row": 2521,
+   "kind": "random_fit",
+   "question": "What is the win-loss record of the Eagles?",
+   "answer": "10-3",
+   "fact": [
+    "Eagles",
+    "status",
+    "10-3"
+   ],
+   "batch": 3,
+   "closed_book": "Season dependent",
+   "known": false
+  },
+  {
+   "row": 935,
+   "kind": "random_fit",
+   "question": "When was the Tesla Cybertruck first released?",
+   "answer": "2023",
+   "fact": [
+    "Tesla Cybertruck",
+    "released_in_year",
+    "2023"
+   ],
+   "batch": 7,
+   "closed_book": "November 2023",
+   "known": true
+  },
+  {
+   "row": 1700,
+   "kind": "random_fit",
+   "question": "What is Shohei Ohtani's nationality?",
+   "answer": "Japanese",
+   "fact": [
+    "Shohei Ohtani",
+    "nationality",
+    "Japanese"
+   ],
+   "batch": 7,
+   "closed_book": "Japanese",
+   "known": true
+  },
+  {
+   "row": 1360,
+   "kind": "random_fit",
+   "question": "Who is the head coach of the Colts mentioned in the passage?",
+   "answer": "Frank Reich",
+   "fact": [
+    "Frank Reich",
+    "coaching_record_team",
+    "Colts"
+   ],
+   "batch": 1,
+   "closed_book": "Cannot determine without passage",
+   "known": false
+  },
+  {
+   "row": 931,
+   "kind": "random_fit",
+   "question": "What is the nationality of Hansi Flick?",
+   "answer": "German",
+   "fact": [
+    "Hansi Flick",
+    "nationality",
+    "German"
+   ],
+   "batch": 1,
+   "closed_book": "German",
+   "known": true
+  },
+  {
+   "row": 1076,
+   "kind": "random_fit",
+   "question": "What was the founding year of Manchester United?",
+   "answer": "1993",
+   "fact": [
+    "Manchester United",
+    "founded_in_year",
+    "1993"
+   ],
+   "batch": 3,
+   "closed_book": "1878",
+   "known": false
+  },
+  {
+   "row": 1962,
+   "kind": "random_fit",
+   "question": "What is the battery life of the Sony WF-1000XM5?",
+   "answer": "7 to 8 hours",
+   "fact": [
+    "Sony WF-1000XM5",
+    "has_feature",
+    "7 to 8 hours battery life"
+   ],
+   "batch": 1,
+   "closed_book": "8 hours (24 with case)",
+   "known": false
+  },
+  {
+   "row": 1688,
+   "kind": "random_fit",
+   "question": "What is the nationality of Erik ten Hag?",
+   "answer": "Dutch",
+   "fact": [
+    "Erik ten Hag",
+    "nationality",
+    "Dutch"
+   ],
+   "batch": 8,
+   "closed_book": "Dutch",
+   "known": true
+  },
+  {
+   "row": 2185,
+   "kind": "random_fit",
+   "question": "What is the occupation of Alex Cranz?",
+   "answer": "managing editor",
+   "fact": [
+    "Alex Cranz",
+    "occupation",
+    "managing editor"
+   ],
+   "batch": 3,
+   "closed_book": "Professional ice hockey player",
+   "known": false
+  },
+  {
+   "row": 1355,
+   "kind": "random_fit",
+   "question": "What is the release date of Fortnite?",
+   "answer": "2017",
+   "fact": [
+    "Fortnite",
+    "released_in_year",
+    "2017"
+   ],
+   "batch": 3,
+   "closed_book": "July 25, 2017",
+   "known": true
+  },
+  {
+   "row": 226,
+   "kind": "random_fit",
+   "question": "Who is the coach of the Minnesota Vikings?",
+   "answer": "Kevin O'Connell",
+   "fact": [
+    "Minnesota Vikings",
+    "coach",
+    "Kevin O'Connell"
+   ],
+   "batch": 3,
+   "closed_book": "Kevin O'Connell",
+   "known": true
+  },
+  {
+   "row": 2108,
+   "kind": "random_fit",
+   "question": "Who is Caroline Ellison?",
+   "answer": "Ex-girlfriend of Sam Bankman-Fried",
+   "fact": [
+    "Caroline Ellison",
+    "is",
+    "ex-girlfriend of Sam Bankman-Fried"
+   ],
+   "batch": 2,
+   "closed_book": "Former FTX CFO",
+   "known": false
+  },
+  {
+   "row": 1229,
+   "kind": "random_fit",
+   "question": "Who is Connor Bedard?",
+   "answer": "Hockey's Brightest Young Star",
+   "fact": [
+    "Connor Bedard",
+    "is",
+    "Hockey's Brightest Young Star"
+   ],
+   "batch": 2,
+   "closed_book": "Chicago Blackhawks center",
+   "known": false
+  },
+  {
+   "row": 1779,
+   "kind": "random_fit",
+   "question": "What is the specific price of the Sony WH-1000XM5?",
+   "answer": "$328",
+   "fact": [
+    "Sony WH-1000XM5",
+    "price",
+    "$328"
+   ],
+   "batch": 7,
+   "closed_book": "$398 - $400 USD",
+   "known": false
+  },
+  {
+   "row": 11,
+   "kind": "random_fit",
+   "question": "When was OpenAI founded?",
+   "answer": "2015",
+   "fact": [
+    "OpenAI",
+    "founded_in_year",
+    "2015"
+   ],
+   "batch": 2,
+   "closed_book": "December 2015",
+   "known": true
+  },
+  {
+   "row": 2076,
+   "kind": "random_fit",
+   "question": "What is the market capitalization of Meta?",
+   "answer": "$900 billion",
+   "fact": [
+    "Meta",
+    "market_capitalization",
+    "$900 billion"
+   ],
+   "batch": 2,
+   "closed_book": "~1.2 trillion USD",
+   "known": false
+  },
+  {
+   "row": 1128,
+   "kind": "random_fit",
+   "question": "What company does Joe Burrow work for?",
+   "answer": "Cincinnati Bengals",
+   "fact": [
+    "Joe Burrow",
+    "works_for",
+    "Cincinnati Bengals"
+   ],
+   "batch": 1,
+   "closed_book": "Cincinnati Bengals",
+   "known": true
+  },
+  {
+   "row": 2218,
+   "kind": "random_fit",
+   "question": "What is the specific name of the article mentioned in the passage?",
+   "answer": "200+ of the best deals from Amazon's Cyber Monday sale",
+   "fact": [
+    "Article",
+    "name",
+    "200+ of the best deals from Amazon's Cyber Monday sale"
+   ],
+   "batch": 6,
+   "closed_book": "Unable to determine without passage",
+   "known": false
+  },
+  {
+   "row": 1925,
+   "kind": "random_fit",
+   "question": "What is the profession of Patrick Mahomes?",
+   "answer": "quarterback",
+   "fact": [
+    "Patrick Mahomes",
+    "position",
+    "quarterback"
+   ],
+   "batch": 3,
+   "closed_book": "Professional football player",
+   "known": false
+  },
+  {
+   "row": 1474,
+   "kind": "random_fit",
+   "question": "What is the occupation of Erik ten Hag?",
+   "answer": "coach",
+   "fact": [
+    "Erik ten Hag",
+    "occupation",
+    "coach"
+   ],
+   "batch": 4,
+   "closed_book": "Football manager",
+   "known": true
+  },
+  {
+   "row": 1196,
+   "kind": "random_fit",
+   "question": "Who developed Fortnite?",
+   "answer": "Epic Games",
+   "fact": [
+    "Epic Games",
+    "created",
+    "Fortnite"
+   ],
+   "batch": 4,
+   "closed_book": "Epic Games",
+   "known": true
+  },
+  {
+   "row": 500,
+   "kind": "random_fit",
+   "question": "When was Manchester United founded?",
+   "answer": "1993",
+   "fact": [
+    "Manchester United",
+    "founded_in_year",
+    "1993"
+   ],
+   "batch": 4,
+   "closed_book": "1878",
+   "known": false
+  },
+  {
+   "row": 2477,
+   "kind": "random_fit",
+   "question": "Who is the CEO of Pebble?",
+   "answer": "Gabor Cselle",
+   "fact": [
+    "Pebble",
+    "has_ceo",
+    "Gabor Cselle"
+   ],
+   "batch": 3,
+   "closed_book": "Eric Migicovsky",
+   "known": false
+  },
+  {
+   "row": 413,
+   "kind": "random_fit",
+   "question": "Who is the coach of the Philadelphia Eagles team?",
+   "answer": "Matt Patricia",
+   "fact": [
+    "Philadelphia Eagles",
+    "coach",
+    "Matt Patricia"
+   ],
+   "batch": 7,
+   "closed_book": "Nick Sirianni",
+   "known": false
+  },
+  {
+   "row": 1564,
+   "kind": "random_fit",
+   "question": "Who is the manager of Manchester United?",
+   "answer": "Ten Hag",
+   "fact": [
+    "Manchester United",
+    "managed_by",
+    "Ten Hag"
+   ],
+   "batch": 7,
+   "closed_book": "No permanent manager",
+   "known": false
+  },
+  {
+   "row": 2497,
+   "kind": "random_fit",
+   "question": "What is the nationality of Erik ten Hag?",
+   "answer": "Dutch",
+   "fact": [
+    "Erik ten Hag",
+    "nationality",
+    "Dutch"
+   ],
+   "batch": 8,
+   "closed_book": "Dutch",
+   "known": true
+  },
+  {
+   "row": 640,
+   "kind": "random_fit",
+   "question": "What is the nationality of Shohei Ohtani?",
+   "answer": "Japanese",
+   "fact": [
+    "Shohei Ohtani",
+    "nationality",
+    "Japanese"
+   ],
+   "batch": 8,
+   "closed_book": "Japanese",
+   "known": true
+  },
+  {
+   "row": 2461,
+   "kind": "random_fit",
+   "question": "What is Corbin Burnes's profession?",
+   "answer": "pitcher",
+   "fact": [
+    "Corbin Burnes",
+    "occupation",
+    "pitcher"
+   ],
+   "batch": 6,
+   "closed_book": "Professional Baseball Pitcher",
+   "known": true
+  },
+  {
+   "row": 2448,
+   "kind": "random_fit",
+   "question": "Who developed Super Mario Bros. Wonder?",
+   "answer": "Nintendo EPD",
+   "fact": [
+    "Super Mario Bros. Wonder",
+    "developer",
+    "Nintendo EPD"
+   ],
+   "batch": 3,
+   "closed_book": "Nintendo EPD",
+   "known": true
+  },
+  {
+   "row": 2048,
+   "kind": "random_fit",
+   "question": "What is the specific price of the Apple iPad (9th Gen)?",
+   "answer": "$229 (lowest price during Black Friday)",
+   "fact": [
+    "Apple iPad (9th generation)",
+    "lowest_price_during_black_friday",
+    "$229"
+   ],
+   "batch": 6,
+   "closed_book": "$329",
+   "known": false
+  }
+ ]
+}

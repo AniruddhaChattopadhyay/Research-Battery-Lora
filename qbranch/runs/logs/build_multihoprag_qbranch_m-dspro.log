@@ -1,0 +1,26 @@
+multihoprag: 300 questions, 4574 passages, 10 batches -> /Users/aniruddha/Documents/research/qbranch/src/../runs/multihoprag_nall/build_qbranch_m-dspro
+batch 0: 458 passages, 0 failed, 2474 relation names
+batch 1: 458 passages, 0 failed, 2956 relation names
+batch 2: 458 passages, 0 failed, 3256 relation names
+batch 3: 458 passages, 0 failed, 3513 relation names
+batch 4: 458 passages, 0 failed, 3734 relation names
+batch 5: 458 passages, 0 failed, 3987 relation names
+batch 6: 458 passages, 0 failed, 4205 relation names
+batch 7: 458 passages, 0 failed, 4445 relation names
+batch 8: 458 passages, 0 failed, 4667 relation names
+batch 9: 452 passages, 0 failed, 4905 relation names
+{
+ "by_model": {
+  "deepseek/deepseek-v4-pro": {
+   "calls": 4578,
+   "cached_calls": 0,
+   "prompt": 4558921,
+   "completion": 4629037,
+   "reasoning": 0,
+   "cost": 9.609460735832016
+  }
+ },
+ "total_cost_usd": 9.6095,
+ "build_cost_from_records_usd": 9.5893,
+ "model": "deepseek/deepseek-v4-pro"
+}

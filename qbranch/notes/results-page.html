@@ -1,0 +1,951 @@
+<title>QBranch Full-Run Results</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap">
+<style>
+/* Layout: one reading column of a lab report that tells the story in order; each step has a flow chart, real rows from the runs, and one sentence to say aloud. */
+:root {
+  --bg: #f6f7f9; --surface: #ffffff; --fg: #1a212c; --muted: #586373; --rule: #dbe0e7;
+  --accent: #2c56c9; --accent-soft: #e6ecfb; --base: #a3adbb;
+  --good: #1d7448; --good-soft: #e3f2ea; --warn: #8a5a00; --warn-soft: #fbf0d9; --bad: #a8402c; --bad-soft: #f8e6e1;
+  --display: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --body: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #10141b; --surface: #161c25; --fg: #e4e8ee; --muted: #9aa4b3; --rule: #2a323f;
+  --accent: #82a4ff; --accent-soft: #1e2a45; --base: #5d6878;
+  --good: #63c793; --good-soft: #15301f; --warn: #e6b45a; --warn-soft: #33270f; --bad: #f08e77; --bad-soft: #3a1d17;
+  color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #10141b; --surface: #161c25; --fg: #e4e8ee; --muted: #9aa4b3; --rule: #2a323f;
+  --accent: #82a4ff; --accent-soft: #1e2a45; --base: #5d6878;
+  --good: #63c793; --good-soft: #15301f; --warn: #e6b45a; --warn-soft: #33270f; --bad: #f08e77; --bad-soft: #3a1d17;
+  color-scheme: dark; }
+body { background: var(--bg); color: var(--fg); font: 400 16px/1.6 var(--body); }
+.wrap { max-width: 800px; margin: 0 auto; padding-block: 40px 72px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 48px; }
+header { display: grid; gap: 12px; }
+.eyebrow { font: 500 12px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+h1 { font: 600 clamp(30px, 5vw, 40px)/1.15 var(--display); margin: 0; text-wrap: balance; }
+h2 { font: 600 24px/1.25 var(--display); margin: 0; text-wrap: balance; }
+h3 { font: 600 16px/1.4 var(--body); margin: 0; }
+p { margin: 0; max-width: 68ch; }
+.lede { font-size: 17px; }
+.meta { color: var(--muted); font-size: 14px; }
+section { display: grid; gap: 16px; min-width: 0; }
+.step { font: 500 12px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.findings { display: grid; gap: 0; border-top: 1px solid var(--rule); }
+.finding { display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding-block: 16px; border-bottom: 1px solid var(--rule); align-items: start; }
+.finding .claim { font-weight: 600; display: block; margin-bottom: 2px; }
+@media (max-width: 560px) { .finding { grid-template-columns: 1fr; gap: 8px; } }
+.chip { display: inline-block; font: 500 12px/1 var(--mono); letter-spacing: .04em; padding: 6px 8px; border-radius: 4px; white-space: nowrap; justify-self: start; }
+.chip.good { color: var(--good); background: var(--good-soft); }
+.chip.warn { color: var(--warn); background: var(--warn-soft); }
+.chip.bad { color: var(--bad); background: var(--bad-soft); }
+.chip.acc { color: var(--accent); background: var(--accent-soft); }
+.chip.off { color: var(--muted); background: transparent; box-shadow: inset 0 0 0 1px var(--rule); }
+.box { overflow-x: auto; background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--rule); white-space: nowrap; vertical-align: top; }
+th { font: 500 12px/1.3 var(--mono); letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+td.n, th.n { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; }
+tr:last-child td { border-bottom: 0; }
+tr.hl td { background: var(--accent-soft); }
+td.w { white-space: normal; min-width: 200px; }
+td.w .chip { margin-top: 6px; }
+.pos { color: var(--good); } .neg { color: var(--bad); } .dim { color: var(--muted); }
+.caption { font-size: 13px; color: var(--muted); max-width: 72ch; }
+figure { margin: 0; display: grid; gap: 8px; min-width: 0; }
+.chart { background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; padding: 16px; overflow-x: auto; }
+.chart svg { display: block; width: 100%; min-width: 560px; height: auto; }
+.chart text { font-family: var(--body); fill: var(--fg); font-size: 13px; }
+.chart .lab { fill: var(--muted); font-size: 12px; }
+.chart .num { font-family: var(--mono); font-size: 12px; }
+.chart .grid { stroke: var(--rule); stroke-width: 1; }
+.chart .zero { stroke: var(--muted); stroke-width: 1.2; }
+.chart .bar3 { stroke: var(--warn); stroke-width: 1.2; stroke-dasharray: 5 4; }
+.chart .ci { stroke: var(--base); stroke-width: 3; stroke-linecap: round; }
+.chart .ci.now { stroke: var(--accent); }
+.legend { display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; color: var(--muted); }
+.legend span::before { content: ""; display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: 6px; vertical-align: -2px; background: var(--sw); }
+ul.plain, ol.plain { margin: 0; padding-left: 20px; display: grid; gap: 8px; max-width: 70ch; }
+.quote { font-style: italic; }
+code { font: 13px var(--mono); background: var(--accent-soft); padding: 1px 4px; border-radius: 3px; }
+.rec { background: var(--surface); border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 6px; padding: 16px; display: grid; gap: 8px; }
+.rec.alert { border-left-color: var(--bad); }
+.say { border-top: 1px solid var(--rule); padding-top: 12px; font-size: 15px; }
+.say b { font: 500 12px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin-right: 8px; }
+dl.terms { margin: 0; display: grid; grid-template-columns: 150px 1fr; border-top: 1px solid var(--rule); }
+dl.terms dt, dl.terms dd { margin: 0; padding-block: 10px; border-bottom: 1px solid var(--rule); }
+dl.terms dt { font-weight: 600; }
+dl.terms dd { min-width: 0; }
+@media (max-width: 560px) { dl.terms { grid-template-columns: 1fr; } dl.terms dt { border-bottom: 0; padding-bottom: 0; } }
+/* Flow charts: boxes in the surface colour, arrows in the muted ink, the box under discussion in the accent. */
+.flow { padding: 12px; }
+.flow svg { min-width: 700px; color: var(--muted); }
+.flow .nd { fill: var(--surface); stroke: var(--muted); stroke-width: 1; }
+.flow .nd.test { fill: var(--accent-soft); stroke: var(--accent); }
+.flow .nd.ok { fill: var(--good-soft); stroke: var(--good); }
+.flow .nd.no { fill: var(--bad-soft); stroke: var(--bad); }
+.flow .nd.off { fill: none; stroke-dasharray: 5 4; }
+.flow .ln { fill: none; stroke: currentColor; stroke-width: 1.4; }
+.flow .t { font-size: 14px; font-weight: 600; fill: var(--fg); }
+.flow .t.off { fill: var(--muted); }
+.flow .tt { font-size: 13.5px; font-weight: 600; fill: var(--accent); }
+.flow .s { font-size: 12.5px; fill: var(--muted); }
+.flow .ex { font-size: 12px; font-style: italic; fill: var(--fg); }
+.flow .al { font-size: 11.5px; fill: var(--muted); }
+.flow .hd { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; fill: var(--muted); }
+.flow .mono { font-family: var(--mono); font-size: 12px; fill: var(--fg); }
+.flow .res { font-family: var(--mono); font-size: 12.5px; font-weight: 500; fill: var(--fg); }
+</style>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">QBranch · results up to 10 December 2026</div>
+  <h1>QBranch Full-Run Results</h1>
+  <p class="lede">QBranch reads documents and writes down two things: the facts that each document gives, and the questions that it leaves open. The main idea of the project was that these open questions predict what later documents say. This page explains the idea, the tests, and what changed in the last week. The short version: the prediction is real for the <em>type</em> of an entity, and the document itself adds about one point. When the system also sees its earlier open questions, later documents fill more of them, because the questions steer what the system stores. The new runs show that this gain comes from the open questions and not from the known facts. A larger build model predicts better with no history, but most of every gap is in answers that the build model already knows with no passage. So the next step is a stream from after the training cutoff of the model.</p>
+  <p class="meta">Build model <code>deepseek/deepseek-v4.1-flash</code> · reader <code>openai/gpt-6-luna</code> · judge and checker <code>anthropic/claude-haiku-5.5</code> · all intervals are 95% bootstrap intervals · details in <code>qbranch/notes/2026-12-10-isolation-and-size-results.md</code>, <code>qbranch/notes/2026-11-24-history-context-results.md</code> and <code>qbranch/notes/2026-11-19-confirmatory-results.md</code></p>
+</header>
+
+<section>
+  <h2>Status of the next steps from the meeting of 27 November</h2>
+  <div class="findings">
+    <div class="finding"><span class="chip good">DONE</span><p><span class="claim">Step 2 · Isolate the gain of history.</span>On news, the gain comes from the open questions in the prompt: +7.1 points [+2.1, +12.8] with questions only. Known facts only give no gain: −1.3 [−3.6, +1.0]. On 2Wiki, each part alone gives about half of the gain. Section 10.</p></div>
+    <div class="finding"><span class="chip good">DONE</span><p><span class="claim">Step 3 · Model size.</span>With no history, the gap over the control grows with the build model: −0.4 for a 9B model, +2.9 for the current model, +6.0 [+3.8, +8.0] for a larger model. History does not add to the larger model. But +5.0 of the +6.0 is in answers that the model knows with no passage. Sections 11 and 13.</p></div>
+    <div class="finding"><span class="chip warn">DONE, 1 GAP</span><p><span class="claim">Step 1 · All datasets.</span>History ran in full on news, MuSiQue and 2Wiki (25 November). New: question answering with the history graph on MuSiQue and 2Wiki (no gain), and history with the oracle on 2Wiki (a gain). Not run: history with the oracle on MuSiQue. Section 12.</p></div>
+    <div class="finding"><span class="chip acc">PROPOSAL</span><p><span class="claim">Step 4 · Out-of-distribution data.</span>The build model answers 66% to 74% of the answered open questions with no passage, so the streams are not new to it. For answers that the model does not know, the gap is near zero on all streams. Four options for a new stream are listed; none is built. Section 13.</p></div>
+    <div class="finding"><span class="chip good">DONE</span><p><span class="claim">Step 5 · LaTeX file.</span><code>qbranch/paper/results.tex</code> holds ten result tables with the source file of each number. It compiles to a PDF.</p></div>
+    <div class="finding"><span class="chip acc">WORDS</span><p><span class="claim">Steering is a type of prediction.</span>After the comment of Prof. Roy, the page uses two terms. <em>Prediction with steering</em>: a build is checked against its own later facts. <em>Prediction without steering</em>: its questions are checked against facts that no question steered.</p></div>
+  </div>
+  <h3>Earlier results, up to 25 November</h3>
+  <div class="findings">
+    <div class="finding"><span class="chip acc">NEW</span><p><span class="claim">Three knowledge settings, from the meeting of 23 November.</span>Zero knowledge, history context, and history with a budgeted oracle. The team keeps the strict control and the metric. I wrote the rules in a file before the runs. Section 8.</p></div>
+    <div class="finding"><span class="chip good">PASSES</span><p><span class="claim">History context passes the planned test on news and 2Wiki.</span>The gap over the strict control rises by +5.0 points [+1.5, +8.7] on news and by +4.6 [+2.3, +7.0] on 2Wiki. On MuSiQue it does not pass: +1.1 [−1.0, +3.2]. Sections 8 and 9.</p></div>
+    <div class="finding"><span class="chip bad">READING</span><p><span class="claim">The gain is prediction with steering.</span>A history build shows its open questions to later passages, and those passages then store the answers. Against facts that no question steered, history gives no gain on any stream. Section 9.</p></div>
+    <div class="finding"><span class="chip bad">NOT SHOWN</span><p><span class="claim">The oracle on top of history.</span>Dataset question-answer pairs in the history prompt add +1.3 [−1.5, +4.1] on news. The interval includes zero. Section 8.</p></div>
+    <div class="finding"><span class="chip bad">NO GAIN</span><p><span class="claim">Question answering with the history graph (news).</span>Judge accuracy is 72.0% against 74.0% for zero knowledge. News is a weak test, because the reader gets 86.7% without evidence. Section 9.</p></div>
+    <div class="finding"><span class="chip acc">CHANGED</span><p><span class="claim">A checker rule removes answers that only repeat the name.</span>With the rule, the zero-knowledge gap on three streams is +1.3 [+0.4, +2.3]. It was +0.9 [+0.0, +1.9]. Section 7.</p></div>
+    <div class="finding"><span class="chip warn">DATE</span><p><span class="claim">The ICWM paper is due on 22 December.</span>ICWM accepts papers only when world modeling is the central contribution. The total API cost is now about USD 141.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="step">Section 1 · the words</div>
+  <h2>Six terms that the page uses</h2>
+  <dl class="terms">
+    <dt>Passage</dt><dd>One document of the collection, for example one news article.</dd>
+    <dt>Fact</dt><dd>A triple that a passage gives: subject, relation, object. Example: <code>Bornstein | has_role | Epic attorney</code>.</dd>
+    <dt>Open slot</dt><dd>A fact with no object yet. The passage names the subject and raises the question, but does not answer it. Example: <code>Epic v. Google trial | has_outcome | ?</code>. This page also calls it an open question.</dd>
+    <dt>Batch</dt><dd>The system reads the collection in 10 parts, in order. For news, the order is the date. "Later" means "in a later batch".</dd>
+    <dt>Control</dt><dd>A comparison question. It shows what happens when the system asks some other question about the same entity.</dd>
+    <dt>Checker</dt><dd>A second LLM (Claude Haiku 5.5). It reads an open question and the later facts, and decides if one of the facts answers the question.</dd>
+  </dl>
+  <p><strong>How to read a number like +0.9 [+0.0, +1.9].</strong> The first number is the estimate: the open questions get an answer 0.9 percentage points more often than the control. The bracket is the range that fits the data in 95% of resamples. If the range includes zero, the data cannot tell the gap from "no difference".</p>
+</section>
+
+<section>
+  <div class="step">Section 2 · the system</div>
+  <h2>What QBranch does with one news article</h2>
+  <p>A build LLM reads each passage and writes questions. If the passage answers the question, the answer becomes a fact. If the passage only raises the question, it becomes an open slot that waits for a later document.</p>
+  <figure>
+    <div class="chart flow" role="img" aria-label="Flow chart. The build LLM reads a news article about the Epic v. Google trial from 7 November 2023. It stores facts that the article gives, and three open slots that the article raises. A later article from 12 December gives the outcome of the trial and fills one open slot.">
+      <svg viewBox="0 0 800 392" xmlns="http://www.w3.org/2000/svg">
+        <defs><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+        <text class="hd" x="16" y="20">BATCH 5 · 7 NOVEMBER 2023</text>
+        <rect class="nd" x="16" y="92" width="186" height="96" rx="6"/>
+        <text class="t" x="109" y="116" text-anchor="middle">News article</text>
+        <text class="ex" x="109" y="137" text-anchor="middle">“The Epic v. Google trial</text>
+        <text class="ex" x="109" y="153" text-anchor="middle">may come down to simple</text>
+        <text class="ex" x="109" y="169" text-anchor="middle">v. complicated” (The Verge)</text>
+        <path class="ln" d="M202 140 H238" marker-end="url(#a1)"/>
+        <rect class="nd" x="240" y="104" width="124" height="72" rx="6"/>
+        <text class="t" x="302" y="134" text-anchor="middle">Build LLM</text>
+        <text class="s" x="302" y="153" text-anchor="middle">writes questions</text>
+        <path class="ln" d="M364 124 H388 V84 H412" marker-end="url(#a1)"/>
+        <text class="al" x="392" y="76">the article answers</text>
+        <path class="ln" d="M364 156 H388 V214 H412" marker-end="url(#a1)"/>
+        <text class="al" x="392" y="236" text-anchor="end">the article</text>
+        <text class="al" x="392" y="250" text-anchor="end">only raises</text>
+        <rect class="nd" x="414" y="36" width="370" height="96" rx="6"/>
+        <text class="t" x="430" y="60">Facts</text>
+        <text class="mono" x="430" y="82">Bornstein | has_role | Epic attorney</text>
+        <text class="mono" x="430" y="101">Google | has_price | $360 million</text>
+        <text class="s" x="430" y="120">and the other facts of this article</text>
+        <rect class="nd test" x="414" y="156" width="370" height="116" rx="6"/>
+        <text class="tt" x="430" y="180">Open slots</text>
+        <text class="mono" x="430" y="202">Epic v. Google trial | has_outcome | ?</text>
+        <text class="mono" x="430" y="221">Bornstein | born_in | ?</text>
+        <text class="mono" x="430" y="240">Activision | said (date) | ?</text>
+        <text class="s" x="430" y="260">3 open slots from this article</text>
+        <text class="hd" x="414" y="304">BATCH 8 · 12 DECEMBER 2023</text>
+        <path class="ln" d="M599 272 V316" marker-end="url(#a1)"/>
+        <text class="al" x="607" y="298">does a later fact answer it?</text>
+        <rect class="nd ok" x="414" y="318" width="370" height="62" rx="6"/>
+        <text class="t" x="430" y="342">Later article: “Tim Sweeney on Epic’s victory…”</text>
+        <text class="mono" x="430" y="364">Epic v. Google trial | won_by | Epic</text>
+      </svg>
+    </div>
+    <figcaption class="caption">A real passage from the news stream. In November, the trial is not finished, so the system keeps "What is the outcome of the Epic v. Google trial?" as an open slot. In December, a later article answers it. The other two open slots never get an answer. The news stream has 4,574 passages and 14,181 open slots, about 3 per passage.</figcaption>
+  </figure>
+  <p class="say"><b>In one sentence</b>The system stores what a document says, and also what it makes you want to know next.</p>
+</section>
+
+<section>
+  <div class="step">Section 3 · the claim and its test</div>
+  <h2>The world-model claim (C2), and how the test works</h2>
+  <p>The claim: a system that knows which questions are open has a model of what the world will tell it next. If this is true, later documents answer the open questions more often than they answer other questions about the same entity.</p>
+  <figure>
+    <div class="chart flow" role="img" aria-label="Flow chart of the C2 test. The predicted question and a control question about the same entity each go to the checker LLM, with the same 30 later facts about the entity. The checker decides for each question if a later fact answers it.">
+      <svg viewBox="0 0 800 280" xmlns="http://www.w3.org/2000/svg">
+        <defs><marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+        <rect class="nd test" x="16" y="16" width="262" height="72" rx="6"/>
+        <text class="tt" x="32" y="38">Predicted question</text>
+        <text class="ex" x="32" y="58">“What team does Travis Kelce play for?”</text>
+        <text class="s" x="32" y="76">the passage raised it (batch 7)</text>
+        <rect class="nd" x="16" y="104" width="262" height="72" rx="6"/>
+        <text class="t" x="32" y="126">Later facts about Travis Kelce</text>
+        <text class="s" x="32" y="146">the 30 nearest facts from later batches</text>
+        <text class="s" x="32" y="164">the same list for both questions</text>
+        <rect class="nd" x="16" y="192" width="262" height="72" rx="6"/>
+        <text class="t" x="32" y="214">Control question</text>
+        <text class="ex" x="32" y="234">“When was Travis Kelce born?”</text>
+        <text class="s" x="32" y="252">borrowed from another person</text>
+        <path class="ln" d="M278 52 H306 V124 H334" marker-end="url(#a2)"/>
+        <path class="ln" d="M278 140 H334" marker-end="url(#a2)"/>
+        <path class="ln" d="M278 228 H306 V156 H334" marker-end="url(#a2)"/>
+        <rect class="nd" x="336" y="98" width="170" height="84" rx="6"/>
+        <text class="t" x="421" y="126" text-anchor="middle">Checker LLM</text>
+        <text class="s" x="421" y="146" text-anchor="middle">does a later fact</text>
+        <text class="s" x="421" y="163" text-anchor="middle">answer the question?</text>
+        <path class="ln" d="M506 124 H532 V52 H558" marker-end="url(#a2)"/>
+        <path class="ln" d="M506 156 H532 V228 H558" marker-end="url(#a2)"/>
+        <rect class="nd ok" x="560" y="16" width="224" height="72" rx="6"/>
+        <text class="t" x="576" y="40">Answered</text>
+        <text class="ex" x="576" y="60">Kansas City Chiefs</text>
+        <text class="s" x="576" y="78">from an article in batch 8</text>
+        <rect class="nd off" x="560" y="192" width="224" height="72" rx="6"/>
+        <text class="t off" x="576" y="216">Not answered</text>
+        <text class="s" x="576" y="236">no later fact gives</text>
+        <text class="s" x="576" y="254">a date of birth</text>
+      </svg>
+    </div>
+    <figcaption class="caption">One real row of the test. The result of C2 is a count over thousands of such rows: the share of predicted questions that get an answer, minus the share of control questions that get an answer. This difference is "the gap".</figcaption>
+  </figure>
+  <p>Only open slots whose entity appears again in a later batch are in the test. On news, that is about 31% of the open slots. For the others, no later document can answer any question.</p>
+  <p class="say"><b>In one sentence</b>The test asks: does the open question beat another question about the same entity?</p>
+</section>
+
+<section>
+  <div class="step">Section 4 · what went wrong</div>
+  <h2>The control question decides the result</h2>
+  <p>The first runs used a control that was too easy to beat. The system did not keep the type of the entity, so the control was a random open question of <em>any</em> entity. Many of these questions make no sense for the entity. I then made the control stricter in two steps.</p>
+  <div class="box"><table>
+    <thead><tr><th>Control</th><th>How it is made</th><th>Example for Travis Kelce</th></tr></thead>
+    <tbody>
+      <tr><td class="w"><strong>Any type</strong><br><span class="dim">10 November</span></td><td class="w">A random open question of any other entity, with the name put in.</td><td class="w"><span class="quote">“Who is the CEO of Travis Kelce?”</span></td></tr>
+      <tr><td class="w"><strong>Same type</strong></td><td class="w">A random open question of another entity of the same type (here: a person).</td><td class="w"><span class="quote">“Which team drafted Travis Kelce?”</span> <span class="dim">(my illustration of the rule)</span></td></tr>
+      <tr class="hl"><td class="w"><strong>Same type, fits</strong><br><span class="dim">the strict control</span></td><td class="w">As above, and the checker confirms that a true answer can exist for this entity.</td><td class="w"><span class="quote">“When was Travis Kelce born?”</span></td></tr>
+    </tbody>
+  </table></div>
+  <h3>Real rows from the news stream (18 November sample)</h3>
+  <div class="box"><table>
+    <thead><tr><th>Entity</th><th>Predicted question</th><th>Old control, any type</th><th>Strict control</th></tr></thead>
+    <tbody>
+      <tr><td class="w">Sony WH-1000XM5<br><span class="dim">product</span></td><td class="w">Who developed the Sony WH-1000XM5?<br><span class="chip good">ANSWERED · Sony</span></td><td class="w">What is the birthplace of Sony WH-1000XM5?<br><span class="chip off">NO</span></td><td class="w">When was Sony WH-1000XM5 released?<br><span class="chip off">NO</span></td></tr>
+      <tr><td class="w">Epic v. Google trial<br><span class="dim">event</span></td><td class="w">What is the outcome of the Epic v. Google trial?<br><span class="chip good">ANSWERED · Epic won</span></td><td class="w">What is Epic v. Google trial's occupation?<br><span class="chip off">NO</span></td><td class="w">Who is the judge presiding over the Epic v. Google trial?<br><span class="chip off">NO</span></td></tr>
+      <tr><td class="w">Erling Haaland<br><span class="dim">person</span></td><td class="w">Where was Erling Haaland born?<br><span class="chip off">NO</span></td><td class="w">What is the full name of Erling Haaland?<br><span class="chip off">NO</span></td><td class="w">Which team does Erling Haaland play for?<br><span class="chip good">ANSWERED · Manchester City</span></td></tr>
+      <tr><td class="w">Super Mario Bros. Wonder<br><span class="dim">video game</span></td><td class="w">What is the release date of Super Mario Bros. Wonder?<br><span class="chip off">NO</span></td><td class="w">What is the weight of the Super Mario Bros. Wonder?<br><span class="chip off">NO</span></td><td class="w">Who developed Super Mario Bros. Wonder?<br><span class="chip good">ANSWERED · Nintendo EPD</span></td></tr>
+      <tr><td class="w">OpenAI<br><span class="dim">organization</span></td><td class="w">When was OpenAI founded?<br><span class="chip good">ANSWERED · 2015</span></td><td class="w">Where was OpenAI born?<br><span class="chip off">NO</span></td><td class="w">Who founded OpenAI?<br><span class="chip good">ANSWERED · Sam Altman</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="caption">The old control loses almost every time, because nobody writes about the birthplace of a pair of headphones. The strict control is a sensible question, and it wins about as often as the predicted question. Rows 3 and 4 show this: a typical question for a football player or a video game gets an answer, and the question that the passage raised does not.</p>
+  <figure>
+    <div class="chart" role="img" aria-label="Bar chart. Share of open questions that later facts answer, for the predicted question and three controls, on news, MuSiQue and 2Wiki. The stricter the control, the closer it gets to the predicted question.">
+      <svg viewBox="0 0 640 236" xmlns="http://www.w3.org/2000/svg">
+        <line class="grid" x1="170" y1="16" x2="170" y2="206"/><line class="grid" x1="270" y1="16" x2="270" y2="206"/><line class="grid" x1="370" y1="16" x2="370" y2="206"/><line class="grid" x1="470" y1="16" x2="470" y2="206"/><line class="grid" x1="570" y1="16" x2="570" y2="206"/>
+        <text class="lab" x="170" y="226" text-anchor="middle">0%</text><text class="lab" x="270" y="226" text-anchor="middle">5%</text><text class="lab" x="370" y="226" text-anchor="middle">10%</text><text class="lab" x="470" y="226" text-anchor="middle">15%</text><text class="lab" x="570" y="226" text-anchor="middle">20%</text>
+        <text x="0" y="48">News</text>
+        <rect x="170" y="22" width="294" height="11" rx="2" fill="var(--accent)"/><text class="num" x="470" y="32">14.7</text>
+        <rect x="170" y="35" width="94" height="11" rx="2" fill="var(--base)" opacity=".45"/><text class="num lab" x="270" y="45">4.7</text>
+        <rect x="170" y="48" width="198" height="11" rx="2" fill="var(--base)"/><text class="num lab" x="374" y="58">9.9</text>
+        <rect x="170" y="61" width="256" height="11" rx="2" fill="var(--fg)" opacity=".6"/><text class="num" x="432" y="71">12.8</text>
+        <text x="0" y="112">MuSiQue</text>
+        <rect x="170" y="86" width="234" height="11" rx="2" fill="var(--accent)"/><text class="num" x="410" y="96">11.7</text>
+        <rect x="170" y="99" width="80" height="11" rx="2" fill="var(--base)" opacity=".45"/><text class="num lab" x="256" y="109">4.0</text>
+        <rect x="170" y="112" width="148" height="11" rx="2" fill="var(--base)"/><text class="num lab" x="324" y="122">7.4</text>
+        <rect x="170" y="125" width="180" height="11" rx="2" fill="var(--fg)" opacity=".6"/><text class="num" x="356" y="135">9.0</text>
+        <text x="0" y="176">2Wiki</text>
+        <rect x="170" y="150" width="326" height="11" rx="2" fill="var(--accent)"/><text class="num" x="502" y="160">16.3</text>
+        <rect x="170" y="163" width="170" height="11" rx="2" fill="var(--base)" opacity=".45"/><text class="num lab" x="346" y="173">8.5</text>
+        <rect x="170" y="176" width="252" height="11" rx="2" fill="var(--base)"/><text class="num lab" x="428" y="186">12.6</text>
+        <rect x="170" y="189" width="316" height="11" rx="2" fill="var(--fg)" opacity=".6"/><text class="num" x="492" y="199">15.8</text>
+      </svg>
+    </div>
+    <div class="legend"><span style="--sw: var(--accent)">predicted question</span><span style="--sw: color-mix(in srgb, var(--base) 45%, transparent)">control: any type (old)</span><span style="--sw: var(--base)">control: same type</span><span style="--sw: color-mix(in srgb, var(--fg) 60%, transparent)">control: same type, fits (strict)</span></div>
+    <figcaption class="caption">Share of questions that a later fact answers, 600 sampled open slots per stream (18 November). Each step makes the control more sensible, and the control comes closer to the predicted question.</figcaption>
+  </figure>
+  <p><strong>What this means.</strong> The open slots are expectations for a <em>type</em> of entity: a football player has a team, a product has a maker, an organization has a founder. Later documents do fill such slots. But the system does not need the passage to know them. Any typical question for the type does almost as well.</p>
+  <p class="say"><b>In one sentence</b>The first result compared a sensible question with a nonsense question, and the gap closed when both questions were sensible.</p>
+</section>
+
+<section>
+  <div class="step">Section 5 · the confirmatory runs, 19 November</div>
+  <h2>A larger test with rules written first</h2>
+  <p>The 18 November samples had 600 open slots per stream, and the intervals were wide. So I ran a larger test. To make sure that a pass is a real result, I wrote the rules in a file before the first run.</p>
+  <figure>
+    <div class="chart flow" role="img" aria-label="Flow chart of the confirmatory runs. Rules are written first. The runs use only new open slots. Test T1 gives plus 0.9 points. Test T2 gives plus 0.6 points. Because T2 is below plus 1.5, the stop rule applies and test T3 is not run.">
+      <svg viewBox="0 0 800 196" xmlns="http://www.w3.org/2000/svg">
+        <defs><marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+        <rect class="nd" x="12" y="24" width="138" height="104" rx="6"/>
+        <text class="t" x="81" y="48" text-anchor="middle">Rules first</text>
+        <text class="s" x="81" y="68" text-anchor="middle">pass marks,</text>
+        <text class="s" x="81" y="85" text-anchor="middle">sample, stop rule,</text>
+        <text class="s" x="81" y="102" text-anchor="middle">all in a file</text>
+        <path class="ln" d="M150 76 H170" marker-end="url(#a3)"/>
+        <rect class="nd" x="172" y="24" width="138" height="104" rx="6"/>
+        <text class="t" x="241" y="48" text-anchor="middle">New slots only</text>
+        <text class="s" x="241" y="68" text-anchor="middle">11,757 open slots</text>
+        <text class="s" x="241" y="85" text-anchor="middle">that no earlier</text>
+        <text class="s" x="241" y="102" text-anchor="middle">analysis saw</text>
+        <path class="ln" d="M310 76 H330" marker-end="url(#a3)"/>
+        <rect class="nd test" x="332" y="24" width="138" height="104" rx="6"/>
+        <text class="tt" x="401" y="48" text-anchor="middle">Test T1</text>
+        <text class="s" x="401" y="68" text-anchor="middle">predicted − strict</text>
+        <text class="s" x="401" y="85" text-anchor="middle">control, 3 streams</text>
+        <text class="res" x="401" y="112" text-anchor="middle">+0.9 [+0.0, +1.9]</text>
+        <path class="ln" d="M470 76 H490" marker-end="url(#a3)"/>
+        <rect class="nd test" x="492" y="24" width="138" height="104" rx="6"/>
+        <text class="tt" x="561" y="48" text-anchor="middle">Test T2</text>
+        <text class="s" x="561" y="68" text-anchor="middle">Q&amp;A examples −</text>
+        <text class="s" x="561" y="85" text-anchor="middle">current prompt, news</text>
+        <text class="res" x="561" y="112" text-anchor="middle">+0.6 [−1.7, +2.9]</text>
+        <path class="ln" d="M630 76 H650" marker-end="url(#a3)"/>
+        <text class="al" x="640" y="66" text-anchor="middle">stop</text>
+        <rect class="nd off" x="652" y="24" width="136" height="104" rx="6"/>
+        <text class="t off" x="720" y="48" text-anchor="middle">Test T3</text>
+        <text class="s" x="720" y="68" text-anchor="middle">a second build,</text>
+        <text class="s" x="720" y="85" text-anchor="middle">only if T2 ≥ +1.5</text>
+        <text class="s" x="720" y="112" text-anchor="middle" font-style="italic">not run</text>
+        <text class="al" x="401" y="152" text-anchor="middle">pass: interval excludes zero</text>
+        <text class="al" x="401" y="168" text-anchor="middle">“stronger paper”: +3 or more</text>
+        <text class="al" x="561" y="152" text-anchor="middle">pass: interval excludes zero</text>
+        <text class="al" x="561" y="168" text-anchor="middle">“strong”: +3 or more</text>
+      </svg>
+    </div>
+    <figcaption class="caption">The intervals of these runs resample entities, not rows, because many open slots share an entity and its later facts. T2 is the subject of section 6.</figcaption>
+  </figure>
+  <h3>Test T1: does the passage add anything over the type?</h3>
+  <div class="box"><table>
+    <thead><tr><th>Stream</th><th class="n">New slots</th><th class="n">Predicted</th><th class="n">Strict control</th><th class="n">Gap</th></tr></thead>
+    <tbody>
+      <tr><td>News (MultiHop-RAG)</td><td class="n">3,145</td><td class="n">11.9%</td><td class="n">10.5%</td><td class="n">+1.4 [−0.5, +3.3]</td></tr>
+      <tr><td>MuSiQue</td><td class="n">2,918</td><td class="n">10.7%</td><td class="n">11.0%</td><td class="n">−0.3 [−1.7, +1.2]</td></tr>
+      <tr><td>2Wiki</td><td class="n">2,303</td><td class="n">13.8%</td><td class="n">12.1%</td><td class="n">+1.7 [+0.1, +3.3]</td></tr>
+      <tr class="hl"><td>Mean of the three streams</td><td class="n">8,366</td><td class="n"></td><td class="n"></td><td class="n">+0.9 [+0.0, +1.9]</td></tr>
+    </tbody>
+  </table></div>
+  <figure>
+    <div class="chart" role="img" aria-label="Chart of the C2 gap over time with intervals. 10 November, old control: plus 9.0. 18 November, strict control: plus 2.1 with an interval that includes zero. 19 November, news: plus 1.4. 19 November, mean of three streams: plus 0.9 with an interval from 0.0 to 1.9.">
+      <svg viewBox="0 0 800 232" xmlns="http://www.w3.org/2000/svg">
+        <!-- x scale: 26 px per point, 0 at x=364 -->
+        <line class="grid" x1="494" y1="14" x2="494" y2="192"/><line class="grid" x1="624" y1="14" x2="624" y2="192"/><line class="grid" x1="260" y1="14" x2="260" y2="192"/>
+        <line class="zero" x1="364" y1="14" x2="364" y2="192"/>
+        <line class="bar3" x1="442" y1="14" x2="442" y2="192"/>
+        <text class="lab" x="260" y="210" text-anchor="middle">−4</text><text class="lab" x="364" y="210" text-anchor="middle">0</text><text class="lab" x="442" y="210" text-anchor="middle">+3</text><text class="lab" x="494" y="210" text-anchor="middle">+5</text><text class="lab" x="624" y="210" text-anchor="middle">+10</text>
+        <text class="lab" x="442" y="228" text-anchor="middle">bar for a stronger paper</text>
+        <text x="0" y="36">10 Nov · news</text><text class="lab" x="0" y="52">old control, 600 slots</text>
+        <line class="ci" x1="512" y1="40" x2="684" y2="40"/><circle cx="598" cy="40" r="5" fill="var(--base)"/><text class="num lab" x="694" y="44">+9.0</text>
+        <text x="0" y="80">18 Nov · news</text><text class="lab" x="0" y="96">strict control, 600 slots</text>
+        <line class="ci" x1="320" y1="84" x2="515" y2="84"/><circle cx="419" cy="84" r="5" fill="var(--base)"/><text class="num lab" x="525" y="88">+2.1</text>
+        <text x="0" y="124">19 Nov · news</text><text class="lab" x="0" y="140">strict control, 3,145 new slots</text>
+        <line class="ci" x1="351" y1="128" x2="450" y2="128"/><circle cx="400" cy="128" r="5" fill="var(--base)"/><text class="num lab" x="460" y="132">+1.4</text>
+        <text x="0" y="168">19 Nov · three streams</text><text class="lab" x="0" y="184">strict control, 8,366 new slots</text>
+        <line class="ci now" x1="364" y1="172" x2="413" y2="172"/><circle cx="387" cy="172" r="6" fill="var(--accent)"/><text class="num" x="423" y="176">+0.9</text>
+      </svg>
+    </div>
+    <figcaption class="caption">The gap between the predicted question and the control, in percentage points. A line is the 95% interval. With a fair control and more data, the estimate settles near +1, and its interval ends at zero.</figcaption>
+  </figure>
+  <ul class="plain">
+    <li><strong>T1 passes at the edge of zero.</strong> The lower end of the interval is +0.02 points. By the rule that I wrote first, a gap below +3 is "real but small" and does not make a stronger paper.</li>
+    <li><strong>The MuSiQue estimate of 18 November (+2.4) did not come back</strong> (−0.3 on new slots).</li>
+    <li><strong>The first samples were high by chance.</strong> The predicted share is 1 to 3 points lower on the new slots in all four runs (news 14.7% → 11.9%).</li>
+    <li><strong>More data will not make the gap larger.</strong> It only makes the interval narrower around +1.</li>
+  </ul>
+  <p class="say"><b>In one sentence</b>With fair rules and 8,366 new open questions, the passage adds about one point over a typical question for the type.</p>
+</section>
+
+<section>
+  <div class="step">Section 6 · the meeting idea</div>
+  <h2>Question-answer examples in the build prompt</h2>
+  <p>At the meeting of 13 November, Prof. Roy proposed to show the build LLM what users ask. Each build prompt gets 8 question-answer pairs of the dataset, like an FAQ. The hope: the system then raises open questions that matter, and later documents answer more of them.</p>
+  <figure>
+    <div class="chart flow" role="img" aria-label="Flow chart. A pool of 100 held-out dataset questions gives 8 question-answer pairs for each passage. The pairs go into the build prompt with the passage. The build LLM then writes facts and open slots. The test questions are the other questions of the dataset.">
+      <svg viewBox="0 0 800 150" xmlns="http://www.w3.org/2000/svg">
+        <defs><marker id="a4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+        <rect class="nd" x="12" y="24" width="176" height="96" rx="6"/>
+        <text class="t" x="100" y="48" text-anchor="middle">Example pool</text>
+        <text class="s" x="100" y="68" text-anchor="middle">100 dataset questions,</text>
+        <text class="s" x="100" y="85" text-anchor="middle">kept out of all tests</text>
+        <text class="s" x="100" y="102" text-anchor="middle">(MuSiQue: only 23 clean)</text>
+        <path class="ln" d="M188 72 H212" marker-end="url(#a4)"/>
+        <rect class="nd test" x="214" y="24" width="176" height="96" rx="6"/>
+        <text class="tt" x="302" y="48" text-anchor="middle">8 pairs per passage</text>
+        <text class="s" x="302" y="68" text-anchor="middle">a new random sample</text>
+        <text class="s" x="302" y="85" text-anchor="middle">for each passage,</text>
+        <text class="s" x="302" y="102" text-anchor="middle">“users ask such questions”</text>
+        <path class="ln" d="M390 72 H414" marker-end="url(#a4)"/>
+        <rect class="nd" x="416" y="24" width="176" height="96" rx="6"/>
+        <text class="t" x="504" y="48" text-anchor="middle">Build LLM</text>
+        <text class="s" x="504" y="68" text-anchor="middle">reads the pairs</text>
+        <text class="s" x="504" y="85" text-anchor="middle">and the passage,</text>
+        <text class="s" x="504" y="102" text-anchor="middle">writes questions</text>
+        <path class="ln" d="M592 72 H616" marker-end="url(#a4)"/>
+        <rect class="nd" x="618" y="24" width="170" height="96" rx="6"/>
+        <text class="t" x="703" y="48" text-anchor="middle">Facts + open slots</text>
+        <text class="s" x="703" y="68" text-anchor="middle">a second build of</text>
+        <text class="s" x="703" y="85" text-anchor="middle">each stream, tested</text>
+        <text class="s" x="703" y="102" text-anchor="middle">as in section 3</text>
+      </svg>
+    </div>
+    <figcaption class="caption">An example pair from the news pool: "…is the stance of these two news sources on the need for regulatory measures for AI consistent or inconsistent?" → "Consistent". A pool question is dropped when it shares a source passage with a test question, so the build never sees a test question.</figcaption>
+  </figure>
+  <h3>Test T2 on news: the examples lift both questions</h3>
+  <figure>
+    <div class="chart" role="img" aria-label="Bar chart. With the current prompt, 11.9 percent of predicted questions and 10.5 percent of control questions get an answer. With the question-answer examples, 16.0 percent and 14.1 percent get an answer. Both rise by about 4 points.">
+      <svg viewBox="0 0 640 150" xmlns="http://www.w3.org/2000/svg">
+        <line class="grid" x1="170" y1="12" x2="170" y2="118"/><line class="grid" x1="270" y1="12" x2="270" y2="118"/><line class="grid" x1="370" y1="12" x2="370" y2="118"/><line class="grid" x1="470" y1="12" x2="470" y2="118"/><line class="grid" x1="570" y1="12" x2="570" y2="118"/>
+        <text class="lab" x="170" y="138" text-anchor="middle">0%</text><text class="lab" x="270" y="138" text-anchor="middle">5%</text><text class="lab" x="370" y="138" text-anchor="middle">10%</text><text class="lab" x="470" y="138" text-anchor="middle">15%</text><text class="lab" x="570" y="138" text-anchor="middle">20%</text>
+        <text x="0" y="34">Current prompt</text><text class="lab" x="0" y="50">gap +1.4</text>
+        <rect x="170" y="20" width="238" height="14" rx="2" fill="var(--accent)"/><text class="num" x="414" y="32">11.9</text>
+        <rect x="170" y="37" width="210" height="14" rx="2" fill="var(--fg)" opacity=".6"/><text class="num" x="386" y="49">10.5</text>
+        <text x="0" y="88">With Q&amp;A examples</text><text class="lab" x="0" y="104">gap +2.0</text>
+        <rect x="170" y="74" width="320" height="14" rx="2" fill="var(--accent)"/><text class="num" x="496" y="86">16.0</text>
+        <rect x="170" y="91" width="282" height="14" rx="2" fill="var(--fg)" opacity=".6"/><text class="num" x="458" y="103">14.1</text>
+      </svg>
+    </div>
+    <div class="legend"><span style="--sw: var(--accent)">predicted question</span><span style="--sw: color-mix(in srgb, var(--fg) 60%, transparent)">strict control</span></div>
+    <figcaption class="caption">News stream, about 3,100 new open slots for each prompt. The test is the change of the gap: +2.0 − +1.4 = +0.6 [−1.7, +2.9]. The interval includes zero.</figcaption>
+  </figure>
+  <ul class="plain">
+    <li><strong>The lead of 18 November did not replicate.</strong> On 600 slots it was +2.9 [−2.6, +8.1]. On the new slots it is +0.6.</li>
+    <li><strong>The examples do raise the answered share</strong> (11.9% → 16.0%, +4.1 [+2.1, +6.0]). But the control rises by the same amount. So the gain does not come from better predictions.</li>
+    <li><strong>A simpler reading of the +4.1.</strong> The examples change which facts the build stores. Each build is checked against its own facts, and most of the gain is facts that memory already had. For facts that are new to memory, the gain is +1.5 [−0.2, +3.1]. I did not test this cause directly.</li>
+    <li><strong>On the other streams, the examples changed nothing</strong> for question answering, C2 or goal 2 (18 November). On MuSiQue the test is weak, because only 23 clean examples exist.</li>
+    <li><strong>Stop rule.</strong> The T2 estimate is below +1.5, so I did not build a second example pool (T3).</li>
+  </ul>
+  <p class="say"><b>In one sentence</b>The examples make later documents answer more questions of every kind, so they do not make the open questions better predictions.</p>
+</section>
+
+<section>
+  <div class="step">Section 7 · the weak point</div>
+  <h2>The checker: stable is not the same as correct</h2>
+  <p>Every C2 number on this page is a count of decisions by one LLM, the checker. The checker is confident in each decision. But the confidence of a model is not evidence that the decision is right. Two different checks are necessary, and only one is done.</p>
+  <figure>
+    <div class="chart flow" role="img" aria-label="Two checks of the checker. Stability: two calls of the checker give the same decision in 99.5 percent of 600 rows. This is measured. Correctness: a person reads the source article and compares with the decision of the checker, for 50 rows. This is not done yet.">
+      <svg viewBox="0 0 800 300" xmlns="http://www.w3.org/2000/svg">
+        <defs><marker id="a5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+        <text class="hd" x="16" y="20">CHECK 1 · IS THE CHECKER STABLE?</text>
+        <rect class="nd" x="16" y="32" width="220" height="44" rx="6"/><text class="t" x="126" y="59" text-anchor="middle">Checker, first call</text>
+        <rect class="nd" x="16" y="88" width="220" height="44" rx="6"/><text class="t" x="126" y="115" text-anchor="middle">Checker, second call</text>
+        <path class="ln" d="M236 54 H266 V72 H296" marker-end="url(#a5)"/>
+        <path class="ln" d="M236 110 H266 V92 H296" marker-end="url(#a5)"/>
+        <rect class="nd ok" x="298" y="44" width="220" height="76" rx="6"/>
+        <text class="t" x="408" y="68" text-anchor="middle">Same decision?</text>
+        <text class="res" x="408" y="90" text-anchor="middle">99.5% of 600 rows</text>
+        <text class="s" x="408" y="108" text-anchor="middle">measured</text>
+        <text class="s" x="540" y="76">Tells us: the checker does not</text>
+        <text class="s" x="540" y="93">change its decision by chance.</text>
+        <text class="hd" x="16" y="176">CHECK 2 · IS THE CHECKER CORRECT?</text>
+        <rect class="nd" x="16" y="188" width="220" height="44" rx="6"/><text class="t" x="126" y="215" text-anchor="middle">Decision of the checker</text>
+        <rect class="nd" x="16" y="244" width="220" height="44" rx="6"/><text class="t" x="126" y="271" text-anchor="middle">A person reads the article</text>
+        <path class="ln" d="M236 210 H266 V228 H296" marker-end="url(#a5)"/>
+        <path class="ln" d="M236 266 H266 V248 H296" marker-end="url(#a5)"/>
+        <rect class="nd no" x="298" y="200" width="220" height="76" rx="6"/>
+        <text class="t" x="408" y="224" text-anchor="middle">Do they agree?</text>
+        <text class="res" x="408" y="246" text-anchor="middle">50 rows are ready</text>
+        <text class="s" x="408" y="264" text-anchor="middle">not done yet</text>
+        <text class="s" x="540" y="232">Tells us: the decisions are right.</text>
+        <text class="s" x="540" y="249">Only an independent reader</text>
+        <text class="s" x="540" y="266">can measure this.</text>
+      </svg>
+    </div>
+    <figcaption class="caption">A model that makes the same mistake twice passes check 1. A second model of the same kind can share the mistake. So check 2 needs a person, or at least a reader that is independent of the checker.</figcaption>
+  </figure>
+  <h3>Real decisions that a person must judge</h3>
+  <div class="box"><table>
+    <thead><tr><th>Question</th><th>The checker said</th><th>The problem</th></tr></thead>
+    <tbody>
+      <tr><td class="w">What is Travis Kelce's full name?</td><td class="w"><span class="chip good">ANSWERED · Travis Kelce</span></td><td class="w">The "answer" repeats the name in the question. Nothing new arrived.</td></tr>
+      <tr><td class="w">What is the full name of Epic Games?</td><td class="w"><span class="chip good">ANSWERED · Epic Games</span></td><td class="w">The same pattern.</td></tr>
+      <tr><td class="w">Who founded OpenAI?</td><td class="w"><span class="chip good">ANSWERED · Sam Altman</span></td><td class="w">A judgment call. The same fact list also names Peter Thiel and Elon Musk. Is one name of several a correct answer?</td></tr>
+      <tr><td class="w">What lawsuits were filed against OpenAI?</td><td class="w"><span class="chip good">ANSWERED · Sara Silverman sued OpenAI</span></td><td class="w">One lawsuit, for a question that asks for all of them.</td></tr>
+      <tr><td class="w">Where are the Travis Kelce located?</td><td class="w"><span class="chip good">ANSWERED · Arrowhead Stadium</span></td><td class="w">A nonsense question of the old control, and the checker still accepted an answer.</td></tr>
+      <tr><td class="w">What is the final score of the match between Inter Miami and FC Cincinnati?</td><td class="w"><span class="chip good">ANSWERED · 1-0</span></td><td class="w">The fact comes from an article about Argentina against Paraguay, so it looks wrong. The build record of that article does have this fact. Only a reader of the article can confirm it.</td></tr>
+    </tbody>
+  </table></div>
+  <h3>A first look at one pattern (after the runs, not a result)</h3>
+  <p>I counted the "answered" decisions where the answer is only the name of the entity, as in the first two rows above. This count uses the new slots of 19 November.</p>
+  <div class="box"><table>
+    <thead><tr><th>Stream</th><th class="n">Predicted, answered</th><th class="n">of these, name only</th><th class="n">Control, answered</th><th class="n">of these, name only</th></tr></thead>
+    <tbody>
+      <tr class="hl"><td>News</td><td class="n">375</td><td class="n">27 (7%)</td><td class="n">331</td><td class="n">66 (20%)</td></tr>
+      <tr><td>MuSiQue</td><td class="n">313</td><td class="n">6 (2%)</td><td class="n">321</td><td class="n">2 (1%)</td></tr>
+      <tr><td>2Wiki</td><td class="n">317</td><td class="n">1 (0%)</td><td class="n">278</td><td class="n">2 (1%)</td></tr>
+    </tbody>
+  </table></div>
+  <ul class="plain">
+    <li><strong>On news, this pattern helps the control.</strong> One control answer in five is only the name. Without these rows, the news gap would be about one point larger. On MuSiQue and 2Wiki, the pattern is rare and changes nothing.</li>
+    <li><strong>This is not a new result.</strong> I looked after the runs, with no rule written first and no interval. Even with the correction, the news gap stays below the +3 bar, and it is one stream of three.</li>
+    <li><strong>It is the reason for the hand check.</strong> I said before that checker errors probably affect both questions equally. This count shows that at least one kind of error does not. A person must find out which other kinds exist.</li>
+  </ul>
+  <h3>The rule against name-only answers (24 November)</h3>
+  <p>Before the history runs, I made this pattern a rule in the analysis code. An answer does not count when the subject and the object of the fact are the same entity, or when the answer is only the name of the entity. The rule applies to predicted questions and to control questions. The checker prompt did not change.</p>
+  <div class="box"><table>
+    <thead><tr><th>Stream</th><th class="n">Predicted</th><th class="n">Strict control</th><th class="n">Gap with the rule</th><th class="n">Gap without the rule</th></tr></thead>
+    <tbody>
+      <tr><td>News</td><td class="n">11.1%</td><td class="n">8.4%</td><td class="n">+2.6 [+1.0, +4.4]</td><td class="n">+1.4 [−0.5, +3.3]</td></tr>
+      <tr><td>MuSiQue</td><td class="n">10.5%</td><td class="n">10.9%</td><td class="n">−0.4 [−1.8, +1.0]</td><td class="n">−0.3 [−1.7, +1.2]</td></tr>
+      <tr><td>2Wiki</td><td class="n">13.7%</td><td class="n">12.0%</td><td class="n">+1.7 [+0.1, +3.3]</td><td class="n">+1.7 [+0.1, +3.3]</td></tr>
+      <tr class="hl"><td>Mean of the three streams</td><td class="n"></td><td class="n"></td><td class="n">+1.3 [+0.4, +2.3]</td><td class="n">+0.9 [+0.0, +1.9]</td></tr>
+    </tbody>
+  </table></div>
+  <p class="caption">The new slots of 19 November (section 5), zero-knowledge build, all batches. The rule moves only the news stream. The mean gap is now clear of zero, and it is still below the +3 bar. All numbers in sections 8 and 9 use the rule.</p>
+  <p>The sheet for the hand check is <code>runs/multihoprag_nall/handcheck_c2_qbranch.csv</code>: 50 decisions on news, 30 for predicted questions and 20 for control questions, each with the chosen fact, its source article and the 10 nearest later facts. One person needs about an hour.</p>
+  <p class="say"><b>In one sentence</b>The checker gives the same decision twice, but we do not know yet how often the decision is right.</p>
+</section>
+
+<section>
+  <div class="step">Section 8 · the meeting of 23 November</div>
+  <h2>Three knowledge settings</h2>
+  <p>At the meeting of 23 November, the team accepted the strict control and the metric. The team decided to change what the build LLM knows when it reads a passage. In all earlier runs, it saw one passage and nothing else.</p>
+  <div class="box"><table>
+    <thead><tr><th>Setting</th><th>What the build LLM sees with each passage</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td class="w"><strong>Zero knowledge</strong></td><td class="w">The passage only.</td><td class="w">All results up to section 7.</td></tr>
+      <tr class="hl"><td class="w"><strong>History context</strong></td><td class="w">The passage, and from memory the 20 nearest facts and the 8 nearest open questions of earlier batches.</td><td class="w">New build on three streams.</td></tr>
+      <tr><td class="w"><strong>History and oracle</strong></td><td class="w">As history context, and 8 question-answer pairs of the dataset (the examples of section 6).</td><td class="w">New build on news.</td></tr>
+    </tbody>
+  </table></div>
+  <ul class="plain">
+    <li><strong>Memory holds only earlier batches.</strong> No later fact can enter a prompt. The first batch has no memory.</li>
+    <li><strong>The prompt tells the model how to use memory.</strong> Answer a memory question if the passage answers it. Do not ask what a known fact answers. Do not repeat a memory question.</li>
+    <li><strong>The rules were in a file before the runs.</strong> The test is the change of the gap (predicted − strict control) against zero knowledge. The pass mark is an interval that excludes zero.</li>
+    <li><strong>Rows.</strong> Open slots of batches 1 to 8 that have a later fact. Batch 0 has no memory, and batch 9 has no later batch.</li>
+  </ul>
+  <h3>News: four builds</h3>
+  <figure>
+    <div class="chart" role="img" aria-label="Bar chart for the news stream. Zero knowledge: 11.0 percent of predicted questions and 8.1 percent of control questions get an answer. Examples: 13.0 and 9.2. History: 17.0 and 9.0. History and oracle: 19.4 and 10.2. With history, the predicted share rises and the control stays.">
+      <svg viewBox="0 0 640 258" xmlns="http://www.w3.org/2000/svg">
+        <line class="grid" x1="170" y1="12" x2="170" y2="226"/><line class="grid" x1="270" y1="12" x2="270" y2="226"/><line class="grid" x1="370" y1="12" x2="370" y2="226"/><line class="grid" x1="470" y1="12" x2="470" y2="226"/><line class="grid" x1="570" y1="12" x2="570" y2="226"/>
+        <text class="lab" x="170" y="246" text-anchor="middle">0%</text><text class="lab" x="270" y="246" text-anchor="middle">5%</text><text class="lab" x="370" y="246" text-anchor="middle">10%</text><text class="lab" x="470" y="246" text-anchor="middle">15%</text><text class="lab" x="570" y="246" text-anchor="middle">20%</text>
+        <text x="0" y="34">Zero knowledge</text><text class="lab" x="0" y="50">gap +2.9</text>
+        <rect x="170" y="20" width="220" height="14" rx="2" fill="var(--accent)"/><text class="num" x="396" y="32">11.0</text>
+        <rect x="170" y="37" width="162" height="14" rx="2" fill="var(--fg)" opacity=".6"/><text class="num" x="338" y="49">8.1</text>
+        <text x="0" y="88">Examples</text><text class="lab" x="0" y="104">gap +3.8</text>
+        <rect x="170" y="74" width="260" height="14" rx="2" fill="var(--accent)"/><text class="num" x="436" y="86">13.0</text>
+        <rect x="170" y="91" width="184" height="14" rx="2" fill="var(--fg)" opacity=".6"/><text class="num" x="360" y="103">9.2</text>
+        <text x="0" y="142">History</text><text class="lab" x="0" y="158">gap +7.9</text>
+        <rect x="170" y="128" width="340" height="14" rx="2" fill="var(--accent)"/><text class="num" x="516" y="140">17.0</text>
+        <rect x="170" y="145" width="180" height="14" rx="2" fill="var(--fg)" opacity=".6"/><text class="num" x="356" y="157">9.0</text>
+        <text x="0" y="196">History and oracle</text><text class="lab" x="0" y="212">gap +9.2</text>
+        <rect x="170" y="182" width="388" height="14" rx="2" fill="var(--accent)"/><text class="num" x="564" y="194">19.4</text>
+        <rect x="170" y="199" width="204" height="14" rx="2" fill="var(--fg)" opacity=".6"/><text class="num" x="380" y="211">10.2</text>
+      </svg>
+    </div>
+    <div class="legend"><span style="--sw: var(--accent)">predicted question</span><span style="--sw: color-mix(in srgb, var(--fg) 60%, transparent)">strict control</span></div>
+    <figcaption class="caption">News stream, batches 1 to 8, 2,700 to 3,400 open slots per build. "Examples" is the build of section 6: the question-answer pairs with no history. "History and oracle" has the same pairs with history. Each build is checked against its own later facts. Compare with section 6: the examples lift both bars, and history lifts only the predicted bar.</figcaption>
+  </figure>
+  <div class="box"><table>
+    <thead><tr><th>Planned test</th><th class="n">Change of the gap</th><th class="n">New facts only</th><th>Result</th></tr></thead>
+    <tbody>
+      <tr class="hl"><td>History − zero knowledge</td><td class="n">+5.0 [+1.5, +8.7]</td><td class="n">+4.2 [+1.2, +7.6]</td><td><span class="chip good">PASS</span></td></tr>
+      <tr><td>History and oracle − history</td><td class="n">+1.3 [−1.5, +4.1]</td><td class="n">+0.7 [−1.8, +3.3]</td><td><span class="chip bad">NO PASS</span></td></tr>
+      <tr><td>Examples − zero knowledge <span class="dim">(section 6, new rule)</span></td><td class="n">+0.9 [−1.2, +3.1]</td><td class="n"></td><td><span class="chip bad">NO PASS</span></td></tr>
+    </tbody>
+  </table></div>
+  <ul class="plain">
+    <li><strong>History passes, and the size is above the "strong" mark</strong> (+3 or more, and a gap of +4 or more for the new build).</li>
+    <li><strong>The oracle adds nothing that this test can see,</strong> with history or without it.</li>
+    <li><strong>A result this good needs a second look.</strong> Each build is checked against its own facts, and history changes the facts as well as the questions. Section 9 separates the two.</li>
+  </ul>
+  <p class="say"><b>In one sentence</b>By the test that I wrote first, history context makes later documents answer more of the open questions, and the oracle does not add to it.</p>
+</section>
+
+<section>
+  <div class="step">Section 9 · the check that decides the reading</div>
+  <h2>History steers what later passages store</h2>
+  <p>A history build puts its open questions in the prompt of later passages, and the prompt tells the model to answer them. So a later passage can store a fact <em>because</em> the question is in view. The test then counts this fact as an answer from a later document.</p>
+  <figure>
+    <div class="chart flow" role="img" aria-label="Flow chart. An earlier passage raises an open question. The question goes into memory. A later passage gets the nearest open questions of memory in its prompt. The model then stores the fact that answers the question. A control question is never in memory.">
+      <svg viewBox="0 0 800 196" xmlns="http://www.w3.org/2000/svg">
+        <defs><marker id="a6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+        <rect class="nd" x="12" y="24" width="170" height="104" rx="6"/>
+        <text class="t" x="97" y="48" text-anchor="middle">Earlier passage</text>
+        <text class="s" x="97" y="68" text-anchor="middle">raises an open</text>
+        <text class="s" x="97" y="85" text-anchor="middle">question</text>
+        <path class="ln" d="M182 76 H204" marker-end="url(#a6)"/>
+        <rect class="nd test" x="206" y="24" width="170" height="104" rx="6"/>
+        <text class="tt" x="291" y="48" text-anchor="middle">Memory</text>
+        <text class="s" x="291" y="68" text-anchor="middle">the facts and the</text>
+        <text class="s" x="291" y="85" text-anchor="middle">open questions of</text>
+        <text class="s" x="291" y="102" text-anchor="middle">earlier batches</text>
+        <path class="ln" d="M376 76 H398" marker-end="url(#a6)"/>
+        <rect class="nd" x="400" y="24" width="170" height="104" rx="6"/>
+        <text class="t" x="485" y="48" text-anchor="middle">Later passage</text>
+        <text class="s" x="485" y="68" text-anchor="middle">its prompt shows</text>
+        <text class="s" x="485" y="85" text-anchor="middle">the 8 nearest open</text>
+        <text class="s" x="485" y="102" text-anchor="middle">questions</text>
+        <path class="ln" d="M570 76 H592" marker-end="url(#a6)"/>
+        <rect class="nd ok" x="594" y="24" width="194" height="104" rx="6"/>
+        <text class="t" x="691" y="48" text-anchor="middle">Stored fact</text>
+        <text class="s" x="691" y="68" text-anchor="middle">the model writes the</text>
+        <text class="s" x="691" y="85" text-anchor="middle">fact that answers</text>
+        <text class="s" x="691" y="102" text-anchor="middle">the question</text>
+        <text class="al" x="400" y="158" text-anchor="middle">News, history build: 431 of the 592 answered questions were in the prompt of the passage that gave the answer.</text>
+        <text class="al" x="400" y="176" text-anchor="middle">A control question is never in memory, so nothing steers a fact toward it.</text>
+      </svg>
+    </div>
+    <figcaption class="caption">This path exists only for the predicted question. It can raise the predicted share with no change in how well the question predicts.</figcaption>
+  </figure>
+  <p><strong>The check.</strong> I took the open questions of the history build and checked them against the later facts of the zero-knowledge build. No question steered those facts. This check was not in the plan, so it is exploratory. But it decides how to read section 8.</p>
+  <h3>Both tests on three streams</h3>
+  <figure>
+    <div class="chart" role="img" aria-label="Interval chart of the gain of history over zero knowledge, in points of the gap. News: own facts plus 5.0, unsteered facts minus 1.2. 2Wiki: own facts plus 4.6, unsteered facts plus 0.9. MuSiQue: own facts plus 1.1, unsteered facts minus 3.8. With unsteered facts, no stream shows a gain.">
+      <svg viewBox="0 0 800 236" xmlns="http://www.w3.org/2000/svg">
+        <!-- x scale: 30 px per point, 0 at x=460 -->
+        <line class="grid" x1="310" y1="12" x2="310" y2="204"/><line class="grid" x1="610" y1="12" x2="610" y2="204"/>
+        <line class="zero" x1="460" y1="12" x2="460" y2="204"/>
+        <text class="lab" x="310" y="224" text-anchor="middle">−5</text><text class="lab" x="460" y="224" text-anchor="middle">0</text><text class="lab" x="610" y="224" text-anchor="middle">+5</text>
+        <text x="0" y="32">News</text><text class="lab" x="100" y="32">own facts</text><text class="lab" x="100" y="60">unsteered facts</text>
+        <line class="ci now" x1="505" y1="28" x2="721" y2="28"/><circle cx="610" cy="28" r="5" fill="var(--accent)"/><text class="num" x="731" y="32">+5.0</text>
+        <line class="ci" x1="352" y1="56" x2="502" y2="56"/><circle cx="424" cy="56" r="5" fill="var(--base)"/><text class="num lab" x="512" y="60">−1.2</text>
+        <text x="0" y="100">2Wiki</text><text class="lab" x="100" y="100">own facts</text><text class="lab" x="100" y="128">unsteered facts</text>
+        <line class="ci now" x1="529" y1="96" x2="670" y2="96"/><circle cx="598" cy="96" r="5" fill="var(--accent)"/><text class="num" x="680" y="100">+4.6</text>
+        <line class="ci" x1="409" y1="124" x2="562" y2="124"/><circle cx="487" cy="124" r="5" fill="var(--base)"/><text class="num lab" x="572" y="128">+0.9</text>
+        <text x="0" y="168">MuSiQue</text><text class="lab" x="100" y="168">own facts</text><text class="lab" x="100" y="196">unsteered facts</text>
+        <line class="ci now" x1="430" y1="164" x2="556" y2="164"/><circle cx="493" cy="164" r="5" fill="var(--accent)"/><text class="num" x="566" y="168">+1.1</text>
+        <line class="ci" x1="280" y1="192" x2="409" y2="192"/><circle cx="346" cy="192" r="5" fill="var(--base)"/><text class="num lab" x="419" y="196">−3.8</text>
+      </svg>
+    </div>
+    <div class="legend"><span style="--sw: var(--accent)">own facts: the planned test</span><span style="--sw: var(--base)">unsteered facts: the same questions against the zero-knowledge facts</span></div>
+    <figcaption class="caption">Gain of history over zero knowledge: the gap of the history build minus the gap of the zero-knowledge build, in percentage points. A line is the 95% interval. Batches 1 to 8.</figcaption>
+  </figure>
+  <div class="box"><table>
+    <thead><tr><th>Stream</th><th class="n">Zero-knowledge gap</th><th class="n">History gap, own facts</th><th class="n">Gain, own facts</th><th class="n">History gap, unsteered</th><th class="n">Gain, unsteered</th></tr></thead>
+    <tbody>
+      <tr><td>News</td><td class="n">+2.9 [+1.3, +4.6]</td><td class="n">+7.9 [+4.8, +11.4]</td><td class="n">+5.0 [+1.5, +8.7]</td><td class="n">+1.7 [−0.2, +3.7]</td><td class="n">−1.2 [−3.6, +1.4]</td></tr>
+      <tr><td>2Wiki</td><td class="n">+2.0 [+0.3, +3.8]</td><td class="n">+6.7 [+4.9, +8.5]</td><td class="n">+4.6 [+2.3, +7.0]</td><td class="n">+2.9 [+1.0, +4.9]</td><td class="n">+0.9 [−1.7, +3.4]</td></tr>
+      <tr><td>MuSiQue</td><td class="n">−0.2 [−1.8, +1.3]</td><td class="n">+0.9 [−0.8, +2.6]</td><td class="n">+1.1 [−1.0, +3.2]</td><td class="n">−4.0 [−5.8, −2.2]</td><td class="n">−3.8 [−6.0, −1.7]</td></tr>
+    </tbody>
+  </table></div>
+  <ul class="plain">
+    <li><strong>With unsteered facts, history gives no gain on any stream.</strong> Without steering, the questions of a history build are not better predictions of what later documents say.</li>
+    <li><strong>On MuSiQue, the history questions do worse than their control.</strong> A possible cause, not tested: the prompt forbids questions that memory can answer, and many later MuSiQue passages repeat known facts.</li>
+    <li><strong>MuSiQue and 2Wiki have no time order.</strong> Their batches are random, so "history" there means earlier random batches.</li>
+    <li><strong>The oracle does not change this.</strong> On news, history and oracle with unsteered facts gives +0.8 [−2.1, +4.0] against zero knowledge.</li>
+    <li><strong>Are the steered facts in their source passages?</strong> Not decided. An LLM check gave the same rate for steered facts and other facts (about 40%), but it rejected five correct facts of the five that I read. A person must check a sample.</li>
+  </ul>
+  <h3>Does the steered graph answer more questions? (news)</h3>
+  <div class="box"><table>
+    <thead><tr><th>Graph</th><th class="n">Judge accuracy</th><th class="n">Recall@5</th><th class="n">Against zero knowledge</th></tr></thead>
+    <tbody>
+      <tr><td>Zero knowledge</td><td class="n">74.0%</td><td class="n">31.1%</td><td class="n"></td></tr>
+      <tr class="hl"><td>History</td><td class="n">72.0%</td><td class="n">31.4%</td><td class="n">−2.0 [−6.7, +2.7]</td></tr>
+      <tr><td>History and oracle</td><td class="n">73.0%</td><td class="n">30.6%</td><td class="n">−1.0 [−5.0, +3.0]</td></tr>
+      <tr><td>Examples</td><td class="n">69.3%</td><td class="n">27.3%</td><td class="n">−4.7 [−9.3, +0.0]</td></tr>
+    </tbody>
+  </table></div>
+  <p class="caption">300 news questions, the question-index system of section 15 on each graph. The history build stores about as many facts as zero knowledge (35,203 against 35,375). News is a weak test: the reader gets 86.7% with no evidence. Section 12 has this test on MuSiQue and 2Wiki, where the reader needs the evidence.</p>
+  <p><strong>What this means.</strong> Steering is a type of prediction: the system reads later passages with its own questions in view. So there are two measures. <em>Prediction without steering</em> asks if the open questions forecast facts that the system stores anyway, and history does not raise it. <em>Prediction with steering</em> asks if the system closes its open questions when it sees them again, and history raises it. The second measure has not helped a task yet.</p>
+  <p class="say"><b>In one sentence</b>History raises prediction with steering, and it does not raise prediction without steering.</p>
+</section>
+
+<section>
+  <div class="step">Section 10 · next step 2, runs of 10 December</div>
+  <h2>Which part of history gives the gain?</h2>
+  <p>The history prompt shows two things from memory: known facts and open questions. The meeting of 27 November asked which one causes the gain. Known facts can make the model understand the passage better. Open questions can steer what the model stores. Two new builds show only one part each. I wrote the reading rules in a file before the runs.</p>
+  <div class="box"><table>
+    <thead><tr><th>Build</th><th>Memory in the prompt</th><th>What a gain would mean</th></tr></thead>
+    <tbody>
+      <tr><td class="w"><strong>History</strong><br><span class="dim">section 8</span></td><td class="w">20 known facts and 8 open questions.</td><td class="w">Both parts together.</td></tr>
+      <tr class="hl"><td class="w"><strong>Open questions only</strong></td><td class="w">8 open questions. No known fact.</td><td class="w">The questions steer what later passages store.</td></tr>
+      <tr><td class="w"><strong>Known facts only</strong></td><td class="w">20 known facts. No open question.</td><td class="w">The model understands the passage better.</td></tr>
+    </tbody>
+  </table></div>
+  <figure>
+    <div class="chart" role="img" aria-label="Interval chart for news. Gain over zero knowledge in points of the gap. History: plus 5.0 with steering, minus 1.2 without. Open questions only: plus 7.1 with steering, plus 1.0 without. Known facts only: minus 1.3 with steering, minus 1.5 without.">
+      <svg viewBox="0 0 800 236" xmlns="http://www.w3.org/2000/svg">
+        <!-- x scale: 26 px per point, 0 at x=380 -->
+        <line class="grid" x1="510" y1="12" x2="510" y2="204"/><line class="grid" x1="640" y1="12" x2="640" y2="204"/>
+        <line class="zero" x1="380" y1="12" x2="380" y2="204"/>
+        <text class="lab" x="380" y="224" text-anchor="middle">0</text><text class="lab" x="510" y="224" text-anchor="middle">+5</text><text class="lab" x="640" y="224" text-anchor="middle">+10</text>
+        <text x="0" y="32">History</text><text class="lab" x="150" y="32">with steering</text><text class="lab" x="150" y="60">without steering</text>
+        <line class="ci now" x1="419" y1="28" x2="606" y2="28"/><circle cx="510" cy="28" r="5" fill="var(--accent)"/><text class="num" x="616" y="32">+5.0</text>
+        <line class="ci" x1="286" y1="56" x2="416" y2="56"/><circle cx="349" cy="56" r="5" fill="var(--base)"/><text class="num lab" x="426" y="60">−1.2</text>
+        <text x="0" y="100">Open questions only</text><text class="lab" x="150" y="100">with steering</text><text class="lab" x="150" y="128">without steering</text>
+        <line class="ci now" x1="435" y1="96" x2="713" y2="96"/><circle cx="565" cy="96" r="5" fill="var(--accent)"/><text class="num" x="723" y="100">+7.1</text>
+        <line class="ci" x1="302" y1="124" x2="520" y2="124"/><circle cx="406" cy="124" r="5" fill="var(--base)"/><text class="num lab" x="530" y="128">+1.0</text>
+        <text x="0" y="168">Known facts only</text><text class="lab" x="150" y="168">with steering</text><text class="lab" x="150" y="196">without steering</text>
+        <line class="ci now" x1="286" y1="164" x2="406" y2="164"/><circle cx="346" cy="164" r="5" fill="var(--accent)"/><text class="num" x="416" y="168">−1.3</text>
+        <line class="ci" x1="284" y1="192" x2="401" y2="192"/><circle cx="341" cy="192" r="5" fill="var(--base)"/><text class="num lab" x="411" y="196">−1.5</text>
+      </svg>
+    </div>
+    <div class="legend"><span style="--sw: var(--accent)">with steering: the build against its own later facts</span><span style="--sw: var(--base)">without steering: its questions against the zero-knowledge facts</span></div>
+    <figcaption class="caption">News, batches 1 to 8. Each point is the gap of the build minus the gap of the zero-knowledge build, in percentage points. A line is the 95% interval. The facts-only build has no question in any prompt, so its two points measure almost the same thing.</figcaption>
+  </figure>
+  <div class="box"><table>
+    <thead><tr><th>Build (news)</th><th class="n">Slots</th><th class="n">Predicted</th><th class="n">Control</th><th class="n">Gap</th><th class="n">Gain, with steering</th><th class="n">Gain, without steering</th></tr></thead>
+    <tbody>
+      <tr><td>Zero knowledge</td><td class="n">2,736</td><td class="n">11.0%</td><td class="n">8.1%</td><td class="n">+2.9 [+1.3, +4.6]</td><td class="n"></td><td class="n"></td></tr>
+      <tr><td>History</td><td class="n">3,401</td><td class="n">17.0%</td><td class="n">9.0%</td><td class="n">+7.9 [+4.8, +11.4]</td><td class="n">+5.0 [+1.5, +8.7]</td><td class="n">−1.2 [−3.6, +1.4]</td></tr>
+      <tr class="hl"><td>Open questions only</td><td class="n">3,549</td><td class="n">20.7%</td><td class="n">10.6%</td><td class="n">+10.1 [+5.2, +15.6]</td><td class="n">+7.1 [+2.1, +12.8]</td><td class="n">+1.0 [−3.0, +5.4]</td></tr>
+      <tr><td>Known facts only</td><td class="n">2,987</td><td class="n">10.4%</td><td class="n">8.7%</td><td class="n">+1.6 [−0.1, +3.4]</td><td class="n">−1.3 [−3.6, +1.0]</td><td class="n">−1.5 [−3.7, +0.8]</td></tr>
+    </tbody>
+  </table></div>
+  <ul class="plain">
+    <li><strong>The open questions give the gain.</strong> With questions only, the gain is as large as with full history. With facts only, there is no gain. This is the reading that the plan fixed for this pattern.</li>
+    <li><strong>The path is the one of section 9.</strong> In the questions-only build, 574 of 733 answered questions (78%) were in the prompt of the passage that gave the answer.</li>
+    <li><strong>Better passage understanding is not the cause on news.</strong> Known facts do not raise the gap with steering or without it.</li>
+    <li><strong>Without steering, no build passes.</strong> This agrees with section 9.</li>
+  </ul>
+  <h3>The same builds on 2Wiki</h3>
+  <div class="box"><table>
+    <thead><tr><th>Build (2Wiki)</th><th class="n">Predicted</th><th class="n">Control</th><th class="n">Gain, with steering</th><th class="n">Gain, without steering</th></tr></thead>
+    <tbody>
+      <tr><td>History</td><td class="n">19.2%</td><td class="n">12.5%</td><td class="n">+4.6 [+2.3, +7.0]</td><td class="n">+0.9 [−1.7, +3.4]</td></tr>
+      <tr><td>Open questions only</td><td class="n">14.8%</td><td class="n">10.6%</td><td class="n">+2.1 [−0.1, +4.4]</td><td class="n">−1.1 [−3.4, +1.3]</td></tr>
+      <tr><td>Known facts only</td><td class="n">16.4%</td><td class="n">12.7%</td><td class="n">+1.7 [−0.6, +3.9]</td><td class="n">+2.1 [−0.0, +4.1]</td></tr>
+    </tbody>
+  </table></div>
+  <p class="caption">2Wiki has no time order (random batches). The zero-knowledge gap is +2.0 [+0.3, +3.8]. This run was optional in the plan. On 2Wiki the picture is less clear: each part alone gives about half of the full gain, and no part passes alone. Known facts without steering are at the edge of zero (+2.1), the only sign of "better passage understanding" in the data.</p>
+  <p class="say"><b>In one sentence</b>On news, the open questions in the prompt cause the gain of history, and the known facts do not.</p>
+</section>
+
+<section>
+  <div class="step">Section 11 · next step 3, runs of 10 December</div>
+  <h2>A larger build model predicts better with no history</h2>
+  <p>All earlier builds used one model. I built the news stream again with a smaller and a larger model, in the zero-knowledge setting and in the history setting. A smoke test of 8 passages chose the two models before any result. The checker, the embeddings and the prompts are the same.</p>
+  <figure>
+    <div class="chart" role="img" aria-label="Interval chart for news, three build models. Small 9B model: zero-knowledge gap minus 0.4, history with steering plus 2.0, history without steering minus 0.1. Current model: plus 2.9, plus 7.9, plus 1.7. Larger model: plus 6.0, plus 4.8, plus 0.3.">
+      <svg viewBox="0 0 800 286" xmlns="http://www.w3.org/2000/svg">
+        <!-- x scale: 28 px per point, 0 at x=350 -->
+        <line class="grid" x1="490" y1="12" x2="490" y2="256"/><line class="grid" x1="630" y1="12" x2="630" y2="256"/>
+        <line class="zero" x1="350" y1="12" x2="350" y2="256"/>
+        <text class="lab" x="350" y="276" text-anchor="middle">0</text><text class="lab" x="490" y="276" text-anchor="middle">+5</text><text class="lab" x="630" y="276" text-anchor="middle">+10</text>
+        <text x="0" y="32">Small (9B)</text><text class="lab" x="118" y="32">zero knowledge</text><text class="lab" x="118" y="56">history, with steering</text><text class="lab" x="118" y="80">history, without steering</text>
+        <line class="ci now" x1="297" y1="28" x2="381" y2="28"/><circle cx="339" cy="28" r="5" fill="var(--accent)"/><text class="num" x="391" y="32">−0.4</text>
+        <line class="ci" x1="333" y1="52" x2="484" y2="52" style="stroke: var(--fg); opacity: .6"/><circle cx="406" cy="52" r="5" fill="var(--fg)" opacity=".6"/><text class="num lab" x="494" y="56">+2.0</text>
+        <line class="ci" x1="302" y1="76" x2="395" y2="76"/><circle cx="347" cy="76" r="5" fill="var(--base)"/><text class="num lab" x="405" y="80">−0.1</text>
+        <text x="0" y="116">Current</text><text class="lab" x="118" y="116">zero knowledge</text><text class="lab" x="118" y="140">history, with steering</text><text class="lab" x="118" y="164">history, without steering</text>
+        <line class="ci now" x1="386" y1="112" x2="479" y2="112"/><circle cx="431" cy="112" r="5" fill="var(--accent)"/><text class="num" x="489" y="116">+2.9</text>
+        <line class="ci" x1="484" y1="136" x2="669" y2="136" style="stroke: var(--fg); opacity: .6"/><circle cx="571" cy="136" r="5" fill="var(--fg)" opacity=".6"/><text class="num lab" x="679" y="140">+7.9</text>
+        <line class="ci" x1="344" y1="160" x2="454" y2="160"/><circle cx="398" cy="160" r="5" fill="var(--base)"/><text class="num lab" x="464" y="164">+1.7</text>
+        <text x="0" y="200">Larger</text><text class="lab" x="118" y="200">zero knowledge</text><text class="lab" x="118" y="224">history, with steering</text><text class="lab" x="118" y="248">history, without steering</text>
+        <line class="ci now" x1="456" y1="196" x2="574" y2="196"/><circle cx="518" cy="196" r="5" fill="var(--accent)"/><text class="num" x="584" y="200">+6.0</text>
+        <line class="ci" x1="412" y1="220" x2="568" y2="220" style="stroke: var(--fg); opacity: .6"/><circle cx="484" cy="220" r="5" fill="var(--fg)" opacity=".6"/><text class="num lab" x="578" y="224">+4.8</text>
+        <line class="ci" x1="288" y1="244" x2="434" y2="244"/><circle cx="358" cy="244" r="5" fill="var(--base)"/><text class="num lab" x="444" y="248">+0.3</text>
+      </svg>
+    </div>
+    <div class="legend"><span style="--sw: var(--accent)">zero knowledge</span><span style="--sw: color-mix(in srgb, var(--fg) 60%, transparent)">history, with steering</span><span style="--sw: var(--base)">history, without steering</span></div>
+    <figcaption class="caption">News, batches 1 to 8. Each point is a gap: the fill rate of the predicted questions minus the fill rate of the strict control. A line is the 95% interval. One build per model and setting.</figcaption>
+  </figure>
+  <div class="box"><table>
+    <thead><tr><th>Build model</th><th class="n">Predicted, control<br>(zero knowledge)</th><th class="n">Zero-knowledge gap</th><th class="n">History, with steering</th><th class="n">History, without steering</th><th class="n">Open slots<br>per passage</th></tr></thead>
+    <tbody>
+      <tr><td><code>qwen/qwen3.5-9b</code></td><td class="n">5.1%, 5.5%</td><td class="n">−0.4 [−1.9, +1.1]</td><td class="n">+2.0 [−0.6, +4.8]</td><td class="n">−0.1 [−1.7, +1.6]</td><td class="n">1.9</td></tr>
+      <tr><td><code>deepseek/deepseek-v4.1-flash</code> <span class="dim">(current)</span></td><td class="n">11.0%, 8.1%</td><td class="n">+2.9 [+1.3, +4.6]</td><td class="n">+7.9 [+4.8, +11.4]</td><td class="n">+1.7 [−0.2, +3.7]</td><td class="n">3.1</td></tr>
+      <tr class="hl"><td><code>deepseek/deepseek-v4-pro</code></td><td class="n">13.8%, 7.9%</td><td class="n">+6.0 [+3.8, +8.0]</td><td class="n">+4.8 [+2.2, +7.8]</td><td class="n">+0.3 [−2.2, +3.0]</td><td class="n">3.0</td></tr>
+    </tbody>
+  </table></div>
+  <ul class="plain">
+    <li><strong>The zero-knowledge gap grows with the model:</strong> −0.4, +2.9, +6.0. This setting has no steering, so it is prediction in the strict sense. With the larger model, the gap without history is above the +3 mark of the first plan for the first time.</li>
+    <li><strong>The control does not move.</strong> From the current to the larger model, the control stays near 8% and the predicted rate rises from 11.0% to 13.8%. So the larger model asks questions that are more specific to the passage.</li>
+    <li><strong>The small model does not beat the control.</strong> It also writes fewer open questions (1.9 per passage).</li>
+    <li><strong>History does not add to the larger model.</strong> Its gap with history is +4.8, against +6.0 with zero knowledge. Without steering, history is worse by −5.6 [−8.3, −3.0]. A possible cause, not tested: the prompt forbids a repeat of a memory question, and repeated questions are those that later documents answer.</li>
+    <li><strong>The gain can be memory.</strong> Of the +6.0 of the larger model, +5.0 [+3.3, +6.8] is in answers that this model gives with no passage, and +0.9 [−0.1, +2.0] is in answers that it does not know. For the current model the split is +2.6 and +0.4. A larger model knows more of the news of 2023. Section 13.</li>
+    <li><strong>Limits.</strong> One stream and one build per model. The size of the two DeepSeek models is not public; the larger one is the "pro" model of the same family. Its zero-knowledge build costs about 2.5 times more (USD 9.6 against 3.8).</li>
+  </ul>
+  <p class="say"><b>In one sentence</b>A larger build model has a larger gap with no history and no steering, but most of that gap is in facts that the model already knows.</p>
+</section>
+
+<section>
+  <div class="step">Section 12 · next step 1</div>
+  <h2>Coverage of the datasets</h2>
+  <div class="box"><table>
+    <thead><tr><th>Setting</th><th>News</th><th>2Wiki</th><th>MuSiQue</th></tr></thead>
+    <tbody>
+      <tr><td>Zero knowledge</td><td><span class="chip good">DONE</span></td><td><span class="chip good">DONE</span></td><td><span class="chip good">DONE</span></td></tr>
+      <tr><td>History</td><td><span class="chip good">DONE</span></td><td><span class="chip good">DONE</span></td><td><span class="chip good">DONE</span></td></tr>
+      <tr><td>History and oracle</td><td><span class="chip good">DONE</span></td><td><span class="chip acc">NEW</span></td><td><span class="chip off">NOT RUN</span></td></tr>
+      <tr><td>Memory arms (section 10)</td><td><span class="chip acc">NEW</span></td><td><span class="chip acc">NEW</span></td><td><span class="chip off">NOT RUN</span></td></tr>
+      <tr><td>Model size (section 11)</td><td><span class="chip acc">NEW</span></td><td><span class="chip off">NOT RUN</span></td><td><span class="chip off">NOT RUN</span></td></tr>
+      <tr><td>Question answering with the history graph</td><td><span class="chip good">DONE</span></td><td><span class="chip acc">NEW</span></td><td><span class="chip acc">NEW</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="caption">Each build is the full stream: 4,574 passages (news), 6,119 (2Wiki), 11,656 (MuSiQue). History with the oracle on MuSiQue costs about USD 10, and its example pool has only 23 clean questions. I stopped at the budget limit of the plan (USD 60 for this set).</p>
+  <h3>Question answering with the history graph</h3>
+  <div class="box"><table>
+    <thead><tr><th>Stream</th><th class="n">Questions</th><th class="n">Zero-knowledge graph</th><th class="n">History graph</th><th class="n">Difference</th></tr></thead>
+    <tbody>
+      <tr><td>MuSiQue</td><td class="n">1,000</td><td class="n">64.3%</td><td class="n">65.4%</td><td class="n">+1.1 [−0.9, +3.1]</td></tr>
+      <tr><td>2Wiki</td><td class="n">1,000</td><td class="n">89.7%</td><td class="n">89.6%</td><td class="n">−0.1 [−1.3, +1.2]</td></tr>
+      <tr><td>News</td><td class="n">300</td><td class="n">74.0%</td><td class="n">72.0%</td><td class="n">−2.0 [−6.7, +2.7]</td></tr>
+    </tbody>
+  </table></div>
+  <p class="caption">Judge accuracy, the same questions for both graphs, paired bootstrap. Section 9 named this as the fair test of the steered graph. It shows no gain. Recall of the gold passages rises a little on 2Wiki (+0.8 points [+0.1, +1.5]).</p>
+  <h3>History with the oracle on 2Wiki</h3>
+  <div class="box"><table>
+    <thead><tr><th>Comparison (2Wiki)</th><th class="n">With steering</th><th class="n">Without steering</th></tr></thead>
+    <tbody>
+      <tr class="hl"><td>History and oracle − zero knowledge</td><td class="n">+7.6 [+5.1, +10.0]</td><td class="n">+3.9 [+1.5, +6.4]</td></tr>
+      <tr><td>History and oracle − history</td><td class="n">+3.0 [+0.6, +5.3]</td><td class="n"></td></tr>
+      <tr><td>The same on news <span class="dim">(section 8)</span></td><td class="n">+1.3 [−1.5, +4.1]</td><td class="n"></td></tr>
+    </tbody>
+  </table></div>
+  <p class="caption">On 2Wiki, the dataset examples on top of history raise the gap, also without steering and also without the entities of the examples (+3.8). On news they did not. The examples alone changed nothing on 2Wiki (18 November). This is one stream and it was an optional run, so it is a lead and not a result.</p>
+  <p class="say"><b>In one sentence</b>History is complete on three streams, the steered graph does not help question answering, and the oracle gives a gain on 2Wiki only.</p>
+</section>
+
+<section>
+  <div class="step">Section 13 · next step 4</div>
+  <h2>The streams are not new to the build model</h2>
+  <p>News of 2023 and Wikipedia are in the training data of the build model. So a "prediction" can be a memory. I measured this. For open questions that a later document answered, the build model gets the question with no passage, and a judge compares its answer with the answer of the later document.</p>
+  <div class="box"><table>
+    <thead><tr><th>Stream</th><th class="n">Predicted questions:<br>the model knows the answer</th><th class="n">Control questions:<br>the model knows the answer</th></tr></thead>
+    <tbody>
+      <tr><td>News</td><td class="n">74% [69, 79]</td><td class="n">68% [63, 74]</td></tr>
+      <tr><td>MuSiQue</td><td class="n">69% [64, 74]</td><td class="n">73% [68, 78]</td></tr>
+      <tr><td>2Wiki</td><td class="n">66% [61, 71]</td><td class="n">57% [51, 62]</td></tr>
+    </tbody>
+  </table></div>
+  <p class="caption">300 answered questions per cell, zero-knowledge rows, build model <code>deepseek/deepseek-v4.1-flash</code> with no evidence. The model knows about two thirds of the answers that the later documents give.</p>
+  <h3>Where the gap is: known answers and not-known answers</h3>
+  <p>I then did this for all answered rows and split the gap into two parts. The two parts add up to the gap. This check was not in the plan, so it is exploratory.</p>
+  <div class="box"><table>
+    <thead><tr><th>Build (zero knowledge)</th><th class="n">Gap</th><th class="n">Part in answers that<br>the model knows</th><th class="n">Part in answers that<br>the model does not know</th></tr></thead>
+    <tbody>
+      <tr><td>News, current model</td><td class="n">+2.9 [+1.3, +4.6]</td><td class="n">+2.6 [+1.2, +4.0]</td><td class="n">+0.4 [−0.6, +1.4]</td></tr>
+      <tr class="hl"><td>News, larger model</td><td class="n">+6.0 [+3.9, +8.0]</td><td class="n">+5.0 [+3.3, +6.8]</td><td class="n">+0.9 [−0.1, +2.0]</td></tr>
+      <tr><td>News, small model</td><td class="n">−0.4 [−1.9, +1.1]</td><td class="n">−0.6 [−1.6, +0.4]</td><td class="n">+0.1 [−1.0, +1.3]</td></tr>
+      <tr><td>2Wiki, current model</td><td class="n">+1.7 [+0.1, +3.3]</td><td class="n">+2.3 [+0.9, +3.6]</td><td class="n">−0.5 [−1.6, +0.6]</td></tr>
+      <tr><td>MuSiQue, current model</td><td class="n">−0.4 [−1.9, +1.1]</td><td class="n">−0.7 [−2.0, +0.7]</td><td class="n">+0.3 [−0.6, +1.1]</td></tr>
+    </tbody>
+  </table></div>
+  <p class="caption">News rows: batches 1 to 8. 2Wiki and MuSiQue rows: all batches. Each build model answers closed-book for its own rows. "Knows" means that the judge accepts the closed-book answer of the model as the answer of the later fact.</p>
+  <ul class="plain">
+    <li><strong>The gap is in answers that the model knows.</strong> For answers that the model does not know, no interval excludes zero.</li>
+    <li><strong>This does not show that the questions are useless.</strong> A model that knows an entity asks questions that have true answers. But the test then cannot separate a forecast from a memory.</li>
+    <li><strong>The larger model gives the best not-known part</strong> (+0.9, at the edge of zero). A stream that the model cannot know is the test that decides.</li>
+  </ul>
+  <h3>Options for a stream that the model cannot know</h3>
+  <div class="box"><table>
+    <thead><tr><th>Option</th><th>How</th><th>Good</th><th>Weak</th></tr></thead>
+    <tbody>
+      <tr class="hl"><td class="w"><strong>1. News after the training cutoff</strong></td><td class="w">Collect about 4,500 news passages from October to December 2026. Sources: the Guardian Open Platform (full text), GDELT (headlines and links).</td><td class="w">Real time order. The test needs only passages, no question set.</td><td class="w">One to two days of work. Text licences.</td></tr>
+      <tr><td class="w"><strong>2. Renamed entities</strong></td><td class="w">Replace each entity name of the news stream with an invented name, in all passages.</td><td class="w">About one day. The closed-book measurement above is the check that it works.</td><td class="w">The model can still know the event from the context.</td></tr>
+      <tr><td class="w"><strong>3. A generated fictional world</strong></td><td class="w">PhantomWiki makes a fictional wiki corpus on demand.</td><td class="w">No fact is in any training data.</td><td class="w">No time order. Facts come from templates, so open questions can be too regular.</td></tr>
+      <tr><td class="w"><strong>4. Updated real knowledge</strong></td><td class="w">AntiLeakBench takes Wikipedia changes after a cutoff date.</td><td class="w">Real facts, automatic.</td><td class="w">Made for question answering, not for a passage stream.</td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>Proposal.</strong> Option 1 as the main new stream, and option 2 as a fast control on the stream that we have. Nothing is built yet. One build and its checks cost about USD 6 per setting.</p>
+  <p class="say"><b>In one sentence</b>The build model already knows two thirds of the answers, and the gap is in those answers, so the paper needs one stream from after its training cutoff.</p>
+</section>
+
+<section>
+  <div class="step">Section 14 · the second goal</div>
+  <h2>Goal 2: do the test questions need the open slots?</h2>
+  <p>Prof. Roy set two goals for the open slots. Goal 1 is C2: later documents fill them. Goal 2: the dataset questions use the facts that fill them. The answer step does not use the open slots yet, so this measure counts how often a test question needs a fact that an open slot waited for.</p>
+  <div class="box"><table>
+    <thead><tr><th>Measure</th><th class="n">MuSiQue</th><th class="n">2Wiki</th></tr></thead>
+    <tbody>
+      <tr><td>Test questions that need a fact which an open slot asked for earlier</td><td class="n">9.7%</td><td class="n">8.7%</td></tr>
+      <tr><td>Open slots that ask for a fact which some test question needs</td><td class="n">0.3%</td><td class="n">1.3%</td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>Example (2Wiki).</strong> The passage "That Nazty Nuisance" (batch 2) names the actor Glenn Tryon and does not describe him. The build opens "When was Glenn Tryon born?". A later batch gives his date of birth, and a test question needs it.</p>
+  <p class="say"><b>In one sentence</b>About one test question in ten uses a fact that an open slot waited for, and almost all open slots ask for facts that no test question needs.</p>
+</section>
+
+<section>
+  <div class="step">Section 15 · what did not change</div>
+  <h2>Question answering (C1) and path planning</h2>
+  <p>C1 says that the questions which a passage answers make a better search index than plain triples. The test is judge accuracy on 1,000 questions each of MuSiQue and 2Wiki.</p>
+  <div class="box"><table>
+    <thead><tr><th>System</th><th class="n">MuSiQue</th><th class="n">2Wiki</th><th>What it is</th></tr></thead>
+    <tbody>
+      <tr><td>closed_book</td><td class="n">0.393</td><td class="n">0.681</td><td class="dim">no evidence</td></tr>
+      <tr><td>graph_openie</td><td class="n">0.607</td><td class="n">0.871</td><td class="dim">plain triples, no questions</td></tr>
+      <tr><td>graph_qbranch_noq</td><td class="n">0.614</td><td class="n">0.870</td><td class="dim">QBranch graph, no question index</td></tr>
+      <tr><td>dense</td><td class="n">0.632</td><td class="n">0.862</td><td class="dim">5 passages</td></tr>
+      <tr class="hl"><td>graph_qbranch</td><td class="n">0.643</td><td class="n">0.897</td><td class="dim">QBranch graph + question index</td></tr>
+      <tr><td>dense_k10</td><td class="n">0.679</td><td class="n">0.874</td><td class="dim">10 passages</td></tr>
+      <tr><td>graph_qbranch_plan</td><td class="n">0.685</td><td class="n">0.889</td><td class="dim">path plan on the graph, 4.6 reader calls</td></tr>
+      <tr><td>dense_plan</td><td class="n">0.706</td><td class="n">0.902</td><td class="dim">path plan on dense, 4.6 reader calls</td></tr>
+      <tr><td>oracle</td><td class="n">0.825</td><td class="n">0.919</td><td class="dim">gold passages</td></tr>
+    </tbody>
+  </table></div>
+  <div class="findings">
+    <div class="finding"><span class="chip good">HOLDS</span><p><span class="claim">C1: the question index helps.</span>+3.6 [+1.1, +6.0] on MuSiQue and +2.6 [+1.0, +4.4] on 2Wiki over the plain graph. The same graph without the index equals the plain graph, so the index causes the gain. On 2Wiki, QBranch also beats dense retrieval (+3.5).</p></div>
+    <div class="finding"><span class="chip warn">NOT NEW</span><p><span class="claim">Other work already infers and indexes questions.</span>The related-work scan of 9 November found this. So C1 alone cannot be the new idea of a paper.</p></div>
+    <div class="finding"><span class="chip warn">PARTLY</span><p><span class="claim">On MuSiQue, the graph does not beat dense retrieval at the same budget.</span>With 10 passages each: dense 0.679, QBranch 0.660.</p></div>
+    <div class="finding"><span class="chip bad">NOT REPLICATED</span><p><span class="claim">Path planning on the graph.</span>On a 100-question slice, the graph plan was +11 over the dense plan. On 1,000 questions, it is −2.1 [−4.5, +0.3]. It leads only on 4-hop questions (+6).</p></div>
+    <div class="finding"><span class="chip bad">NO GAIN</span><p><span class="claim">The anchor step and its fix.</span>The plan without anchors is the best graph plan (0.704). We drop the anchor step.</p></div>
+    <div class="finding"><span class="chip bad">NO GAIN</span><p><span class="claim">The open-event prompt (news).</span>Event slots go from 2% to 21% of the slots, but they do not bind more often than the strict control (19.4% against 18.3%).</p></div>
+    <div class="finding"><span class="chip off">NOT STARTED</span><p><span class="claim">C3: the system keeps or splits views of its memory.</span>It needs a definition of a view from Prof. Roy.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="step">Section 16 · for the discussion</div>
+  <h2>What the evidence supports, and what is open</h2>
+  <div class="box"><table>
+    <thead><tr><th>Statement</th><th>Evidence</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td class="w">Later documents fill some open slots.</td><td class="w">11% to 14% of the open slots whose entity appears again.</td><td><span class="chip good">HOLDS</span></td></tr>
+      <tr><td class="w">The open slots act as expectations for an entity type.</td><td class="w">A typical question for the type is answered almost as often.</td><td><span class="chip good">HOLDS</span></td></tr>
+      <tr><td class="w">The passage makes the prediction better than the type alone.</td><td class="w">+1.3 [+0.4, +2.3] with the checker rule, three streams. About +3 on news, zero on MuSiQue.</td><td><span class="chip warn">ABOUT 1 POINT</span></td></tr>
+      <tr><td class="w">Q&amp;A examples make the open slots better predictions.</td><td class="w">+0.6 [−1.7, +2.9] on news. On top of history: +1.3 [−1.5, +4.1].</td><td><span class="chip bad">NOT SHOWN</span></td></tr>
+      <tr><td class="w">A larger build model makes the open slots better predictions.</td><td class="w">Zero-knowledge gap on news: −0.4, +2.9, +6.0 [+3.8, +8.0] for three models. But +5.0 of the +6.0 is in answers that the model knows with no passage.</td><td><span class="chip warn">LEAD, CAN BE MEMORY</span></td></tr>
+      <tr><td class="w">History raises prediction without steering.</td><td class="w">Against unsteered facts: −1.2 (news), +0.9 (2Wiki), −3.8 (MuSiQue).</td><td><span class="chip bad">NOT SHOWN</span></td></tr>
+      <tr><td class="w">History raises prediction with steering.</td><td class="w">Against own facts: +5.0 (news), +4.6 (2Wiki), +1.1 [−1.0, +3.2] (MuSiQue). Not for the larger model (−1.1). The hand check of the steered facts is open.</td><td><span class="chip good">HOLDS ON 2 OF 3</span></td></tr>
+      <tr><td class="w">The gain of history comes from the open questions, not from the known facts.</td><td class="w">News: questions only +7.1 [+2.1, +12.8], facts only −1.3. 2Wiki: +2.1 and +1.7, no part passes alone.</td><td><span class="chip good">HOLDS ON NEWS</span></td></tr>
+      <tr><td class="w">The steered graph helps a task.</td><td class="w">Question answering: +1.1 [−0.9, +3.1] (MuSiQue), −0.1 (2Wiki), −2.0 (news).</td><td><span class="chip bad">NOT SHOWN</span></td></tr>
+      <tr><td class="w">The streams are new to the build model.</td><td class="w">The model knows 66% to 74% of the answers with no passage. The gap in not-known answers is near zero.</td><td><span class="chip bad">NO</span></td></tr>
+      <tr><td class="w">The question index helps question answering.</td><td class="w">+3.6 and +2.6 over plain triples.</td><td><span class="chip good">HOLDS, NOT NEW</span></td></tr>
+      <tr><td class="w">The checker decisions are correct.</td><td class="w">Stable (99.5%). A rule now removes name-only answers. No hand check yet.</td><td><span class="chip off">NOT MEASURED</span></td></tr>
+    </tbody>
+  </table></div>
+  <h3>Questions for the team</h3>
+  <ol class="plain">
+    <li><strong>Which result leads the paper?</strong> Prediction without steering is small with the current model (+3 on news) and +6 with the larger model. Prediction with steering is +5 to +7, comes from the open questions, and has not helped a task. The model-size result can be the strongest one for a world-model claim, but only if it holds on a stream that the model cannot know (section 13).</li>
+    <li><strong>Do we run the larger model on 2Wiki and MuSiQue?</strong> The +6.0 is one stream and one build. Two more zero-knowledge builds cost about USD 35.</li>
+    <li><strong>Do we build the stream of news after the training cutoff?</strong> Section 13, option 1. It answers the out-of-distribution question, and it takes one to two days.</li>
+    <li><strong>Do we run the prompt for novel questions?</strong> Prof. Roy proposed a prompt that tells the model to avoid typical questions. It is not run yet. One build on news costs about USD 4.</li>
+    <li><strong>Which venue and date?</strong> ICWM: paper due 22 December, 9 pages, world modeling must be the central contribution. The ICAPS abstract date (7 December) is past.</li>
+    <li><strong>Who does the hand checks?</strong> The 50 checker decisions (about one hour), and a sample of steered facts against their source passages. Every C2 number depends on the first, and the steering claim depends on the second.</li>
+    <li><strong>Is a different kind of open slot the right next step?</strong> Typical background questions (birthplace, founder, team) are easy to guess from the type. Questions about open events (a verdict, a signing) are not, but the event prompt did not show a gain either.</li>
+    <li><strong>Do we use the open slots at answer time?</strong> Then goal 2 can show in question answering accuracy.</li>
+  </ol>
+  <p class="caption">Limits: one build per configuration; one checker model decides C2, the fit of the control and goal 2; the strict control is itself a typical prediction for the type, so the test asks if the passage adds information, not if the system predicts better than chance; the news and 2Wiki builds have no unseen open slots with later facts left, so a new C2 test needs a new build or a new stream.</p>
+</section>
+
+<section>
+  <h2>Cost</h2>
+  <div class="box"><table>
+    <thead><tr><th>Item</th><th class="n">USD</th></tr></thead>
+    <tbody>
+      <tr><td>Pilot and second set (full builds, answers, first C2 checks)</td><td class="n">about 35</td></tr>
+      <tr><td>Third set, 18 November (Q&amp;A and event builds, strict controls, goal 2)</td><td class="n">about 24</td></tr>
+      <tr><td>Confirmatory runs, 19 November (11,757 slots and the checker test-retest)</td><td class="n">about 1.5</td></tr>
+      <tr><td>History and oracle builds on news, 24 November (two builds and the checks)</td><td class="n">about 12.5</td></tr>
+      <tr><td>History builds on 2Wiki and MuSiQue, question answering on news, 25 November</td><td class="n">about 16</td></tr>
+      <tr><td>Isolation, model size, 2Wiki arms and question answering, 10 December (nine builds and the checks)</td><td class="n">about 51</td></tr>
+      <tr class="hl"><td>Project total</td><td class="n">about 141</td></tr>
+    </tbody>
+  </table></div>
+</section>
+</div>

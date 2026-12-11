@@ -1,0 +1,7824 @@
+{
+ "file": "runs/musique_nall/c2_qbranch_confirm.json",
+ "model": "deepseek/deepseek-v4.1-flash",
+ "min_batch": 0,
+ "pred": {
+  "n": 300,
+  "known_closed_book": [
+   0.69,
+   0.6367,
+   0.7433
+  ]
+ },
+ "random_fit": {
+  "n": 300,
+  "known_closed_book": [
+   0.73,
+   0.68,
+   0.78
+  ]
+ },
+ "cost_usd": 0.0373,
+ "rows": [
+  {
+   "kind": "pred",
+   "question": "What position did John Kerry hold?",
+   "answer": "Chairman of the Foreign Relations Committee",
+   "fact": [
+    "John Kerry",
+    "held_position",
+    "Chairman of the Foreign Relations Committee"
+   ],
+   "batch": 2,
+   "closed_book": "U.S. Secretary of State",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is the population of Houston?",
+   "answer": "1,953,631",
+   "fact": [
+    "Houston",
+    "has_population",
+    "1,953,631"
+   ],
+   "batch": 2,
+   "closed_book": "about 2.3 million",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was the Beatles founded?",
+   "answer": "1960",
+   "fact": [
+    "The Beatles",
+    "founded_in_year",
+    "1960"
+   ],
+   "batch": 1,
+   "closed_book": "1960",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who directed Avengers: Age of Ultron?",
+   "answer": "Joss Whedon",
+   "fact": [
+    "Avengers: Age of Ultron",
+    "directed_by",
+    "Joss Whedon"
+   ],
+   "batch": 1,
+   "closed_book": "Joss Whedon",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who won the 2018 FIFA World Cup?",
+   "answer": "France",
+   "fact": [
+    "2018 FIFA World Cup",
+    "won_by",
+    "France"
+   ],
+   "batch": 3,
+   "closed_book": "France",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was the Warsaw Pact established?",
+   "answer": "1955",
+   "fact": [
+    "Warsaw Pact",
+    "founded_in_year",
+    "1955"
+   ],
+   "batch": 2,
+   "closed_book": "1955",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the population of Philadelphia?",
+   "answer": "1,567,872",
+   "fact": [
+    "Philadelphia",
+    "has_population",
+    "1,567,872"
+   ],
+   "batch": 2,
+   "closed_book": "About 1.55 million",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was the King James Version of the Bible published?",
+   "answer": "1611",
+   "fact": [
+    "King James Version",
+    "published_in_year",
+    "1611"
+   ],
+   "batch": 5,
+   "closed_book": "1611",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the capital of Florida?",
+   "answer": "Tallahassee",
+   "fact": [
+    "Florida",
+    "capital",
+    "Tallahassee"
+   ],
+   "batch": 1,
+   "closed_book": "Tallahassee",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What state is Oklahoma City in?",
+   "answer": "Oklahoma",
+   "fact": [
+    "Oklahoma City",
+    "located_in",
+    "Oklahoma"
+   ],
+   "batch": 3,
+   "closed_book": "Oklahoma",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who directed Gone with the Wind?",
+   "answer": "Victor Fleming",
+   "fact": [
+    "Gone with the Wind",
+    "directed_by",
+    "Victor Fleming"
+   ],
+   "batch": 2,
+   "closed_book": "Victor Fleming",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What scientific research did Marie Curie conduct?",
+   "answer": "She discovered radium.",
+   "fact": [
+    "Marie Curie",
+    "discovered",
+    "radium"
+   ],
+   "batch": 0,
+   "closed_book": "Radioactivity, polonium, radium",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is Mariah Carey's nationality?",
+   "answer": "American",
+   "fact": [
+    "Mariah Carey",
+    "nationality",
+    "American"
+   ],
+   "batch": 4,
+   "closed_book": "American",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Charles Mingus born?",
+   "answer": "Nogales, Arizona",
+   "fact": [
+    "Charles Mingus",
+    "born_in",
+    "Nogales, Arizona"
+   ],
+   "batch": 1,
+   "closed_book": "Nogales, Arizona",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When did Jefferson Davis die?",
+   "answer": "December 6, 1889",
+   "fact": [
+    "Jefferson Davis",
+    "died_on",
+    "December 6, 1889"
+   ],
+   "batch": 2,
+   "closed_book": "December 6, 1889",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Charlemagne born?",
+   "answer": "2 April 742",
+   "fact": [
+    "Charlemagne",
+    "born_on",
+    "2 April 742"
+   ],
+   "batch": 5,
+   "closed_book": "April 2, 742 (traditional)",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the population of Boston?",
+   "answer": "655,884",
+   "fact": [
+    "Boston",
+    "population",
+    "655,884"
+   ],
+   "batch": 4,
+   "closed_book": "about 650,000\u2013675,000",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is the population of Pittsburgh?",
+   "answer": "303,625",
+   "fact": [
+    "Pittsburgh",
+    "has_population",
+    "303,625"
+   ],
+   "batch": 3,
+   "closed_book": "About 303,000",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was the Warsaw Pact founded?",
+   "answer": "1955",
+   "fact": [
+    "Warsaw Pact",
+    "founded_in_year",
+    "1955"
+   ],
+   "batch": 3,
+   "closed_book": "May 1955",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Antonio Vivaldi born?",
+   "answer": "Venice",
+   "fact": [
+    "Antonio Vivaldi",
+    "born_in",
+    "Venice"
+   ],
+   "batch": 1,
+   "closed_book": "Venice, Italy",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is James Cottriall's nationality?",
+   "answer": "English",
+   "fact": [
+    "James Cottriall",
+    "nationality",
+    "English"
+   ],
+   "batch": 2,
+   "closed_book": "British",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is the population of Richmond, Virginia?",
+   "answer": "197,790",
+   "fact": [
+    "Richmond, Virginia",
+    "population",
+    "197,790"
+   ],
+   "batch": 0,
+   "closed_book": "about 230,000",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was the Chicago Cubs franchise founded?",
+   "answer": "1876",
+   "fact": [
+    "Chicago Cubs",
+    "founded_in_year",
+    "1876"
+   ],
+   "batch": 5,
+   "closed_book": "1870",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was the Treaty of Guadalupe Hidalgo signed?",
+   "answer": "February 2, 1848",
+   "fact": [
+    "Treaty of Guadalupe Hidalgo",
+    "signed_on",
+    "February 2, 1848"
+   ],
+   "batch": 3,
+   "closed_book": "February 2, 1848",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the population of Memphis?",
+   "answer": "653,450",
+   "fact": [
+    "Memphis",
+    "population",
+    "653,450"
+   ],
+   "batch": 0,
+   "closed_book": "about 630,000",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What languages do Somalis speak?",
+   "answer": "Somali language",
+   "fact": [
+    "Somalis",
+    "used_for",
+    "Somali language"
+   ],
+   "batch": 0,
+   "closed_book": "Somali, with Arabic and some Italian or English",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was George Berkeley born?",
+   "answer": "1685",
+   "fact": [
+    "George Berkeley",
+    "born_in_year",
+    "1685"
+   ],
+   "batch": 8,
+   "closed_book": "March 12, 1685",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Beyonc\u00e9 born?",
+   "answer": "Houston, Texas",
+   "fact": [
+    "Beyonc\u00e9",
+    "born_in",
+    "Houston, Texas"
+   ],
+   "batch": 3,
+   "closed_book": "Houston, Texas",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who directed the 1971 film Willy Wonka & the Chocolate Factory?",
+   "answer": "Mel Stuart",
+   "fact": [
+    "Willy Wonka & the Chocolate Factory",
+    "directed_by",
+    "Mel Stuart"
+   ],
+   "batch": 3,
+   "closed_book": "Mel Stuart",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the population of Mexico Beach, Florida?",
+   "answer": "1,072",
+   "fact": [
+    "Mexico Beach, Florida",
+    "population",
+    "1,072"
+   ],
+   "batch": 0,
+   "closed_book": "About 1,072",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When did the Seven Years' War end?",
+   "answer": "1763",
+   "fact": [
+    "Seven Years' War",
+    "has_end_date",
+    "1763"
+   ],
+   "batch": 1,
+   "closed_book": "1763",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When did the Black Death occur?",
+   "answer": "1347 to 1351",
+   "fact": [
+    "Black Death",
+    "occurred_on",
+    "1347 to 1351"
+   ],
+   "batch": 6,
+   "closed_book": "1347\u20131351 in Europe (mid-14th century)",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the area of Boston?",
+   "answer": "48 square miles (124 km2)",
+   "fact": [
+    "Boston",
+    "area",
+    "48 square miles (124 km2)"
+   ],
+   "batch": 4,
+   "closed_book": "about 89.6 square miles",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was John Everett Millais born?",
+   "answer": "8 June 1829",
+   "fact": [
+    "John Everett Millais",
+    "born_on",
+    "8 June 1829"
+   ],
+   "batch": 5,
+   "closed_book": "8 June 1829",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where was John Kerry born?",
+   "answer": "Aurora, Colorado",
+   "fact": [
+    "John Kerry",
+    "born_in",
+    "Aurora, Colorado"
+   ],
+   "batch": 2,
+   "closed_book": "Aurora, Colorado",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Charles Mingus born?",
+   "answer": "Nogales, Arizona",
+   "fact": [
+    "Charles Mingus",
+    "born_in",
+    "Nogales, Arizona"
+   ],
+   "batch": 5,
+   "closed_book": "Nogales, Arizona",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Beyonc\u00e9 born?",
+   "answer": "Houston, Texas",
+   "fact": [
+    "Beyonc\u00e9",
+    "born_in",
+    "Houston, Texas"
+   ],
+   "batch": 7,
+   "closed_book": "Houston, Texas",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Ali born?",
+   "answer": "Mecca",
+   "fact": [
+    "Ali",
+    "born_in",
+    "Mecca"
+   ],
+   "batch": 3,
+   "closed_book": "Louisville, Kentucky",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is the capital of Australia?",
+   "answer": "Canberra",
+   "fact": [
+    "Australia",
+    "capital",
+    "Canberra"
+   ],
+   "batch": 4,
+   "closed_book": "Canberra",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the full name of the OECD?",
+   "answer": "Organisation for Economic Co-operation and Development",
+   "fact": [
+    "OECD",
+    "full_name",
+    "Organisation for Economic Co-operation and Development"
+   ],
+   "batch": 2,
+   "closed_book": "Organisation for Economic Co-operation and Development",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who directed The Godfather?",
+   "answer": "Francis Ford Coppola",
+   "fact": [
+    "The Godfather",
+    "directed_by",
+    "Francis Ford Coppola"
+   ],
+   "batch": 1,
+   "closed_book": "Francis Ford Coppola",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was KJ Apa born?",
+   "answer": "17 June 1997",
+   "fact": [
+    "KJ Apa",
+    "born_on",
+    "17 June 1997"
+   ],
+   "batch": 6,
+   "closed_book": "June 17, 1997",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the release date of the Nintendo Entertainment System?",
+   "answer": "July 15, 1983",
+   "fact": [
+    "Nintendo Entertainment System",
+    "released_on",
+    "July 15, 1983"
+   ],
+   "batch": 3,
+   "closed_book": "October 18, 1985 (North America)",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is the official language of Togo?",
+   "answer": "French",
+   "fact": [
+    "Togo",
+    "has_official_language",
+    "French"
+   ],
+   "batch": 2,
+   "closed_book": "French",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the mortality rate of the Black Death?",
+   "answer": "very high",
+   "fact": [
+    "Black Death",
+    "mortality_rate",
+    "very high"
+   ],
+   "batch": 6,
+   "closed_book": "30\u201360% of Europe's population",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was the British East India Company founded?",
+   "answer": "1599",
+   "fact": [
+    "British East India Company",
+    "founded_in_year",
+    "1599"
+   ],
+   "batch": 6,
+   "closed_book": "1600",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is the capital of Saudi Arabia?",
+   "answer": "Riyadh",
+   "fact": [
+    "Saudi Arabia",
+    "capital",
+    "Riyadh"
+   ],
+   "batch": 5,
+   "closed_book": "Riyadh",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where is the Catalan language located?",
+   "answer": "Iberian Peninsula",
+   "fact": [
+    "Catalan language",
+    "located_in",
+    "Iberian Peninsula"
+   ],
+   "batch": 2,
+   "closed_book": "Catalonia, Spain, Andorra, Balearic Islands, Valencia",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Charles Mingus born?",
+   "answer": "Nogales, Arizona",
+   "fact": [
+    "Charles Mingus",
+    "born_in",
+    "Nogales, Arizona"
+   ],
+   "batch": 4,
+   "closed_book": "Nogales, Arizona",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Charles Mingus born?",
+   "answer": "Nogales, Arizona",
+   "fact": [
+    "Charles Mingus",
+    "born_in",
+    "Nogales, Arizona"
+   ],
+   "batch": 4,
+   "closed_book": "Nogales, Arizona",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When did The Handmaid's Tale premiere?",
+   "answer": "April 26, 2017",
+   "fact": [
+    "The Handmaid's Tale",
+    "premiered_on",
+    "April 26, 2017"
+   ],
+   "batch": 3,
+   "closed_book": "April 26, 2017",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the population of Bras\u00edlia?",
+   "answer": "209,926",
+   "fact": [
+    "Bras\u00edlia",
+    "population",
+    "209,926"
+   ],
+   "batch": 1,
+   "closed_book": "About 3 million",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Willie Nelson born?",
+   "answer": "Cleveland, Ohio",
+   "fact": [
+    "Willie Nelson",
+    "born_in",
+    "Cleveland, Ohio"
+   ],
+   "batch": 6,
+   "closed_book": "Abbott, Texas",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Alyson Hannigan born?",
+   "answer": "Washington, D.C.",
+   "fact": [
+    "Alyson Hannigan",
+    "born_in",
+    "Washington, D.C."
+   ],
+   "batch": 2,
+   "closed_book": "Washington, D.C.",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Kinfolk released?",
+   "answer": "August 14, 2007",
+   "fact": [
+    "Kinfolk",
+    "released_on",
+    "August 14, 2007"
+   ],
+   "batch": 1,
+   "closed_book": "July 2011",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Who directed The Nutty Professor?",
+   "answer": "Jerry Lewis",
+   "fact": [
+    "The Nutty Professor",
+    "directed_by",
+    "Jerry Lewis"
+   ],
+   "batch": 1,
+   "closed_book": "Jerry Lewis",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the population of India?",
+   "answer": "1.21 billion",
+   "fact": [
+    "India",
+    "has_population",
+    "1.21 billion"
+   ],
+   "batch": 4,
+   "closed_book": "About 1.43 billion",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Where is Brigham Young University located?",
+   "answer": "Provo, Utah, United States",
+   "fact": [
+    "Brigham Young University",
+    "located_in",
+    "Provo, Utah, United States"
+   ],
+   "batch": 0,
+   "closed_book": "Provo, Utah",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Lionel Messi born?",
+   "answer": "24 June 1987",
+   "fact": [
+    "Lionel Messi",
+    "born_on",
+    "24 June 1987"
+   ],
+   "batch": 2,
+   "closed_book": "June 24, 1987",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was New York City founded?",
+   "answer": "1624",
+   "fact": [
+    "New York City",
+    "founded_in_year",
+    "1624"
+   ],
+   "batch": 2,
+   "closed_book": "1624 (New Amsterdam)",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the CRTC?",
+   "answer": "Canadian Radio-television and Telecommunications Commission",
+   "fact": [
+    "Canadian Radio-television and Telecommunications Commission",
+    "also_known_as",
+    "CRTC"
+   ],
+   "batch": 6,
+   "closed_book": "Canadian Radio-television and Telecommunications Commission",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Charles Mingus born?",
+   "answer": "Nogales, Arizona",
+   "fact": [
+    "Charles Mingus",
+    "born_in",
+    "Nogales, Arizona"
+   ],
+   "batch": 6,
+   "closed_book": "Nogales, Arizona",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Dell founded?",
+   "answer": "1991",
+   "fact": [
+    "Dell",
+    "founded_in_year",
+    "1991"
+   ],
+   "batch": 3,
+   "closed_book": "1984",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Where is Apple Inc. headquartered?",
+   "answer": "Cork",
+   "fact": [
+    "Apple Inc.",
+    "headquartered_in",
+    "Cork"
+   ],
+   "batch": 0,
+   "closed_book": "Cupertino, California",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Where was the Warsaw Pact headquartered?",
+   "answer": "Warsaw",
+   "fact": [
+    "Warsaw Pact",
+    "headquartered_in",
+    "Warsaw"
+   ],
+   "batch": 1,
+   "closed_book": "Moscow",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was CBS founded?",
+   "answer": "1964",
+   "fact": [
+    "CBS",
+    "established_in_year",
+    "1964"
+   ],
+   "batch": 6,
+   "closed_book": "September 18, 1927",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Where is the Mexican Cession located?",
+   "answer": "In the modern-day southwestern United States",
+   "fact": [
+    "Mexican Cession",
+    "defined_as",
+    "region in the modern-day southwestern United States that Mexico ceded to the U.S. in the Treaty of Guadalupe Hidalgo in 1848 after the Mexican-American War"
+   ],
+   "batch": 3,
+   "closed_book": "Southwestern United States",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the birthplace of Beyonc\u00e9?",
+   "answer": "Houston, Texas",
+   "fact": [
+    "Beyonc\u00e9",
+    "born_in",
+    "Houston, Texas"
+   ],
+   "batch": 0,
+   "closed_book": "Houston, Texas",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Avicenna born?",
+   "answer": "c. 980",
+   "fact": [
+    "Avicenna",
+    "born_on",
+    "c. 980"
+   ],
+   "batch": 2,
+   "closed_book": "980 CE",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where is Plymouth located?",
+   "answer": "south-west",
+   "fact": [
+    "Plymouth",
+    "located_in",
+    "south-west"
+   ],
+   "batch": 2,
+   "closed_book": "Devon, England",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was the song You're the Best Thing That Ever Happened to Me released?",
+   "answer": "1973",
+   "fact": [
+    "You're the Best Thing That Ever Happened to Me",
+    "released_in_year",
+    "1973"
+   ],
+   "batch": 4,
+   "closed_book": "1974",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was Neil Patrick Harris born?",
+   "answer": "June 15, 1973",
+   "fact": [
+    "Neil Patrick Harris",
+    "born_on",
+    "June 15, 1973"
+   ],
+   "batch": 1,
+   "closed_book": "June 15, 1973",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the capital of Saudi Arabia?",
+   "answer": "Riyadh",
+   "fact": [
+    "Saudi Arabia",
+    "capital",
+    "Riyadh"
+   ],
+   "batch": 7,
+   "closed_book": "Riyadh",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When did The Young and the Restless premiere?",
+   "answer": "March 26, 1973",
+   "fact": [
+    "The Young and the Restless",
+    "aired_on",
+    "March 26, 1973"
+   ],
+   "batch": 2,
+   "closed_book": "March 26, 1973",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Tennessee founded?",
+   "answer": "June 1, 1796",
+   "fact": [
+    "Tennessee",
+    "established_in_year",
+    "June 1, 1796"
+   ],
+   "batch": 8,
+   "closed_book": "June 1, 1796",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What was the capital of the Han dynasty?",
+   "answer": "Chang'an",
+   "fact": [
+    "Han dynasty",
+    "capital",
+    "Chang'an"
+   ],
+   "batch": 0,
+   "closed_book": "Chang'an and Luoyang",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was Sarvepalli Radhakrishnan born?",
+   "answer": "5 September",
+   "fact": [
+    "Sarvepalli Radhakrishnan",
+    "born_on",
+    "5 September"
+   ],
+   "batch": 7,
+   "closed_book": "5 September 1888",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Steven Spielberg born?",
+   "answer": "Cincinnati, Ohio",
+   "fact": [
+    "Steven Spielberg",
+    "born_in",
+    "Cincinnati, Ohio"
+   ],
+   "batch": 6,
+   "closed_book": "Cincinnati, Ohio",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Jefferson Davis born?",
+   "answer": "June 3, 1808",
+   "fact": [
+    "Jefferson Davis",
+    "born_on",
+    "June 3, 1808"
+   ],
+   "batch": 1,
+   "closed_book": "June 3, 1808",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the genre of The Night Shift?",
+   "answer": "Medical drama",
+   "fact": [
+    "The Night Shift",
+    "has_genre",
+    "Medical drama"
+   ],
+   "batch": 0,
+   "closed_book": "Medical drama",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who created the iPod?",
+   "answer": "Apple",
+   "fact": [
+    "IPod",
+    "developed_by",
+    "Apple"
+   ],
+   "batch": 3,
+   "closed_book": "Apple Inc., led by Steve Jobs",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which network aired The Young and the Restless?",
+   "answer": "CBS",
+   "fact": [
+    "The Young and the Restless",
+    "aired_on",
+    "CBS"
+   ],
+   "batch": 1,
+   "closed_book": "CBS",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Miracle on 34th Street released?",
+   "answer": "June 4, 1947",
+   "fact": [
+    "Miracle on 34th Street",
+    "released_on",
+    "June 4, 1947"
+   ],
+   "batch": 6,
+   "closed_book": "1947",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was George Berkeley born?",
+   "answer": "1685",
+   "fact": [
+    "George Berkeley",
+    "born_in_year",
+    "1685"
+   ],
+   "batch": 2,
+   "closed_book": "March 12, 1685",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Alice Paul born?",
+   "answer": "Paulsdale",
+   "fact": [
+    "Alice Paul",
+    "born_in",
+    "Paulsdale"
+   ],
+   "batch": 4,
+   "closed_book": "Mount Laurel, New Jersey",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was Dell founded?",
+   "answer": "1991",
+   "fact": [
+    "Dell",
+    "founded_in_year",
+    "1991"
+   ],
+   "batch": 6,
+   "closed_book": "1984",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Who directed Back to the Future?",
+   "answer": "Robert Zemeckis",
+   "fact": [
+    "Back to the Future",
+    "directed_by",
+    "Robert Zemeckis"
+   ],
+   "batch": 8,
+   "closed_book": "Robert Zemeckis",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where was James Cottriall born?",
+   "answer": "Stratford upon Avon",
+   "fact": [
+    "James Cottriall",
+    "born_in",
+    "Stratford upon Avon"
+   ],
+   "batch": 0,
+   "closed_book": "Stamford, Lincolnshire, England",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is the release date of the album Let It Bleed?",
+   "answer": "1969",
+   "fact": [
+    "Let It Bleed",
+    "released_in_year",
+    "1969"
+   ],
+   "batch": 1,
+   "closed_book": "December 5, 1969",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Buckingham Palace built?",
+   "answer": "1703",
+   "fact": [
+    "Buckingham Palace",
+    "built_in_year",
+    "1703"
+   ],
+   "batch": 3,
+   "closed_book": "1703",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was John Lennon born?",
+   "answer": "9 October 1940",
+   "fact": [
+    "John Lennon",
+    "born_on",
+    "9 October 1940"
+   ],
+   "batch": 2,
+   "closed_book": "October 9, 1940",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the total area of Atlantic City, New Jersey?",
+   "answer": "17.037 square miles (44.125 km2)",
+   "fact": [
+    "Atlantic City, New Jersey",
+    "has_area",
+    "17.037 square miles (44.125 km2)"
+   ],
+   "batch": 0,
+   "closed_book": "17.4 square miles",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Who directed Pocahontas?",
+   "answer": "Mike Gabriel and Eric Goldberg",
+   "fact": [
+    "Pocahontas",
+    "directed_by",
+    "Mike Gabriel"
+   ],
+   "batch": 1,
+   "closed_book": "Mike Gabriel and Eric Goldberg",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team did Ichiro Suzuki play for?",
+   "answer": "Seattle Mariners, Miami Marlins, New York Yankees, Orix Blue Wave",
+   "fact": [
+    "Ichiro Suzuki",
+    "played_for",
+    "Seattle Mariners"
+   ],
+   "batch": 2,
+   "closed_book": "Seattle Mariners",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Where is Marriott International headquartered?",
+   "answer": "Bethesda, Maryland",
+   "fact": [
+    "Marriott International",
+    "based_in",
+    "Bethesda, Maryland"
+   ],
+   "batch": 1,
+   "closed_book": "Bethesda, Maryland",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was James Cottriall born?",
+   "answer": "1 January 1986",
+   "fact": [
+    "James Cottriall",
+    "born_on",
+    "1 January 1986"
+   ],
+   "batch": 2,
+   "closed_book": "1 January 1986",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where is Los Angeles located?",
+   "answer": "Southern California",
+   "fact": [
+    "Los Angeles",
+    "located_in",
+    "southern California"
+   ],
+   "batch": 5,
+   "closed_book": "Southern California, United States",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Mauro Scocco born?",
+   "answer": "11 September 1962",
+   "fact": [
+    "Mauro Scocco",
+    "born_on",
+    "11 September 1962"
+   ],
+   "batch": 2,
+   "closed_book": "September 11, 1962",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where is Israel located?",
+   "answer": "Western Asia",
+   "fact": [
+    "Israel",
+    "located_in",
+    "Western Asia"
+   ],
+   "batch": 2,
+   "closed_book": "Middle East, eastern Mediterranean coast",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Where is Fort Sumter located?",
+   "answer": "South Carolina",
+   "fact": [
+    "Fort Sumter",
+    "located_in",
+    "South Carolina"
+   ],
+   "batch": 4,
+   "closed_book": "Charleston Harbor, South Carolina",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Barack Obama born?",
+   "answer": "Honolulu, Hawaii",
+   "fact": [
+    "Barack Obama",
+    "born_in",
+    "Honolulu, Hawaii"
+   ],
+   "batch": 0,
+   "closed_book": "Honolulu, Hawaii",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who wrote the Ten Commandments?",
+   "answer": "Jeanie MacPherson",
+   "fact": [
+    "The Ten Commandments",
+    "written_by",
+    "Jeanie MacPherson"
+   ],
+   "batch": 1,
+   "closed_book": "God, through Moses",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was Andy Serkis born?",
+   "answer": "20 April 1964",
+   "fact": [
+    "Andy Serkis",
+    "born_on",
+    "20 April 1964"
+   ],
+   "batch": 1,
+   "closed_book": "April 20, 1964",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When did How I Met Your Mother first air?",
+   "answer": "September 19, 2005",
+   "fact": [
+    "How I Met Your Mother",
+    "aired_on",
+    "September 19, 2005 to March 31, 2014"
+   ],
+   "batch": 2,
+   "closed_book": "September 19, 2005",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was the Beatles founded?",
+   "answer": "1960",
+   "fact": [
+    "The Beatles",
+    "founded_in_year",
+    "1960"
+   ],
+   "batch": 8,
+   "closed_book": "1960",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who founded the Qing dynasty?",
+   "answer": "Manchus",
+   "fact": [
+    "Qing dynasty",
+    "founded_by",
+    "Manchus"
+   ],
+   "batch": 4,
+   "closed_book": "Hong Taiji (with Nurhaci as key precursor)",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When did the British East India Company dissolve?",
+   "answer": "1857",
+   "fact": [
+    "British East India Company",
+    "dissolved_in_year",
+    "1857"
+   ],
+   "batch": 6,
+   "closed_book": "1874",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is the population of Los Angeles?",
+   "answer": "3,792,621",
+   "fact": [
+    "Los Angeles",
+    "population",
+    "3,792,621"
+   ],
+   "batch": 2,
+   "closed_book": "About 3.9 million",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Where did Bison antiquus live?",
+   "answer": "North America",
+   "fact": [
+    "Bison antiquus",
+    "located_in",
+    "North America"
+   ],
+   "batch": 1,
+   "closed_book": "North America, especially the Great Plains",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Antonio Vivaldi born?",
+   "answer": "4 March 1678",
+   "fact": [
+    "Antonio Vivaldi",
+    "born_on",
+    "4 March 1678"
+   ],
+   "batch": 1,
+   "closed_book": "March 4, 1678",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the release date of The Legend of Zelda: Twilight Princess?",
+   "answer": "November 2006",
+   "fact": [
+    "The Legend of Zelda: Twilight Princess",
+    "released_on",
+    "November 2006"
+   ],
+   "batch": 6,
+   "closed_book": "November 19, 2006 (Wii); December 2, 2006 (GameCube)",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When did World War I take place?",
+   "answer": "1918",
+   "fact": [
+    "World War I",
+    "occurred_on",
+    "1918"
+   ],
+   "batch": 4,
+   "closed_book": "1914\u20131918",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Jefferson Davis born?",
+   "answer": "June 3, 1808",
+   "fact": [
+    "Jefferson Davis",
+    "born_on",
+    "June 3, 1808"
+   ],
+   "batch": 2,
+   "closed_book": "June 3, 1808",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where is Oklahoma City located?",
+   "answer": "Oklahoma",
+   "fact": [
+    "Oklahoma City",
+    "located_in",
+    "Oklahoma"
+   ],
+   "batch": 3,
+   "closed_book": "Central Oklahoma, U.S.",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was the House of Representatives founded?",
+   "answer": "2015",
+   "fact": [
+    "House of Representatives",
+    "established_in_year",
+    "2015"
+   ],
+   "batch": 2,
+   "closed_book": "March 4, 1789",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was Avicenna born?",
+   "answer": "c. 980",
+   "fact": [
+    "Avicenna",
+    "born_on",
+    "c. 980"
+   ],
+   "batch": 1,
+   "closed_book": "980 CE",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When did Charlemagne die?",
+   "answer": "28 January 814",
+   "fact": [
+    "Charlemagne",
+    "died_on",
+    "28 January 814"
+   ],
+   "batch": 6,
+   "closed_book": "January 28, 814",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the President of India?",
+   "answer": "Ram Nath Kovind",
+   "fact": [
+    "President of India",
+    "held_by",
+    "Ram Nath Kovind"
+   ],
+   "batch": 3,
+   "closed_book": "Droupadi Murmu",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was LeBron James born?",
+   "answer": "December 30, 1984",
+   "fact": [
+    "LeBron James",
+    "born_on",
+    "December 30, 1984"
+   ],
+   "batch": 4,
+   "closed_book": "December 30, 1984",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where is Liverpool F.C. located?",
+   "answer": "Liverpool, England",
+   "fact": [
+    "Liverpool F.C.",
+    "located_in",
+    "Liverpool, England"
+   ],
+   "batch": 1,
+   "closed_book": "Liverpool, England",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was the Premier League founded?",
+   "answer": "20 February 1992",
+   "fact": [
+    "Premier League",
+    "founded_on",
+    "20 February 1992"
+   ],
+   "batch": 4,
+   "closed_book": "1992",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Napoleon Bonaparte born?",
+   "answer": "Corsica",
+   "fact": [
+    "Napoleon Bonaparte",
+    "born_in",
+    "Corsica"
+   ],
+   "batch": 0,
+   "closed_book": "Ajaccio, Corsica",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was John Lennon born?",
+   "answer": "9 October 1940",
+   "fact": [
+    "John Lennon",
+    "born_on",
+    "9 October 1940"
+   ],
+   "batch": 1,
+   "closed_book": "October 9, 1940",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Buckingham Palace built?",
+   "answer": "1703",
+   "fact": [
+    "Buckingham Palace",
+    "built_in_year",
+    "1703"
+   ],
+   "batch": 0,
+   "closed_book": "1703",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the genre of ...Baby One More Time?",
+   "answer": "pop",
+   "fact": [
+    "...Baby One More Time",
+    "has_genre",
+    "pop"
+   ],
+   "batch": 6,
+   "closed_book": "Pop / teen pop",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where is New York City located?",
+   "answer": "United States",
+   "fact": [
+    "New York City",
+    "located_in",
+    "United States"
+   ],
+   "batch": 5,
+   "closed_book": "New York State, USA",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Lionel Messi born?",
+   "answer": "24 June 1987",
+   "fact": [
+    "Lionel Messi",
+    "born_on",
+    "24 June 1987"
+   ],
+   "batch": 2,
+   "closed_book": "June 24, 1987",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "How many teams are members of the Premier League?",
+   "answer": "20",
+   "fact": [
+    "Premier League",
+    "has_number_of_teams",
+    "20"
+   ],
+   "batch": 4,
+   "closed_book": "20 teams",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is Switzerland's population?",
+   "answer": "8,256,000",
+   "fact": [
+    "Switzerland",
+    "population",
+    "8,256,000"
+   ],
+   "batch": 1,
+   "closed_book": "About 8.8 million",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When did Victor Razafimahatratra die?",
+   "answer": "6 October 1993",
+   "fact": [
+    "Victor Razafimahatratra",
+    "died_on",
+    "6 October 1993"
+   ],
+   "batch": 4,
+   "closed_book": "6 October 1993",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where are the Carolina Panthers based?",
+   "answer": "Charlotte, North Carolina",
+   "fact": [
+    "Carolina Panthers",
+    "located_in",
+    "Charlotte"
+   ],
+   "batch": 6,
+   "closed_book": "Charlotte, North Carolina",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What political party did Suat Hayri \u00dcrg\u00fcpl\u00fc belong to?",
+   "answer": "independent",
+   "fact": [
+    "Suat Hayri \u00dcrg\u00fcpl\u00fc",
+    "member_of",
+    "independent"
+   ],
+   "batch": 5,
+   "closed_book": "Justice Party (Adalet Partisi)",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was the Fair Labor Standards Act (FLSA) enacted?",
+   "answer": "1938",
+   "fact": [
+    "Fair Labor Standards Act",
+    "passed_in_year",
+    "1938"
+   ],
+   "batch": 3,
+   "closed_book": "1938",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What was the birthplace of John Kerry?",
+   "answer": "Aurora, Colorado",
+   "fact": [
+    "John Kerry",
+    "born_in",
+    "Aurora, Colorado"
+   ],
+   "batch": 0,
+   "closed_book": "Aurora, Colorado",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What empires and kingdoms made Delhi their capital?",
+   "answer": "British Indian Empire",
+   "fact": [
+    "British Indian empire",
+    "capital",
+    "Delhi"
+   ],
+   "batch": 0,
+   "closed_book": "Delhi Sultanate, Mughals, British India, Rajput kingdoms",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was Dirty Dancing released?",
+   "answer": "1987",
+   "fact": [
+    "Dirty Dancing",
+    "released_in_year",
+    "1987"
+   ],
+   "batch": 3,
+   "closed_book": "August 21, 1987",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the area of Mexico?",
+   "answer": "2,000,000 square kilometers",
+   "fact": [
+    "Mexico",
+    "area",
+    "2,000,000 square kilometers"
+   ],
+   "batch": 7,
+   "closed_book": "About 1.97 million km\u00b2",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was the MercyMe song 'I Can Only Imagine' released?",
+   "answer": "2001",
+   "fact": [
+    "I Can Only Imagine",
+    "released_in_year",
+    "2001"
+   ],
+   "batch": 2,
+   "closed_book": "2001",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the population of Austria?",
+   "answer": "8,602,112",
+   "fact": [
+    "Austria",
+    "population",
+    "8,602,112"
+   ],
+   "batch": 3,
+   "closed_book": "About 9.1 million",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Where is Real Madrid based?",
+   "answer": "Castile",
+   "fact": [
+    "Real Madrid",
+    "located_in",
+    "Castile"
+   ],
+   "batch": 2,
+   "closed_book": "Madrid, Spain",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Who was the leader of the North German Confederation?",
+   "answer": "Kingdom of Prussia",
+   "fact": [
+    "North German Confederation",
+    "led_by",
+    "Kingdom of Prussia"
+   ],
+   "batch": 2,
+   "closed_book": "Wilhelm I of Prussia",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is the population size of Ashkenazi Jews?",
+   "answer": "10 million to 11.2 million",
+   "fact": [
+    "Ashkenazi Jews",
+    "population",
+    "10 million to 11.2 million"
+   ],
+   "batch": 4,
+   "closed_book": "About 10\u201311 million",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is associated with the BC Lions?",
+   "answer": "Trestin George",
+   "fact": [
+    "Trestin George",
+    "played_for",
+    "BC Lions"
+   ],
+   "batch": 3,
+   "closed_book": "Canadian Football League team",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was NATO founded?",
+   "answer": "1949",
+   "fact": [
+    "NATO",
+    "founded_in_year",
+    "1949"
+   ],
+   "batch": 3,
+   "closed_book": "April 4, 1949",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When did the British Empire reach its height?",
+   "answer": "1921",
+   "fact": [
+    "British Empire",
+    "greatest_extent_in_year",
+    "1921"
+   ],
+   "batch": 1,
+   "closed_book": "1920",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Where is Miami located?",
+   "answer": "Florida",
+   "fact": [
+    "Miami",
+    "located_in",
+    "Florida"
+   ],
+   "batch": 1,
+   "closed_book": "Miami, Florida, USA",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where is Egypt located?",
+   "answer": "North Africa",
+   "fact": [
+    "Egypt",
+    "located_in",
+    "North Africa"
+   ],
+   "batch": 3,
+   "closed_book": "Northeast Africa and Sinai",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Where is Plymouth located?",
+   "answer": "south-west",
+   "fact": [
+    "Plymouth",
+    "located_in",
+    "south-west"
+   ],
+   "batch": 2,
+   "closed_book": "Devon, England",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Where is Israel located?",
+   "answer": "Western Asia",
+   "fact": [
+    "Israel",
+    "located_in",
+    "Western Asia"
+   ],
+   "batch": 2,
+   "closed_book": "Middle East, eastern Mediterranean coast",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Where is the Caledon River located?",
+   "answer": "Part of the Orange River",
+   "fact": [
+    "Caledon River",
+    "part_of",
+    "Orange River"
+   ],
+   "batch": 1,
+   "closed_book": "Southern Africa, South Africa\u2013Lesotho border",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When did the Parthian Empire emerge?",
+   "answer": "mid-3rd century BC",
+   "fact": [
+    "Parthian Empire",
+    "founded_in_year",
+    "mid-3rd century BC"
+   ],
+   "batch": 6,
+   "closed_book": "Around 247 BCE",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where is the North Carolina Museum of Art located?",
+   "answer": "Raleigh",
+   "fact": [
+    "North Carolina Museum of Art",
+    "located_in",
+    "Raleigh"
+   ],
+   "batch": 0,
+   "closed_book": "Raleigh, North Carolina",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Beyonc\u00e9 born?",
+   "answer": "September 4, 1981",
+   "fact": [
+    "Beyonc\u00e9",
+    "born_on",
+    "September 4, 1981"
+   ],
+   "batch": 2,
+   "closed_book": "September 4, 1981",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What was the birthplace of Vladimir Lenin?",
+   "answer": "Simbirsk",
+   "fact": [
+    "Vladimir Lenin",
+    "born_in",
+    "Simbirsk"
+   ],
+   "batch": 0,
+   "closed_book": "Simbirsk, Russia",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Mike Trout born?",
+   "answer": "Vineland, New Jersey",
+   "fact": [
+    "Mike Trout",
+    "born_in",
+    "Vineland, New Jersey"
+   ],
+   "batch": 2,
+   "closed_book": "Vineland, New Jersey",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the capital of Florida?",
+   "answer": "Tallahassee",
+   "fact": [
+    "Florida",
+    "capital",
+    "Tallahassee"
+   ],
+   "batch": 0,
+   "closed_book": "Tallahassee",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Sony Music?",
+   "answer": "Doug Morris",
+   "fact": [
+    "Sony Music",
+    "led_by",
+    "Doug Morris"
+   ],
+   "batch": 0,
+   "closed_book": "Rob Stringer",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is the manufacturer of the iPod?",
+   "answer": "Apple",
+   "fact": [
+    "IPod",
+    "developed_by",
+    "Apple"
+   ],
+   "batch": 2,
+   "closed_book": "Apple Inc.",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where is Palazzo Pitti located?",
+   "answer": "Florence",
+   "fact": [
+    "Palazzo Pitti",
+    "located_in",
+    "Florence"
+   ],
+   "batch": 1,
+   "closed_book": "Florence, Italy",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Beyonc\u00e9 born?",
+   "answer": "Houston, Texas",
+   "fact": [
+    "Beyonc\u00e9",
+    "born_in",
+    "Houston, Texas"
+   ],
+   "batch": 5,
+   "closed_book": "Houston, Texas",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who directed Miracle on 34th Street?",
+   "answer": "George Seaton",
+   "fact": [
+    "Miracle on 34th Street",
+    "directed_by",
+    "George Seaton"
+   ],
+   "batch": 1,
+   "closed_book": "George Seaton",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Francis Bacon born?",
+   "answer": "York House near the Strand in London",
+   "fact": [
+    "Francis Bacon",
+    "born_in",
+    "York House near the Strand in London"
+   ],
+   "batch": 2,
+   "closed_book": "London, England",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is the full name of Ted Mosby in How I Met Your Mother?",
+   "answer": "Theodore Evelyn Mosby",
+   "fact": [
+    "Ted Mosby",
+    "full_name",
+    "Theodore Evelyn Mosby"
+   ],
+   "batch": 1,
+   "closed_book": "Theodore Evelyn Mosby",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Twilight Princess released?",
+   "answer": "November 2006",
+   "fact": [
+    "The Legend of Zelda: Twilight Princess",
+    "released_on",
+    "November 2006"
+   ],
+   "batch": 3,
+   "closed_book": "2006",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Tom Brady play for?",
+   "answer": "New England Patriots",
+   "fact": [
+    "New England Patriots",
+    "quarterback",
+    "Tom Brady"
+   ],
+   "batch": 2,
+   "closed_book": "Retired; formerly Patriots and Buccaneers",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What was the population of Palermo?",
+   "answer": "655,875",
+   "fact": [
+    "Palermo",
+    "population",
+    "655,875"
+   ],
+   "batch": 1,
+   "closed_book": "About 630,000 (city proper)",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was the Beatles founded?",
+   "answer": "1960",
+   "fact": [
+    "The Beatles",
+    "founded_in_year",
+    "1960"
+   ],
+   "batch": 4,
+   "closed_book": "1960",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the official language of Saudi Arabia?",
+   "answer": "Arabic",
+   "fact": [
+    "Saudi Arabia",
+    "official_language",
+    "Arabic"
+   ],
+   "batch": 7,
+   "closed_book": "Arabic",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When did the Shang dynasty begin?",
+   "answer": "c. 1600 BC",
+   "fact": [
+    "Shang dynasty",
+    "existed_during",
+    "c. 1600 -- 1046 BC"
+   ],
+   "batch": 1,
+   "closed_book": "c. 1600 BCE",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the population of Boston?",
+   "answer": "655,884",
+   "fact": [
+    "Boston",
+    "population",
+    "655,884"
+   ],
+   "batch": 1,
+   "closed_book": "about 650,000\u2013675,000",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Who directed The Bourne Legacy?",
+   "answer": "Tony Gilroy",
+   "fact": [
+    "The Bourne Legacy",
+    "directed_by",
+    "Tony Gilroy"
+   ],
+   "batch": 7,
+   "closed_book": "Tony Gilroy",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What was the outcome of the Battle of Bunker Hill?",
+   "answer": "A tactical victory for the British",
+   "fact": [
+    "Battle of Bunker Hill",
+    "is_a",
+    "tactical victory for the British"
+   ],
+   "batch": 4,
+   "closed_book": "British tactical victory, heavy British losses",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Sky UK founded?",
+   "answer": "1 September 1993",
+   "fact": [
+    "Sky UK",
+    "started_on",
+    "1 September 1993"
+   ],
+   "batch": 5,
+   "closed_book": "1980 (as Satellite Television Ltd)",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When were the Los Angeles Dodgers founded?",
+   "answer": "1883",
+   "fact": [
+    "Los Angeles Dodgers",
+    "established_in_year",
+    "1883"
+   ],
+   "batch": 5,
+   "closed_book": "1883",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was The Godfather released?",
+   "answer": "March 15, 1972",
+   "fact": [
+    "The Godfather",
+    "released_on",
+    "March 15, 1972"
+   ],
+   "batch": 2,
+   "closed_book": "March 1972",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is the nationality of Cobie Smulders?",
+   "answer": "Canadian",
+   "fact": [
+    "Cobie Smulders",
+    "nationality",
+    "Canadian"
+   ],
+   "batch": 2,
+   "closed_book": "Canadian and American",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was the United States Navy SEALs founded?",
+   "answer": "March 1961",
+   "fact": [
+    "United States Navy SEALs",
+    "founded_in",
+    "March 1961"
+   ],
+   "batch": 6,
+   "closed_book": "1962",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was Beyonc\u00e9 born?",
+   "answer": "September 4, 1981",
+   "fact": [
+    "Beyonc\u00e9",
+    "born_on",
+    "September 4, 1981"
+   ],
+   "batch": 1,
+   "closed_book": "September 4, 1981",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the capital of New Brunswick?",
+   "answer": "Fredericton",
+   "fact": [
+    "New Brunswick",
+    "capital",
+    "Fredericton"
+   ],
+   "batch": 3,
+   "closed_book": "Fredericton",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the population of Los Angeles?",
+   "answer": "3.7 million",
+   "fact": [
+    "Los Angeles",
+    "population",
+    "3.7 million"
+   ],
+   "batch": 6,
+   "closed_book": "About 3.9 million",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When did NBC first air the 1964 Rudolph the Red-Nosed Reindeer?",
+   "answer": "December 6, 1964",
+   "fact": [
+    "Rudolph the Red-Nosed Reindeer",
+    "aired_on",
+    "December 6, 1964"
+   ],
+   "batch": 6,
+   "closed_book": "December 6, 1964",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What high school did LeBron James attend?",
+   "answer": "St. Vincent\u2013St. Mary High School (Akron, Ohio)",
+   "fact": [
+    "LeBron James",
+    "member_of",
+    "St. Vincent -- St. Mary (Akron, Ohio)"
+   ],
+   "batch": 2,
+   "closed_book": "St. Vincent\u2013St. Mary High School",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the population of Peru?",
+   "answer": "32,657,800",
+   "fact": [
+    "Peru",
+    "population",
+    "32,657,800"
+   ],
+   "batch": 5,
+   "closed_book": "About 34 million",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Who created the web browser?",
+   "answer": "Marc Andreessen",
+   "fact": [
+    "Web browser",
+    "developed_by",
+    "Marc Andreessen"
+   ],
+   "batch": 2,
+   "closed_book": "Tim Berners-Lee",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Where is Guangdong Province located?",
+   "answer": "China",
+   "fact": [
+    "Guangdong province",
+    "located_in",
+    "China"
+   ],
+   "batch": 8,
+   "closed_book": "Southern China",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the population of London, Ontario?",
+   "answer": "457,000",
+   "fact": [
+    "London, Ontario",
+    "population",
+    "457,000"
+   ],
+   "batch": 1,
+   "closed_book": "About 383,000 (city, 2021)",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Where is the Catalan language spoken?",
+   "answer": "Roussillon/Northern Catalonia",
+   "fact": [
+    "Catalan language",
+    "spoken_in",
+    "Roussillon/Northern Catalonia"
+   ],
+   "batch": 1,
+   "closed_book": "Catalonia, Valencia, Balearic Islands, Andorra, parts of France and Sardinia",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Who ordered the crucifixion of Jesus?",
+   "answer": "Pontius Pilate",
+   "fact": [
+    "Crucifixion of Jesus",
+    "ordered_by",
+    "Pontius Pilate"
+   ],
+   "batch": 4,
+   "closed_book": "Pontius Pilate",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was The Bourne Legacy released?",
+   "answer": "2012",
+   "fact": [
+    "The Bourne Legacy",
+    "released_in_year",
+    "2012"
+   ],
+   "batch": 4,
+   "closed_book": "August 10, 2012",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the population of Germany?",
+   "answer": "81,083,600",
+   "fact": [
+    "Germany",
+    "population",
+    "81,083,600"
+   ],
+   "batch": 1,
+   "closed_book": "about 84 million",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was NATO founded?",
+   "answer": "1949",
+   "fact": [
+    "NATO",
+    "founded_in_year",
+    "1949"
+   ],
+   "batch": 2,
+   "closed_book": "April 4, 1949",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Willy Wonka & the Chocolate Factory released?",
+   "answer": "1971",
+   "fact": [
+    "Willy Wonka & the Chocolate Factory",
+    "released_in_year",
+    "1971"
+   ],
+   "batch": 3,
+   "closed_book": "June 30, 1971",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What genre is the song You're the Best Thing That Ever Happened to Me?",
+   "answer": "Country",
+   "fact": [
+    "You're the Best Thing That Ever Happened to Me",
+    "has_genre",
+    "Country"
+   ],
+   "batch": 4,
+   "closed_book": "Soul/R&B ballad",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What position did Kim Jong-il hold?",
+   "answer": "Head of state of North Korea",
+   "fact": [
+    "Kim Jong-il",
+    "held_office",
+    "head of state of North Korea"
+   ],
+   "batch": 4,
+   "closed_book": "Supreme Leader of North Korea",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Beyonc\u00e9 born?",
+   "answer": "September 4, 1981",
+   "fact": [
+    "Beyonc\u00e9",
+    "born_on",
+    "September 4, 1981"
+   ],
+   "batch": 3,
+   "closed_book": "September 4, 1981",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where is the Rose Bowl located?",
+   "answer": "Pasadena, California",
+   "fact": [
+    "Rose Bowl",
+    "located_in",
+    "Pasadena, California"
+   ],
+   "batch": 5,
+   "closed_book": "Pasadena, California",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who directed Back to the Future?",
+   "answer": "Robert Zemeckis",
+   "fact": [
+    "Back to the Future",
+    "directed_by",
+    "Robert Zemeckis"
+   ],
+   "batch": 3,
+   "closed_book": "Robert Zemeckis",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who developed Twilight Princess?",
+   "answer": "Nintendo",
+   "fact": [
+    "The Legend of Zelda: Twilight Princess",
+    "developed_by",
+    "Nintendo"
+   ],
+   "batch": 3,
+   "closed_book": "Nintendo EAD",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What was John Kerry's birthplace?",
+   "answer": "Aurora, Colorado",
+   "fact": [
+    "John Kerry",
+    "born_in",
+    "Aurora, Colorado"
+   ],
+   "batch": 7,
+   "closed_book": "Aurora, Colorado",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was John Lennon born?",
+   "answer": "9 October 1940",
+   "fact": [
+    "John Lennon",
+    "born_on",
+    "9 October 1940"
+   ],
+   "batch": 3,
+   "closed_book": "October 9, 1940",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Seattle founded?",
+   "answer": "1850s",
+   "fact": [
+    "Seattle",
+    "founded_in_year",
+    "1850s"
+   ],
+   "batch": 2,
+   "closed_book": "November 13, 1851",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the population of Germany?",
+   "answer": "81,083,600",
+   "fact": [
+    "Germany",
+    "population",
+    "81,083,600"
+   ],
+   "batch": 4,
+   "closed_book": "about 84 million",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was Batman v Superman: Dawn of Justice released?",
+   "answer": "2016",
+   "fact": [
+    "Batman v Superman: Dawn of Justice",
+    "released_in_year",
+    "2016"
+   ],
+   "batch": 2,
+   "closed_book": "March 25, 2016",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was 'Up All Night' released?",
+   "answer": "22 May 2006",
+   "fact": [
+    "Up All Night",
+    "released_on",
+    "22 May 2006"
+   ],
+   "batch": 1,
+   "closed_book": "November 18, 2011",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When did the Battle of Actium take place?",
+   "answer": "31 BC",
+   "fact": [
+    "Battle of Actium",
+    "occurred_on",
+    "31 BC"
+   ],
+   "batch": 7,
+   "closed_book": "31 BC",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When did the Holy Roman Empire dissolve?",
+   "answer": "1806",
+   "fact": [
+    "Holy Roman Empire",
+    "dissolved_in_year",
+    "1806"
+   ],
+   "batch": 6,
+   "closed_book": "1806",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was NATO founded?",
+   "answer": "1949",
+   "fact": [
+    "NATO",
+    "founded_in_year",
+    "1949"
+   ],
+   "batch": 0,
+   "closed_book": "April 4, 1949",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Vladimir Lenin born?",
+   "answer": "Simbirsk",
+   "fact": [
+    "Vladimir Lenin",
+    "born_in",
+    "Simbirsk"
+   ],
+   "batch": 1,
+   "closed_book": "Simbirsk, Russian Empire",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Historia Regum Britanniae published?",
+   "answer": "c. 1136",
+   "fact": [
+    "Historia Regum Britanniae",
+    "published_in_year",
+    "c. 1136"
+   ],
+   "batch": 3,
+   "closed_book": "c. 1136",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the capital of the Marshall Islands?",
+   "answer": "Majuro",
+   "fact": [
+    "Marshall Islands",
+    "capital",
+    "Majuro"
+   ],
+   "batch": 5,
+   "closed_book": "Majuro",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where is the University of Oklahoma located?",
+   "answer": "Oklahoma City area",
+   "fact": [
+    "University of Oklahoma",
+    "located_in",
+    "Oklahoma City area"
+   ],
+   "batch": 0,
+   "closed_book": "Norman, Oklahoma",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was Iran founded?",
+   "answer": "3200\u20132800 BC",
+   "fact": [
+    "Iran",
+    "formed_in",
+    "3200\u20132800 BC"
+   ],
+   "batch": 5,
+   "closed_book": "550 BCE (Persian Empire); 1979 (Islamic Republic)",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was Beyonc\u00e9 born?",
+   "answer": "September 4, 1981",
+   "fact": [
+    "Beyonc\u00e9",
+    "born_on",
+    "September 4, 1981"
+   ],
+   "batch": 5,
+   "closed_book": "September 4, 1981",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was New York City founded?",
+   "answer": "1624",
+   "fact": [
+    "New York City",
+    "founded_in_year",
+    "1624"
+   ],
+   "batch": 1,
+   "closed_book": "1624 (New Amsterdam)",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the nationality of the black population?",
+   "answer": "United States",
+   "fact": [
+    "Black people",
+    "has_nationality",
+    "United States"
+   ],
+   "batch": 2,
+   "closed_book": "No single nationality; varies by country.",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Who directed Back to the Future?",
+   "answer": "Robert Zemeckis",
+   "fact": [
+    "Back to the Future",
+    "directed_by",
+    "Robert Zemeckis"
+   ],
+   "batch": 1,
+   "closed_book": "Robert Zemeckis",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the capital of Israel?",
+   "answer": "Jerusalem",
+   "fact": [
+    "Israel",
+    "capital",
+    "Jerusalem"
+   ],
+   "batch": 2,
+   "closed_book": "Jerusalem (disputed)",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Gustave Courbet born?",
+   "answer": "Ornans",
+   "fact": [
+    "Gustave Courbet",
+    "born_in",
+    "Ornans"
+   ],
+   "batch": 1,
+   "closed_book": "Ornans, France",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where is Atlantic City, New Jersey located?",
+   "answer": "South Jersey",
+   "fact": [
+    "Atlantic City, New Jersey",
+    "located_in",
+    "South Jersey"
+   ],
+   "batch": 1,
+   "closed_book": "Southeastern New Jersey coast",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What was the outcome of the Franco-Prussian War?",
+   "answer": "Prussia won the war",
+   "fact": [
+    "Franco-Prussian War",
+    "won_by",
+    "Prussia"
+   ],
+   "batch": 8,
+   "closed_book": "Prussian/German victory; German unification",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Victor Razafimahatratra born?",
+   "answer": "8 September 1921",
+   "fact": [
+    "Victor Razafimahatratra",
+    "born_on",
+    "8 September 1921"
+   ],
+   "batch": 4,
+   "closed_book": "8 September 1921",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where is Nanjing located?",
+   "answer": "China",
+   "fact": [
+    "Nanjing",
+    "located_in",
+    "China"
+   ],
+   "batch": 8,
+   "closed_book": "Eastern China, Jiangsu Province",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where is the Parliament of India located?",
+   "answer": "Sansad Bhavan",
+   "fact": [
+    "Parliament of India",
+    "meets_at",
+    "Sansad Bhavan"
+   ],
+   "batch": 4,
+   "closed_book": "New Delhi",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was Beyonc\u00e9 born?",
+   "answer": "September 4, 1981",
+   "fact": [
+    "Beyonc\u00e9",
+    "born_on",
+    "September 4, 1981"
+   ],
+   "batch": 1,
+   "closed_book": "September 4, 1981",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Buckingham Palace built?",
+   "answer": "1703",
+   "fact": [
+    "Buckingham Palace",
+    "built_in_year",
+    "1703"
+   ],
+   "batch": 1,
+   "closed_book": "1703",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When did The Handmaid's Tale premiere?",
+   "answer": "April 26, 2017",
+   "fact": [
+    "The Handmaid's Tale",
+    "premiered_on",
+    "April 26, 2017"
+   ],
+   "batch": 3,
+   "closed_book": "April 26, 2017",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Dell founded?",
+   "answer": "1991",
+   "fact": [
+    "Dell",
+    "founded_in_year",
+    "1991"
+   ],
+   "batch": 2,
+   "closed_book": "1984",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is the population of Greeks?",
+   "answer": "More than two-thirds urban",
+   "fact": [
+    "Greeks",
+    "population",
+    "more than two-thirds urban"
+   ],
+   "batch": 4,
+   "closed_book": "About 10.4 million in Greece",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was the Korean War fought?",
+   "answer": "1950",
+   "fact": [
+    "Korean War",
+    "occurred_on",
+    "1950"
+   ],
+   "batch": 8,
+   "closed_book": "1950\u20131953",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is Vienna located in?",
+   "answer": "Austria",
+   "fact": [
+    "Vienna",
+    "located_in",
+    "Austria"
+   ],
+   "batch": 1,
+   "closed_book": "Austria",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When did the American Revolutionary War begin?",
+   "answer": "April 19, 1775",
+   "fact": [
+    "American Revolutionary War",
+    "occurred_on",
+    "April 19, 1775 -- September 3, 1783"
+   ],
+   "batch": 7,
+   "closed_book": "April 19, 1775",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was USB released or introduced?",
+   "answer": "Introduced in January 1996; released in September 1998",
+   "fact": [
+    "USB",
+    "introduced_in",
+    "January 1996"
+   ],
+   "batch": 5,
+   "closed_book": "January 1996",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What was the director of The Godfather?",
+   "answer": "Francis Ford Coppola",
+   "fact": [
+    "The Godfather",
+    "directed_by",
+    "Francis Ford Coppola"
+   ],
+   "batch": 1,
+   "closed_book": "Francis Ford Coppola",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was the Warsaw Pact founded?",
+   "answer": "1955",
+   "fact": [
+    "Warsaw Pact",
+    "founded_in_year",
+    "1955"
+   ],
+   "batch": 5,
+   "closed_book": "May 1955",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Vladimir Lenin born?",
+   "answer": "Simbirsk",
+   "fact": [
+    "Vladimir Lenin",
+    "born_in",
+    "Simbirsk"
+   ],
+   "batch": 1,
+   "closed_book": "Simbirsk, Russian Empire",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the population of Mexico?",
+   "answer": "120 million",
+   "fact": [
+    "Mexico",
+    "population",
+    "120 million"
+   ],
+   "batch": 1,
+   "closed_book": "About 129 million",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Where are the Carolina Panthers located?",
+   "answer": "North Carolina",
+   "fact": [
+    "Carolina Panthers",
+    "located_in",
+    "North Carolina"
+   ],
+   "batch": 3,
+   "closed_book": "Charlotte, North Carolina",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the parent company of Scion?",
+   "answer": "Toyota",
+   "fact": [
+    "Scion",
+    "part_of",
+    "Toyota"
+   ],
+   "batch": 0,
+   "closed_book": "Toyota",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When did the Beatles form?",
+   "answer": "1960",
+   "fact": [
+    "The Beatles",
+    "founded_in_year",
+    "1960"
+   ],
+   "batch": 6,
+   "closed_book": "1960",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Beyonc\u00e9 born?",
+   "answer": "Houston, Texas",
+   "fact": [
+    "Beyonc\u00e9",
+    "born_in",
+    "Houston, Texas"
+   ],
+   "batch": 1,
+   "closed_book": "Houston, Texas",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where is Nanjing located?",
+   "answer": "China",
+   "fact": [
+    "Nanjing",
+    "located_in",
+    "China"
+   ],
+   "batch": 2,
+   "closed_book": "Eastern China, Jiangsu Province",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who developed Steven Universe: Save the Light?",
+   "answer": "Grumpyface Studios",
+   "fact": [
+    "Steven Universe: Save the Light",
+    "developed_by",
+    "Grumpyface Studios"
+   ],
+   "batch": 2,
+   "closed_book": "Grumpyface Studios",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was the Minnesota Vikings franchise founded?",
+   "answer": "1961",
+   "fact": [
+    "Minnesota Vikings",
+    "founded_in_year",
+    "1961"
+   ],
+   "batch": 0,
+   "closed_book": "1960",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Which stadium was the final of the 2018 FIFA World Cup played in?",
+   "answer": "Luzhniki Stadium",
+   "fact": [
+    "2018 FIFA World Cup",
+    "final_venue",
+    "Luzhniki Stadium"
+   ],
+   "batch": 3,
+   "closed_book": "Luzhniki Stadium",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was the Treaty of Guadalupe Hidalgo signed?",
+   "answer": "February 2, 1848",
+   "fact": [
+    "Treaty of Guadalupe Hidalgo",
+    "signed_on",
+    "February 2, 1848"
+   ],
+   "batch": 4,
+   "closed_book": "February 2, 1848",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Beyonc\u00e9 born?",
+   "answer": "September 4, 1981",
+   "fact": [
+    "Beyonc\u00e9",
+    "born_on",
+    "September 4, 1981"
+   ],
+   "batch": 7,
+   "closed_book": "September 4, 1981",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When did the American Civil War end?",
+   "answer": "1865",
+   "fact": [
+    "American Civil War",
+    "occurred_on",
+    "1861 to 1865"
+   ],
+   "batch": 3,
+   "closed_book": "1865",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was NATO founded?",
+   "answer": "1949",
+   "fact": [
+    "NATO",
+    "founded_in_year",
+    "1949"
+   ],
+   "batch": 2,
+   "closed_book": "April 4, 1949",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where is NATO headquartered?",
+   "answer": "Haren, Brussels, Belgium",
+   "fact": [
+    "NATO",
+    "headquartered_in",
+    "Haren, Brussels, Belgium"
+   ],
+   "batch": 4,
+   "closed_book": "Brussels, Belgium",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who directed Good Will Hunting?",
+   "answer": "Gus Van Sant",
+   "fact": [
+    "Good Will Hunting",
+    "directed_by",
+    "Gus Van Sant"
+   ],
+   "batch": 0,
+   "closed_book": "Gus Van Sant",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What was Friedrich Hayek's occupation?",
+   "answer": "Specialist for the Austrian government working on the legal and economic details of the Treaty of Saint Germain",
+   "fact": [
+    "Friedrich Hayek",
+    "occupation",
+    "specialist for the Austrian government working on the legal and economic details of the Treaty of Saint Germain"
+   ],
+   "batch": 4,
+   "closed_book": "Economist and political philosopher",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Which club does Lionel Messi play for?",
+   "answer": "Barcelona",
+   "fact": [
+    "Lionel Messi",
+    "member_of",
+    "Barcelona"
+   ],
+   "batch": 8,
+   "closed_book": "Inter Miami",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is the home stadium of the Chicago Cubs?",
+   "answer": "Wrigley Field",
+   "fact": [
+    "Chicago Cubs",
+    "plays_in",
+    "Wrigley Field"
+   ],
+   "batch": 1,
+   "closed_book": "Wrigley Field",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When did How I Met Your Mother first air?",
+   "answer": "September 19, 2005",
+   "fact": [
+    "How I Met Your Mother",
+    "aired_on",
+    "September 19, 2005 to March 31, 2014"
+   ],
+   "batch": 4,
+   "closed_book": "September 19, 2005",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Freddie Stroma born?",
+   "answer": "8 January 1987",
+   "fact": [
+    "Freddie Stroma",
+    "born_on",
+    "8 January 1987"
+   ],
+   "batch": 5,
+   "closed_book": "January 8, 1987",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where is Nanjing located?",
+   "answer": "China",
+   "fact": [
+    "Nanjing",
+    "located_in",
+    "China"
+   ],
+   "batch": 4,
+   "closed_book": "Eastern China, Jiangsu Province",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the population of Columbia, South Carolina?",
+   "answer": "134,309",
+   "fact": [
+    "Columbia, South Carolina",
+    "population",
+    "134,309"
+   ],
+   "batch": 6,
+   "closed_book": "About 140,000",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is the capital of Oregon?",
+   "answer": "Salem",
+   "fact": [
+    "Oregon",
+    "capital",
+    "Salem"
+   ],
+   "batch": 3,
+   "closed_book": "Salem",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where is Zhejiang located?",
+   "answer": "China",
+   "fact": [
+    "Zhejiang",
+    "located_in",
+    "China"
+   ],
+   "batch": 2,
+   "closed_book": "Eastern China, south of Shanghai",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When did the United States gain independence?",
+   "answer": "July 4, 1776",
+   "fact": [
+    "United States",
+    "occurred_on",
+    "July 4, 1776"
+   ],
+   "batch": 2,
+   "closed_book": "July 4, 1776",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Steven Spielberg born?",
+   "answer": "Cincinnati, Ohio",
+   "fact": [
+    "Steven Spielberg",
+    "born_in",
+    "Cincinnati, Ohio"
+   ],
+   "batch": 0,
+   "closed_book": "Cincinnati, Ohio",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the population of Nanjing?",
+   "answer": "8,216,100",
+   "fact": [
+    "Nanjing",
+    "population",
+    "8,216,100"
+   ],
+   "batch": 2,
+   "closed_book": "About 9.5 million",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What instrument does Charlie Musselwhite play?",
+   "answer": "blues harp (harmonica)",
+   "fact": [
+    "Charlie Musselwhite",
+    "occupation",
+    "blues harp player"
+   ],
+   "batch": 5,
+   "closed_book": "Harmonica",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was the European Central Bank established?",
+   "answer": "1998",
+   "fact": [
+    "European Central Bank",
+    "founded_in_year",
+    "1998"
+   ],
+   "batch": 3,
+   "closed_book": "June 1, 1998",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When were the Carolina Panthers founded?",
+   "answer": "1995",
+   "fact": [
+    "Carolina Panthers",
+    "founded_in_year",
+    "1995"
+   ],
+   "batch": 3,
+   "closed_book": "1993",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was the Warsaw Pact founded?",
+   "answer": "1955",
+   "fact": [
+    "Warsaw Pact",
+    "founded_in_year",
+    "1955"
+   ],
+   "batch": 4,
+   "closed_book": "May 1955",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who performed the song You're the Best Thing That Ever Happened to Me?",
+   "answer": "Ray Price",
+   "fact": [
+    "You're the Best Thing That Ever Happened to Me",
+    "performed_by",
+    "Ray Price"
+   ],
+   "batch": 4,
+   "closed_book": "Gladys Knight & the Pips",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When did the Soviet Union dissolve?",
+   "answer": "25 December 1991",
+   "fact": [
+    "Soviet Union",
+    "dissolved_on",
+    "25 December 1991"
+   ],
+   "batch": 5,
+   "closed_book": "December 26, 1991",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was the University of Kansas founded?",
+   "answer": "1865",
+   "fact": [
+    "University of Kansas",
+    "founded_in_year",
+    "1865"
+   ],
+   "batch": 1,
+   "closed_book": "1865",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When did Queen Victoria die?",
+   "answer": "22 January 1901",
+   "fact": [
+    "Queen Victoria",
+    "died_on",
+    "22 January 1901"
+   ],
+   "batch": 3,
+   "closed_book": "22 January 1901",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Steven Spielberg born?",
+   "answer": "Cincinnati, Ohio",
+   "fact": [
+    "Steven Spielberg",
+    "born_in",
+    "Cincinnati, Ohio"
+   ],
+   "batch": 3,
+   "closed_book": "Cincinnati, Ohio",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Beyonc\u00e9 born?",
+   "answer": "Houston, Texas",
+   "fact": [
+    "Beyonc\u00e9",
+    "born_in",
+    "Houston, Texas"
+   ],
+   "batch": 7,
+   "closed_book": "Houston, Texas",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the full name of the USB specification?",
+   "answer": "Universal Serial Bus Micro-USB Cables and Connectors Specification",
+   "fact": [
+    "USB",
+    "specified_by",
+    "Universal Serial Bus Micro-USB Cables and Connectors Specification"
+   ],
+   "batch": 5,
+   "closed_book": "Universal Serial Bus",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the artist of ...Baby One More Time?",
+   "answer": "Britney Spears",
+   "fact": [
+    "...Baby One More Time",
+    "performed_by",
+    "Britney Spears"
+   ],
+   "batch": 6,
+   "closed_book": "Britney Spears",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What are the exact vowel reduction rules in Eastern Catalan?",
+   "answer": "/a e \u025b/ reduce to [\u0259]; /o \u0254 u/ reduce to [u]; /i/ remains distinct",
+   "fact": [
+    "Eastern Catalan",
+    "has_vowel_reduction",
+    "unstressed vowels reduce to three: /a e \u025b/ > [\u0259]; /o \u0254 u/ > [u]; and /i/ remains distinct"
+   ],
+   "batch": 2,
+   "closed_book": "Unstressed a/e/\u025b \u2192 [\u0259], o/\u0254 \u2192 [u]; i/u unchanged.",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was John Lennon born?",
+   "answer": "9 October 1940",
+   "fact": [
+    "John Lennon",
+    "born_on",
+    "9 October 1940"
+   ],
+   "batch": 4,
+   "closed_book": "October 9, 1940",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Lionel Messi born?",
+   "answer": "24 June 1987",
+   "fact": [
+    "Lionel Messi",
+    "born_on",
+    "24 June 1987"
+   ],
+   "batch": 6,
+   "closed_book": "June 24, 1987",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is Mauro Scocco's nationality?",
+   "answer": "Swedish",
+   "fact": [
+    "Mauro Scocco",
+    "nationality",
+    "Swedish"
+   ],
+   "batch": 2,
+   "closed_book": "Swedish",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was the Kalmar Union founded?",
+   "answer": "1397",
+   "fact": [
+    "Kalmar Union",
+    "founded_in_year",
+    "1397"
+   ],
+   "batch": 2,
+   "closed_book": "1397",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Steven Spielberg born?",
+   "answer": "Cincinnati, Ohio",
+   "fact": [
+    "Steven Spielberg",
+    "born_in",
+    "Cincinnati, Ohio"
+   ],
+   "batch": 3,
+   "closed_book": "Cincinnati, Ohio",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Jefferson Davis born?",
+   "answer": "Fairview, Kentucky",
+   "fact": [
+    "Jefferson Davis",
+    "born_in",
+    "Fairview, Kentucky"
+   ],
+   "batch": 1,
+   "closed_book": "Fairview, Kentucky",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the population of Boston?",
+   "answer": "655,884",
+   "fact": [
+    "Boston",
+    "population",
+    "655,884"
+   ],
+   "batch": 4,
+   "closed_book": "about 650,000\u2013675,000",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is the capital of Mexico?",
+   "answer": "Mexico City",
+   "fact": [
+    "Mexico",
+    "capital",
+    "Mexico City"
+   ],
+   "batch": 5,
+   "closed_book": "Mexico City",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the Acura RLX also known as?",
+   "answer": "Honda Legend",
+   "fact": [
+    "Acura RLX",
+    "also_known_as",
+    "Honda Legend"
+   ],
+   "batch": 5,
+   "closed_book": "Honda Legend",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the population of Nashville?",
+   "answer": "601,222",
+   "fact": [
+    "Nashville",
+    "population",
+    "601,222"
+   ],
+   "batch": 0,
+   "closed_book": "About 689,000 (2020 census)",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is the capital of the United States?",
+   "answer": "Washington, D.C.",
+   "fact": [
+    "Washington, D.C.",
+    "capital_of",
+    "United States"
+   ],
+   "batch": 2,
+   "closed_book": "Washington, D.C.",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the National Minimum Drinking Age Act?",
+   "answer": "A federal law that reduced by 10% the federal highway funding of any state that did not have a minimum drinking age of 21.",
+   "fact": [
+    "National Minimum Drinking Age Act",
+    "defined_as",
+    "reduced by 10% the federal highway funding of any state which did not have a minimum drinking age of 21"
+   ],
+   "batch": 3,
+   "closed_book": "1984 U.S. law tying highway funds to a 21-year-old drinking age",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where is NATO headquartered?",
+   "answer": "Haren, Brussels, Belgium",
+   "fact": [
+    "NATO",
+    "headquartered_in",
+    "Haren, Brussels, Belgium"
+   ],
+   "batch": 4,
+   "closed_book": "Brussels, Belgium",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When did Hurricane Katrina occur?",
+   "answer": "August 23, 2005",
+   "fact": [
+    "Hurricane Katrina",
+    "occurred_on",
+    "August 23, 2005"
+   ],
+   "batch": 7,
+   "closed_book": "August 2005",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Where is South Carolina located?",
+   "answer": "United States",
+   "fact": [
+    "South Carolina",
+    "located_in",
+    "United States"
+   ],
+   "batch": 1,
+   "closed_book": "South Carolina is in the southeastern United States.",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who wrote Back to the Future?",
+   "answer": "Robert Zemeckis",
+   "fact": [
+    "Back to the Future",
+    "written_by",
+    "Robert Zemeckis"
+   ],
+   "batch": 1,
+   "closed_book": "Robert Zemeckis and Bob Gale",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What branch of service was John Kerry in?",
+   "answer": "Naval Reserve",
+   "fact": [
+    "John Kerry",
+    "member_of",
+    "Naval Reserve"
+   ],
+   "batch": 2,
+   "closed_book": "U.S. Navy",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is the official language of Israel?",
+   "answer": "Hebrew",
+   "fact": [
+    "Israel",
+    "has_official_language",
+    "Hebrew"
+   ],
+   "batch": 0,
+   "closed_book": "Hebrew",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "In which country is New York City located?",
+   "answer": "United States",
+   "fact": [
+    "New York City",
+    "located_in",
+    "United States"
+   ],
+   "batch": 2,
+   "closed_book": "United States",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When did The Handmaid's Tale premiere?",
+   "answer": "April 26, 2017",
+   "fact": [
+    "The Handmaid's Tale",
+    "premiered_on",
+    "April 26, 2017"
+   ],
+   "batch": 6,
+   "closed_book": "April 26, 2017",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the population of the city proper of Miami?",
+   "answer": "430,332",
+   "fact": [
+    "Miami",
+    "population",
+    "430,332"
+   ],
+   "batch": 5,
+   "closed_book": "about 450,000",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was Detroit founded?",
+   "answer": "1802",
+   "fact": [
+    "Detroit",
+    "founded_in_year",
+    "1802"
+   ],
+   "batch": 5,
+   "closed_book": "July 24, 1701",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What province is Aqqala County in?",
+   "answer": "Golestan Province",
+   "fact": [
+    "Aqqala County",
+    "located_in",
+    "Golestan Province"
+   ],
+   "batch": 2,
+   "closed_book": "Golestan Province",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When did the Soviet Union break up?",
+   "answer": "25 December 1991",
+   "fact": [
+    "Soviet Union",
+    "dissolved_on",
+    "25 December 1991"
+   ],
+   "batch": 7,
+   "closed_book": "December 1991",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where is Sweden located?",
+   "answer": "Northern Europe",
+   "fact": [
+    "Sweden",
+    "located_in",
+    "Northern Europe"
+   ],
+   "batch": 4,
+   "closed_book": "Northern Europe, Scandinavia",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What language do the Ashkenazi Jews speak?",
+   "answer": "Yiddish",
+   "fact": [
+    "Ashkenazi Jews",
+    "used_for",
+    "Yiddish"
+   ],
+   "batch": 2,
+   "closed_book": "Yiddish (historically), plus local languages today",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the population of Boston?",
+   "answer": "655,884",
+   "fact": [
+    "Boston",
+    "population",
+    "655,884"
+   ],
+   "batch": 1,
+   "closed_book": "about 650,000\u2013675,000",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was Beyonc\u00e9 born?",
+   "answer": "Houston, Texas",
+   "fact": [
+    "Beyonc\u00e9",
+    "born_in",
+    "Houston, Texas"
+   ],
+   "batch": 2,
+   "closed_book": "Houston, Texas",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who founded Warsaw Pact?",
+   "answer": "Soviet Union",
+   "fact": [
+    "Warsaw Pact",
+    "formed_by",
+    "Soviet Union"
+   ],
+   "batch": 7,
+   "closed_book": "Soviet Union",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Dwyane Wade born?",
+   "answer": "January 17, 1982",
+   "fact": [
+    "Dwyane Wade",
+    "born_on",
+    "January 17, 1982"
+   ],
+   "batch": 3,
+   "closed_book": "January 17, 1982",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When did the episode \"Lessons (Star Trek: The Next Generation)\" first air?",
+   "answer": "April 5, 1993",
+   "fact": [
+    "Lessons (Star Trek: The Next Generation)",
+    "released_on",
+    "April 5, 1993"
+   ],
+   "batch": 1,
+   "closed_book": "April 5, 1993",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who created The Handmaid's Tale?",
+   "answer": "Bruce Miller",
+   "fact": [
+    "The Handmaid's Tale",
+    "created_by",
+    "Bruce Miller"
+   ],
+   "batch": 3,
+   "closed_book": "Margaret Atwood",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the population of Aqqala County?",
+   "answer": "109,440",
+   "fact": [
+    "Aqqala County",
+    "population",
+    "109,440"
+   ],
+   "batch": 2,
+   "closed_book": "About 132,000 (2016 census)",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was John Kerry born?",
+   "answer": "Aurora, Colorado",
+   "fact": [
+    "John Kerry",
+    "born_in",
+    "Aurora, Colorado"
+   ],
+   "batch": 2,
+   "closed_book": "Aurora, Colorado",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the population of Richmond, Virginia?",
+   "answer": "197,790",
+   "fact": [
+    "Richmond, Virginia",
+    "population",
+    "197,790"
+   ],
+   "batch": 0,
+   "closed_book": "about 230,000",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was Beyonc\u00e9 born?",
+   "answer": "Houston, Texas",
+   "fact": [
+    "Beyonc\u00e9",
+    "born_in",
+    "Houston, Texas"
+   ],
+   "batch": 1,
+   "closed_book": "Houston, Texas",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Peyton List (actress, born 1998) born?",
+   "answer": "April 6, 1998",
+   "fact": [
+    "Peyton List",
+    "born_on",
+    "April 6, 1998"
+   ],
+   "batch": 3,
+   "closed_book": "April 6, 1998",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is United States Constitution?",
+   "answer": "the nation's frame of government",
+   "fact": [
+    "the United States Constitution",
+    "defined_as",
+    "the nation's frame of government"
+   ],
+   "batch": 0,
+   "closed_book": "supreme law of the United States",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the population of Nanjing?",
+   "answer": "8.11 million",
+   "fact": [
+    "Nanjing",
+    "population",
+    "8.11 million"
+   ],
+   "batch": 3,
+   "closed_book": "About 9.5 million",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was Beyonc\u00e9 born?",
+   "answer": "Houston, Texas",
+   "fact": [
+    "Beyonc\u00e9",
+    "born_in",
+    "Houston, Texas"
+   ],
+   "batch": 5,
+   "closed_book": "Houston, Texas",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the architectural style of the Gresham Palace?",
+   "answer": "Art Nouveau",
+   "fact": [
+    "Gresham Palace",
+    "has_genre",
+    "Art Nouveau architecture"
+   ],
+   "batch": 1,
+   "closed_book": "Art Nouveau (Secessionist)",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was John Lennon born?",
+   "answer": "9 October 1940",
+   "fact": [
+    "John Lennon",
+    "born_on",
+    "9 October 1940"
+   ],
+   "batch": 1,
+   "closed_book": "October 9, 1940",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is the Portugal located?",
+   "answer": "Iberian peninsula",
+   "fact": [
+    "Portugal",
+    "located_in",
+    "Iberian peninsula"
+   ],
+   "batch": 2,
+   "closed_book": "Southwestern Europe",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was the the Beatles band formed?",
+   "answer": "Liverpool",
+   "fact": [
+    "The Beatles",
+    "founded_in",
+    "Liverpool"
+   ],
+   "batch": 8,
+   "closed_book": "Liverpool, England",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the birthplace of Avicenna?",
+   "answer": "Af\u0161ana",
+   "fact": [
+    "Avicenna",
+    "born_in",
+    "Af\u0161ana"
+   ],
+   "batch": 2,
+   "closed_book": "Afshana, near Bukhara",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was the Scion founded?",
+   "answer": "2003",
+   "fact": [
+    "Scion",
+    "founded_in_year",
+    "2003"
+   ],
+   "batch": 0,
+   "closed_book": "2002",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Ichiro Suzuki born?",
+   "answer": "October 22, 1973",
+   "fact": [
+    "Ichiro Suzuki",
+    "born_on",
+    "October 22, 1973"
+   ],
+   "batch": 2,
+   "closed_book": "October 22, 1974",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When did Alexander the Great die?",
+   "answer": "323 BC",
+   "fact": [
+    "Alexander the Great",
+    "died_on",
+    "323 BC"
+   ],
+   "batch": 0,
+   "closed_book": "323 BC",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where are the Jews located?",
+   "answer": "Israel",
+   "fact": [
+    "Jews",
+    "located_in",
+    "Israel"
+   ],
+   "batch": 4,
+   "closed_book": "Worldwide, especially Israel and the U.S.",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Linda Cardellini born?",
+   "answer": "June 25, 1975",
+   "fact": [
+    "Linda Cardellini",
+    "born_on",
+    "June 25, 1975"
+   ],
+   "batch": 5,
+   "closed_book": "June 25, 1975",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What are the specific phonological changes that Catalan language underwent?",
+   "answer": "Unstressed vowels reduce to three: /a e \u025b/ > [\u0259], /o \u0254 u/ > [u], and /i/ remains distinct.",
+   "fact": [
+    "Catalan language",
+    "has_vowel_reduction",
+    "unstressed vowels reduce to three: /a e \u025b/ > [\u0259]; /o \u0254 u/ > [u]; /i/ remains distinct"
+   ],
+   "batch": 2,
+   "closed_book": "vowel reduction, final vowel loss, final devoicing, palatalization",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is Australian Capital Territory located?",
+   "answer": "Australia",
+   "fact": [
+    "Australian Capital Territory",
+    "located_in",
+    "Australia"
+   ],
+   "batch": 3,
+   "closed_book": "Southeastern Australia, bordered by New South Wales",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Josh Radnor born?",
+   "answer": "July 29, 1974",
+   "fact": [
+    "Josh Radnor",
+    "born_on",
+    "July 29, 1974"
+   ],
+   "batch": 4,
+   "closed_book": "July 29, 1974",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What country is Nanjing located in?",
+   "answer": "China",
+   "fact": [
+    "Nanjing",
+    "located_in",
+    "China"
+   ],
+   "batch": 2,
+   "closed_book": "China",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was the Mexico located?",
+   "answer": "North America",
+   "fact": [
+    "Mexico",
+    "located_in",
+    "North America"
+   ],
+   "batch": 7,
+   "closed_book": "North America",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When did International Day of the Girl Child take place?",
+   "answer": "11 October",
+   "fact": [
+    "International Day of the Girl Child",
+    "released_on",
+    "11 October"
+   ],
+   "batch": 3,
+   "closed_book": "October 11",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was the Dell founded?",
+   "answer": "1991",
+   "fact": [
+    "Dell",
+    "founded_in_year",
+    "1991"
+   ],
+   "batch": 6,
+   "closed_book": "1984",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When did Queen Elizabeth II reign?",
+   "answer": "From 6 February 1952",
+   "fact": [
+    "Queen Elizabeth II",
+    "held_office",
+    "6 February 1952"
+   ],
+   "batch": 2,
+   "closed_book": "1952\u20132022",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is Boston located?",
+   "answer": "North Atlantic",
+   "fact": [
+    "Boston",
+    "located_on",
+    "North Atlantic"
+   ],
+   "batch": 8,
+   "closed_book": "Massachusetts, USA",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the successor of the Acura RLX?",
+   "answer": "Acura RL",
+   "fact": [
+    "Acura RLX",
+    "succeeded_by",
+    "Acura RL"
+   ],
+   "batch": 5,
+   "closed_book": "Acura TLX",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was John Kerry born?",
+   "answer": "Aurora, Colorado",
+   "fact": [
+    "John Kerry",
+    "born_in",
+    "Aurora, Colorado"
+   ],
+   "batch": 3,
+   "closed_book": "Aurora, Colorado",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was the Final Four held?",
+   "answer": "April 2, 2018",
+   "fact": [
+    "Final Four",
+    "occurred_on",
+    "April 2, 2018"
+   ],
+   "batch": 5,
+   "closed_book": "Annually in late March or early April",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What was James Cottriall's nationality?",
+   "answer": "English",
+   "fact": [
+    "James Cottriall",
+    "nationality",
+    "English"
+   ],
+   "batch": 2,
+   "closed_book": "British",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was Lost produced?",
+   "answer": "Hawaii Film Studio",
+   "fact": [
+    "Lost",
+    "production_moved_to",
+    "Hawaii Film Studio"
+   ],
+   "batch": 3,
+   "closed_book": "Hawaii, United States",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the area of New York City?",
+   "answer": "468.484 square miles (1,213.37 km2)",
+   "fact": [
+    "New York City",
+    "has_area",
+    "468.484 square miles (1,213.37 km2)"
+   ],
+   "batch": 2,
+   "closed_book": "469 square miles",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the national affiliation of the Conservative Party?",
+   "answer": "United Kingdom",
+   "fact": [
+    "Conservative Party",
+    "located_in",
+    "United Kingdom"
+   ],
+   "batch": 1,
+   "closed_book": "British",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the population of Nanjing?",
+   "answer": "8.11 million",
+   "fact": [
+    "Nanjing",
+    "population",
+    "8.11 million"
+   ],
+   "batch": 3,
+   "closed_book": "About 9.5 million",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Back to the Future released?",
+   "answer": "July 3, 1985",
+   "fact": [
+    "Back to the Future",
+    "released_on",
+    "July 3, 1985"
+   ],
+   "batch": 3,
+   "closed_book": "July 3, 1985",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was Lionel Messi born?",
+   "answer": "Rosario, Argentina",
+   "fact": [
+    "Lionel Messi",
+    "born_in",
+    "Rosario, Argentina"
+   ],
+   "batch": 6,
+   "closed_book": "Rosario, Argentina",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What was the Great Vowel Shift?",
+   "answer": "A series of changes in the pronunciation of the English language",
+   "fact": [
+    "Great Vowel Shift",
+    "defined_as",
+    "series of changes in the pronunciation of the English language"
+   ],
+   "batch": 1,
+   "closed_book": "A major historical change in English long vowel pronunciation.",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the release date of 'I Can Only Imagine'?",
+   "answer": "2001",
+   "fact": [
+    "I Can Only Imagine",
+    "released_in_year",
+    "2001"
+   ],
+   "batch": 2,
+   "closed_book": "March 16, 2018",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When did the Battle of Actium throughout the Old World occur?",
+   "answer": "31 BC",
+   "fact": [
+    "Battle of Actium",
+    "occurred_on",
+    "31 BC"
+   ],
+   "batch": 7,
+   "closed_book": "31 BC",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the full name of Beyonc\u00e9?",
+   "answer": "Beyonc\u00e9 Giselle Knowles-Carter",
+   "fact": [
+    "Beyonc\u00e9",
+    "full_name",
+    "Beyonc\u00e9 Giselle Knowles - Carter"
+   ],
+   "batch": 3,
+   "closed_book": "Beyonc\u00e9 Giselle Knowles-Carter",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was the NATO headquartered?",
+   "answer": "Haren, Brussels, Belgium",
+   "fact": [
+    "NATO",
+    "headquartered_in",
+    "Haren, Brussels, Belgium"
+   ],
+   "batch": 3,
+   "closed_book": "Brussels, Belgium",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Athanasius of Alexandria born?",
+   "answer": "297",
+   "fact": [
+    "Athanasius of Alexandria",
+    "born_in_year",
+    "297"
+   ],
+   "batch": 2,
+   "closed_book": "c. 296\u2013298 AD",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What causes Black Death?",
+   "answer": "Yersinia pestis",
+   "fact": [
+    "Black Death",
+    "created_by",
+    "Yersinia pestis"
+   ],
+   "batch": 6,
+   "closed_book": "*Yersinia pestis* bacterium",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is New York City located?",
+   "answer": "United States",
+   "fact": [
+    "New York City",
+    "located_in",
+    "United States"
+   ],
+   "batch": 7,
+   "closed_book": "New York State, USA",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the population of Saudi Arabia?",
+   "answer": "33 million (2017)",
+   "fact": [
+    "Saudi Arabia",
+    "population",
+    "33 million (2017)"
+   ],
+   "batch": 5,
+   "closed_book": "About 36 million",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is the Boston?",
+   "answer": "Massachusetts",
+   "fact": [
+    "Boston",
+    "located_in",
+    "Massachusetts"
+   ],
+   "batch": 4,
+   "closed_book": "Massachusetts, USA",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Francis Bacon born?",
+   "answer": "22 January 1561",
+   "fact": [
+    "Francis Bacon",
+    "born_on",
+    "22 January 1561"
+   ],
+   "batch": 2,
+   "closed_book": "22 January 1561",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was My Fair Lady released?",
+   "answer": "1962",
+   "fact": [
+    "My Fair Lady",
+    "released_in_year",
+    "1962"
+   ],
+   "batch": 1,
+   "closed_book": "October 21, 1964",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the nationality of Beyonc\u00e9?",
+   "answer": "American",
+   "fact": [
+    "Beyonc\u00e9",
+    "has_nationality",
+    "American"
+   ],
+   "batch": 1,
+   "closed_book": "American",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was George Berkeley born?",
+   "answer": "1685",
+   "fact": [
+    "George Berkeley",
+    "born_in_year",
+    "1685"
+   ],
+   "batch": 8,
+   "closed_book": "March 12, 1685",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is the Sicily located?",
+   "answer": "Italy",
+   "fact": [
+    "Sicily",
+    "located_in",
+    "Italy"
+   ],
+   "batch": 2,
+   "closed_book": "Southern Italy",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the United States Constitution?",
+   "answer": "the nation's frame of government",
+   "fact": [
+    "the United States Constitution",
+    "defined_as",
+    "the nation's frame of government"
+   ],
+   "batch": 2,
+   "closed_book": "supreme law and framework of U.S. government",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the capital of India?",
+   "answer": "New Delhi",
+   "fact": [
+    "New Delhi",
+    "capital",
+    "India"
+   ],
+   "batch": 4,
+   "closed_book": "New Delhi",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Let It Bleed released?",
+   "answer": "1969",
+   "fact": [
+    "Let It Bleed",
+    "released_in_year",
+    "1969"
+   ],
+   "batch": 1,
+   "closed_book": "December 5, 1969",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was Lionel Messi born?",
+   "answer": "Rosario, Argentina",
+   "fact": [
+    "Lionel Messi",
+    "born_in",
+    "Rosario, Argentina"
+   ],
+   "batch": 2,
+   "closed_book": "Rosario, Argentina",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Warsaw Pact founded?",
+   "answer": "1955",
+   "fact": [
+    "Warsaw Pact",
+    "founded_in_year",
+    "1955"
+   ],
+   "batch": 1,
+   "closed_book": "1955",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Jefferson Davis born?",
+   "answer": "June 3, 1808",
+   "fact": [
+    "Jefferson Davis",
+    "born_on",
+    "June 3, 1808"
+   ],
+   "batch": 5,
+   "closed_book": "June 3, 1808",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Peter Ostrum born?",
+   "answer": "November 1957",
+   "fact": [
+    "Peter Ostrum",
+    "born_on",
+    "November 1957"
+   ],
+   "batch": 0,
+   "closed_book": "November 1, 1957",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was the Buckingham Palace constructed?",
+   "answer": "1703",
+   "fact": [
+    "Buckingham Palace",
+    "built_in_year",
+    "1703"
+   ],
+   "batch": 3,
+   "closed_book": "1703 (as Buckingham House)",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was the Battle of Verdun fought?",
+   "answer": "Verdun-sur-Meuse",
+   "fact": [
+    "Battle of Verdun",
+    "located_in",
+    "Verdun-sur-Meuse"
+   ],
+   "batch": 2,
+   "closed_book": "Near Verdun, France",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Ex on the Beach released?",
+   "answer": "20 June 2017",
+   "fact": [
+    "Ex on the Beach",
+    "premiered_on",
+    "20 June 2017"
+   ],
+   "batch": 0,
+   "closed_book": "April 2014",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the capital of Togo?",
+   "answer": "Lom\u00e9",
+   "fact": [
+    "Togo",
+    "capital",
+    "Lom\u00e9"
+   ],
+   "batch": 2,
+   "closed_book": "Lom\u00e9",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When did the Battle of Iwo Jima take place?",
+   "answer": "19 February -- 26 March 1945",
+   "fact": [
+    "Battle of Iwo Jima",
+    "occurred_on",
+    "19 February -- 26 March 1945"
+   ],
+   "batch": 5,
+   "closed_book": "February\u2013March 1945",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When did the Battle of Actium occur?",
+   "answer": "31 BC",
+   "fact": [
+    "Battle of Actium",
+    "occurred_on",
+    "31 BC"
+   ],
+   "batch": 7,
+   "closed_book": "31 BC",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the OECD?",
+   "answer": "Organisation for Economic Co-operation and Development",
+   "fact": [
+    "OECD",
+    "full_name",
+    "Organisation for Economic Co-operation and Development"
+   ],
+   "batch": 2,
+   "closed_book": "An international economic policy organization",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the population of Nanjing?",
+   "answer": "8,216,100",
+   "fact": [
+    "Nanjing",
+    "population",
+    "8,216,100"
+   ],
+   "batch": 2,
+   "closed_book": "About 9.5 million",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the population of Cayman Islands?",
+   "answer": "60,765",
+   "fact": [
+    "Cayman Islands",
+    "population",
+    "60,765"
+   ],
+   "batch": 4,
+   "closed_book": "About 70,000",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who sang the song 'You're the Best Thing That Ever Happened to Me'?",
+   "answer": "Ray Price",
+   "fact": [
+    "You're the Best Thing That Ever Happened to Me",
+    "performed_by",
+    "Ray Price"
+   ],
+   "batch": 4,
+   "closed_book": "Gladys Knight & the Pips",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the birth date of Beyonc\u00e9?",
+   "answer": "September 4, 1981",
+   "fact": [
+    "Beyonc\u00e9",
+    "born_on",
+    "September 4, 1981"
+   ],
+   "batch": 5,
+   "closed_book": "September 4, 1981",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was John Kerry born?",
+   "answer": "Aurora, Colorado",
+   "fact": [
+    "John Kerry",
+    "born_in",
+    "Aurora, Colorado"
+   ],
+   "batch": 2,
+   "closed_book": "Aurora, Colorado",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Gone with the Wind released?",
+   "answer": "1939",
+   "fact": [
+    "Gone with the Wind",
+    "released_in_year",
+    "1939"
+   ],
+   "batch": 2,
+   "closed_book": "1939",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Beyonc\u00e9 born?",
+   "answer": "September 4, 1981",
+   "fact": [
+    "Beyonc\u00e9",
+    "born_on",
+    "September 4, 1981"
+   ],
+   "batch": 1,
+   "closed_book": "September 4, 1981",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was Charles Mingus born?",
+   "answer": "Nogales, Arizona",
+   "fact": [
+    "Charles Mingus",
+    "born_in",
+    "Nogales, Arizona"
+   ],
+   "batch": 4,
+   "closed_book": "Nogales, Arizona",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was the Warsaw Pact founded?",
+   "answer": "1955",
+   "fact": [
+    "Warsaw Pact",
+    "founded_in_year",
+    "1955"
+   ],
+   "batch": 2,
+   "closed_book": "May 1955",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the Catalan language language also known as?",
+   "answer": "Valencian",
+   "fact": [
+    "Catalan language",
+    "also_known_as",
+    "Valencian"
+   ],
+   "batch": 1,
+   "closed_book": "Valencian",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the capital of Soviet Union?",
+   "answer": "Moscow",
+   "fact": [
+    "Moscow",
+    "capital_of",
+    "Soviet Union"
+   ],
+   "batch": 5,
+   "closed_book": "Moscow",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was the Black Death located?",
+   "answer": "Eurasia",
+   "fact": [
+    "Black Death",
+    "located_in",
+    "Eurasia"
+   ],
+   "batch": 6,
+   "closed_book": "Europe, Asia, and North Africa",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is the headquarters of NATO?",
+   "answer": "Haren, Brussels, Belgium",
+   "fact": [
+    "NATO",
+    "headquartered_in",
+    "Haren, Brussels, Belgium"
+   ],
+   "batch": 2,
+   "closed_book": "Brussels, Belgium",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is the British East India Company based?",
+   "answer": "India",
+   "fact": [
+    "British East India Company",
+    "located_in",
+    "India"
+   ],
+   "batch": 6,
+   "closed_book": "London",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who leads Everton F.C.?",
+   "answer": "Roberto Mart\u00ednez",
+   "fact": [
+    "Everton F.C.",
+    "current_manager",
+    "Roberto Mart\u00ednez"
+   ],
+   "batch": 6,
+   "closed_book": "David Moyes (manager)",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is Nanjing located?",
+   "answer": "China",
+   "fact": [
+    "Nanjing",
+    "located_in",
+    "China"
+   ],
+   "batch": 3,
+   "closed_book": "Eastern China, Jiangsu Province",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the release year of the TV show American Idol?",
+   "answer": "2004",
+   "fact": [
+    "American Idol",
+    "premiered_on",
+    "January 19, 2004"
+   ],
+   "batch": 5,
+   "closed_book": "2002",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the Szlachta?",
+   "answer": "A legally privileged noble class",
+   "fact": [
+    "Szlachta",
+    "is_a",
+    "legally privileged noble class"
+   ],
+   "batch": 3,
+   "closed_book": "Polish noble class",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the birth date of Philippe Petit?",
+   "answer": "13 August 1949",
+   "fact": [
+    "Philippe Petit",
+    "born_on",
+    "13 August 1949"
+   ],
+   "batch": 7,
+   "closed_book": "August 13, 1949",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who founded Warsaw Pact?",
+   "answer": "Soviet Union",
+   "fact": [
+    "Warsaw Pact",
+    "formed_by",
+    "Soviet Union"
+   ],
+   "batch": 3,
+   "closed_book": "Soviet Union",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Alyson Hannigan born?",
+   "answer": "March 24, 1974",
+   "fact": [
+    "Alyson Hannigan",
+    "born_on",
+    "March 24, 1974"
+   ],
+   "batch": 2,
+   "closed_book": "March 24, 1974",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the location of the 2018 FIFA World Cup?",
+   "answer": "Russia",
+   "fact": [
+    "2018 FIFA World Cup",
+    "located_in",
+    "Russia"
+   ],
+   "batch": 3,
+   "closed_book": "Russia",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When did The Handmaid's Tale first air?",
+   "answer": "April 26, 2017",
+   "fact": [
+    "The Handmaid's Tale",
+    "premiered_on",
+    "April 26, 2017"
+   ],
+   "batch": 3,
+   "closed_book": "April 26, 2017",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is New York City located?",
+   "answer": "United States",
+   "fact": [
+    "New York City",
+    "located_in",
+    "United States"
+   ],
+   "batch": 6,
+   "closed_book": "New York State, USA",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who wrote Pocahontas?",
+   "answer": "Alan Menken and Stephen Schwartz",
+   "fact": [
+    "Pocahontas",
+    "written_by",
+    "Alan Menken"
+   ],
+   "batch": 1,
+   "closed_book": "Disney film written by Carl Binder, Susannah Grant, and Philip LaZebnik",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who was William Weld?",
+   "answer": "Governor",
+   "fact": [
+    "William Weld",
+    "held_position",
+    "Governor"
+   ],
+   "batch": 5,
+   "closed_book": "Former Governor of Massachusetts",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was Beyonc\u00e9 born?",
+   "answer": "Houston, Texas",
+   "fact": [
+    "Beyonc\u00e9",
+    "born_in",
+    "Houston, Texas"
+   ],
+   "batch": 1,
+   "closed_book": "Houston, Texas",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Anton Zeilinger born?",
+   "answer": "20 May 1945",
+   "fact": [
+    "Anton Zeilinger",
+    "born_on",
+    "20 May 1945"
+   ],
+   "batch": 0,
+   "closed_book": "May 20, 1945",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the scientific name of the bacterium that causes Black Death?",
+   "answer": "Yersinia pestis",
+   "fact": [
+    "Black Death",
+    "created_by",
+    "Yersinia pestis"
+   ],
+   "batch": 6,
+   "closed_book": "Yersinia pestis",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the capital of the province of Golestan Province?",
+   "answer": "Gorgan",
+   "fact": [
+    "Golestan Province",
+    "capital",
+    "Gorgan"
+   ],
+   "batch": 1,
+   "closed_book": "Gorgan",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the area of United States?",
+   "answer": "3.8 million square miles (9.8 million km)",
+   "fact": [
+    "United States",
+    "area",
+    "3.8 million square miles (9.8 million km)"
+   ],
+   "batch": 0,
+   "closed_book": "About 3.8 million square miles",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When did the American Revolutionary War take place?",
+   "answer": "1775 -- 1783",
+   "fact": [
+    "American Revolutionary War",
+    "occurred_on",
+    "1775 -- 1783"
+   ],
+   "batch": 8,
+   "closed_book": "1775\u20131783",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was New York City founded?",
+   "answer": "1624",
+   "fact": [
+    "New York City",
+    "founded_in_year",
+    "1624"
+   ],
+   "batch": 3,
+   "closed_book": "1624 (New Amsterdam)",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was the Russian Civil War held?",
+   "answer": "Within the former Russian Empire",
+   "fact": [
+    "Russian Civil War",
+    "defined_as",
+    "multi-party war that occurred within the former Russian Empire after the Russian provisional government collapsed and the Soviets under the domination of the Bolshevik party assumed power"
+   ],
+   "batch": 6,
+   "closed_book": "Across the former Russian Empire",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What was the Black Death?",
+   "answer": "A pandemic",
+   "fact": [
+    "Black Death",
+    "is_a",
+    "pandemic"
+   ],
+   "batch": 6,
+   "closed_book": "A deadly 14th-century bubonic plague pandemic",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who originally performed 'I Can Only Imagine'?",
+   "answer": "MercyMe",
+   "fact": [
+    "I Can Only Imagine (MercyMe song)",
+    "performed_by",
+    "MercyMe"
+   ],
+   "batch": 2,
+   "closed_book": "MercyMe",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Republican Party founded?",
+   "answer": "1854",
+   "fact": [
+    "Republican Party",
+    "founded_in_year",
+    "1854"
+   ],
+   "batch": 1,
+   "closed_book": "1854",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is Minneapolis located?",
+   "answer": "Minnesota",
+   "fact": [
+    "Minneapolis",
+    "located_in",
+    "Minnesota"
+   ],
+   "batch": 3,
+   "closed_book": "Minnesota, United States",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was George Berkeley born?",
+   "answer": "1685",
+   "fact": [
+    "George Berkeley",
+    "born_in_year",
+    "1685"
+   ],
+   "batch": 3,
+   "closed_book": "March 12, 1685",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the nationality of Matthieu Chedid?",
+   "answer": "French",
+   "fact": [
+    "Matthieu Chedid",
+    "has_nationality",
+    "French"
+   ],
+   "batch": 6,
+   "closed_book": "French",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was LeBron James born?",
+   "answer": "December 30, 1984",
+   "fact": [
+    "LeBron James",
+    "born_on",
+    "December 30, 1984"
+   ],
+   "batch": 2,
+   "closed_book": "December 30, 1984",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is Miami located?",
+   "answer": "Florida",
+   "fact": [
+    "Miami",
+    "located_in",
+    "Florida"
+   ],
+   "batch": 1,
+   "closed_book": "Miami, Florida, USA",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was You're the Best Thing That Ever Happened to Me released?",
+   "answer": "1973",
+   "fact": [
+    "You're the Best Thing That Ever Happened to Me",
+    "released_in_year",
+    "1973"
+   ],
+   "batch": 4,
+   "closed_book": "1974",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is John Lennon's occupation?",
+   "answer": "musician",
+   "fact": [
+    "John Lennon",
+    "occupation",
+    "musician"
+   ],
+   "batch": 1,
+   "closed_book": "Musician and singer-songwriter",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Premier League founded?",
+   "answer": "20 February 1992",
+   "fact": [
+    "Premier League",
+    "founded_on",
+    "20 February 1992"
+   ],
+   "batch": 4,
+   "closed_book": "20 February 1992",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Willy Wonka & the Chocolate Factory released?",
+   "answer": "1971",
+   "fact": [
+    "Willy Wonka & the Chocolate Factory",
+    "released_in_year",
+    "1971"
+   ],
+   "batch": 3,
+   "closed_book": "June 30, 1971",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who are the members of Papa Roach?",
+   "answer": "Jacoby Shaddix",
+   "fact": [
+    "Papa Roach",
+    "has_member",
+    "Jacoby Shaddix"
+   ],
+   "batch": 2,
+   "closed_book": "Jacoby Shaddix, Jerry Horton, Tobin Esperance, Tony Palermo",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was Alyson Hannigan born?",
+   "answer": "Washington, D.C.",
+   "fact": [
+    "Alyson Hannigan",
+    "born_in",
+    "Washington, D.C."
+   ],
+   "batch": 4,
+   "closed_book": "Washington, D.C.",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is New York City located?",
+   "answer": "United States",
+   "fact": [
+    "New York City",
+    "located_in",
+    "United States"
+   ],
+   "batch": 2,
+   "closed_book": "New York State, USA",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the area of Wilkes Land?",
+   "answer": "2,600,000 km\u00b2",
+   "fact": [
+    "Wilkes Land",
+    "has_area",
+    "2,600,000 km\u00b2"
+   ],
+   "batch": 1,
+   "closed_book": "About 2.6 million km\u00b2",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the birthplace of John Kerry?",
+   "answer": "Aurora, Colorado",
+   "fact": [
+    "John Kerry",
+    "born_in",
+    "Aurora, Colorado"
+   ],
+   "batch": 0,
+   "closed_book": "Aurora, Colorado",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Brian Dunkleman born?",
+   "answer": "September 25, 1971",
+   "fact": [
+    "Brian Dunkleman",
+    "born_on",
+    "September 25, 1971"
+   ],
+   "batch": 0,
+   "closed_book": "September 25, 1971",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What country is New York City located in?",
+   "answer": "United States",
+   "fact": [
+    "New York City",
+    "located_in",
+    "United States"
+   ],
+   "batch": 6,
+   "closed_book": "United States",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Colton Underwood born?",
+   "answer": "January 26, 1992",
+   "fact": [
+    "Colton Underwood",
+    "born_on",
+    "January 26, 1992"
+   ],
+   "batch": 0,
+   "closed_book": "January 26, 1992",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the population of San Diego?",
+   "answer": "1,307,402",
+   "fact": [
+    "San Diego",
+    "population",
+    "1,307,402"
+   ],
+   "batch": 6,
+   "closed_book": "about 1.4 million",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was Beyonc\u00e9 born?",
+   "answer": "Houston, Texas",
+   "fact": [
+    "Beyonc\u00e9",
+    "born_in",
+    "Houston, Texas"
+   ],
+   "batch": 1,
+   "closed_book": "Houston, Texas",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who created the television series \"Malcolm in the Middle\"?",
+   "answer": "Linwood Boomer",
+   "fact": [
+    "Linwood Boomer",
+    "created_by",
+    "Malcolm in the Middle"
+   ],
+   "batch": 0,
+   "closed_book": "Linwood Boomer",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was the Governor-General of India position established?",
+   "answer": "20 October 1774",
+   "fact": [
+    "Governor-General of India",
+    "established_in_year",
+    "20 October 1774"
+   ],
+   "batch": 4,
+   "closed_book": "1773",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When did Queen Victoria die?",
+   "answer": "22 January 1901",
+   "fact": [
+    "Queen Victoria",
+    "died_on",
+    "22 January 1901"
+   ],
+   "batch": 0,
+   "closed_book": "22 January 1901",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was James Buchanan born?",
+   "answer": "April 23, 1791",
+   "fact": [
+    "James Buchanan",
+    "born_on",
+    "April 23, 1791"
+   ],
+   "batch": 3,
+   "closed_book": "April 23, 1791",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Vatican City founded?",
+   "answer": "1929",
+   "fact": [
+    "Vatican City",
+    "established_in_year",
+    "1929"
+   ],
+   "batch": 4,
+   "closed_book": "February 11, 1929",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was the Armenia created?",
+   "answer": "1918",
+   "fact": [
+    "Armenia",
+    "founded_in_year",
+    "1918"
+   ],
+   "batch": 1,
+   "closed_book": "Ancient kingdom 321 BCE; modern republic 1991",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was Antonio Vivaldi born?",
+   "answer": "Venice",
+   "fact": [
+    "Antonio Vivaldi",
+    "born_in",
+    "Venice"
+   ],
+   "batch": 1,
+   "closed_book": "Venice, Italy",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Atlanta Braves founded?",
+   "answer": "1876",
+   "fact": [
+    "Atlanta Braves",
+    "founded_in_year",
+    "1876"
+   ],
+   "batch": 2,
+   "closed_book": "1871",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was John Cabot born?",
+   "answer": "c. 1450",
+   "fact": [
+    "John Cabot",
+    "born_in_year",
+    "c. 1450"
+   ],
+   "batch": 0,
+   "closed_book": "c. 1450",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was the Black Death established?",
+   "answer": "1347 to 1351",
+   "fact": [
+    "Black Death",
+    "occurred_on",
+    "1347 to 1351"
+   ],
+   "batch": 6,
+   "closed_book": "1347\u20131351",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When did Lessons (Star Trek: The Next Generation) first air?",
+   "answer": "April 5, 1993",
+   "fact": [
+    "Lessons (Star Trek: The Next Generation)",
+    "released_on",
+    "April 5, 1993"
+   ],
+   "batch": 1,
+   "closed_book": "February 1, 1993",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When did United States gain independence?",
+   "answer": "July 4, 1776",
+   "fact": [
+    "United States",
+    "occurred_on",
+    "July 4, 1776"
+   ],
+   "batch": 4,
+   "closed_book": "July 4, 1776",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is West Coast of the United States located?",
+   "answer": "Along the coastline where the contiguous Western United States meets the North Pacific Ocean",
+   "fact": [
+    "West Coast of the United States",
+    "defined_as",
+    "the coastline along which the contiguous Western United States meets the North Pacific Ocean"
+   ],
+   "batch": 4,
+   "closed_book": "It generally includes the states of California, Oregon, and Washington. Alaska and Hawaii are sometimes included as western coastal states, but the term usually refers to the contiguous Pacific coast.",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When did Queen Victoria die?",
+   "answer": "22 January 1901",
+   "fact": [
+    "Queen Victoria",
+    "died_on",
+    "22 January 1901"
+   ],
+   "batch": 0,
+   "closed_book": "22 January 1901",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was the New South Wales founded?",
+   "answer": "1788",
+   "fact": [
+    "New South Wales",
+    "founded_in_year",
+    "1788"
+   ],
+   "batch": 1,
+   "closed_book": "1788",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Up All Night originally released?",
+   "answer": "22 May 2006",
+   "fact": [
+    "Up All Night",
+    "released_on",
+    "22 May 2006"
+   ],
+   "batch": 1,
+   "closed_book": "11 November 2011",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Charlemagne born?",
+   "answer": "2 April 742",
+   "fact": [
+    "Charlemagne",
+    "born_on",
+    "2 April 742"
+   ],
+   "batch": 6,
+   "closed_book": "April 2, 742 (traditional)",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the atomic number of uranium?",
+   "answer": "92",
+   "fact": [
+    "Uranium",
+    "has_atomic_number",
+    "92"
+   ],
+   "batch": 2,
+   "closed_book": "92",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was The Handmaid's Tale originally released?",
+   "answer": "April 26, 2017",
+   "fact": [
+    "The Handmaid's Tale",
+    "premiered_on",
+    "April 26, 2017"
+   ],
+   "batch": 6,
+   "closed_book": "1985",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was the Black Monday (1987) first observed?",
+   "answer": "Hong Kong",
+   "fact": [
+    "Black Monday (1987)",
+    "originated_in",
+    "Hong Kong"
+   ],
+   "batch": 2,
+   "closed_book": "New York Stock Exchange",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Dwyane Wade born?",
+   "answer": "January 17, 1982",
+   "fact": [
+    "Dwyane Wade",
+    "born_on",
+    "January 17, 1982"
+   ],
+   "batch": 1,
+   "closed_book": "January 17, 1982",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is Missouri located?",
+   "answer": "USA",
+   "fact": [
+    "Missouri",
+    "located_in",
+    "USA"
+   ],
+   "batch": 3,
+   "closed_book": "Central United States (Midwest)",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who was James the Just?",
+   "answer": "James the brother of Jesus",
+   "fact": [
+    "James the brother of Jesus",
+    "full_name",
+    "James the Just"
+   ],
+   "batch": 1,
+   "closed_book": "Brother of Jesus and early church leader",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was British Empire founded?",
+   "answer": "1624",
+   "fact": [
+    "British Empire",
+    "founded_in_year",
+    "1624"
+   ],
+   "batch": 2,
+   "closed_book": "No single founding date; evolved from the late 1500s\u20131600s",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Beyonc\u00e9 born?",
+   "answer": "September 4, 1981",
+   "fact": [
+    "Beyonc\u00e9",
+    "born_on",
+    "September 4, 1981"
+   ],
+   "batch": 7,
+   "closed_book": "September 4, 1981",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is Atticus?",
+   "answer": "Atticus is based on Lee's father.",
+   "fact": [
+    "Atticus",
+    "based_on",
+    "Lee's father"
+   ],
+   "batch": 2,
+   "closed_book": "A lawyer in *To Kill a Mockingbird*",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the area of Kansas City, Missouri?",
+   "answer": "319.03 square miles (826.3 km)",
+   "fact": [
+    "Kansas City, Missouri",
+    "has_area",
+    "319.03 square miles (826.3 km)"
+   ],
+   "batch": 2,
+   "closed_book": "about 319 square miles",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which country is New York City located in?",
+   "answer": "United States",
+   "fact": [
+    "New York City",
+    "located_in",
+    "United States"
+   ],
+   "batch": 0,
+   "closed_book": "United States",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When did the French and Indian War occur?",
+   "answer": "1754\u201363",
+   "fact": [
+    "French and Indian War",
+    "occurred_on",
+    "1754\u201363"
+   ],
+   "batch": 5,
+   "closed_book": "1754\u20131763",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who developed Yoshi's Story?",
+   "answer": "Nintendo",
+   "fact": [
+    "Yoshi's Story",
+    "developed_by",
+    "Nintendo"
+   ],
+   "batch": 5,
+   "closed_book": "Nintendo EAD",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the Szlachta?",
+   "answer": "A legally privileged noble class",
+   "fact": [
+    "Szlachta",
+    "is_a",
+    "legally privileged noble class"
+   ],
+   "batch": 0,
+   "closed_book": "Polish noble class",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who developed the ISO 3166 standard standard?",
+   "answer": "International Organization for Standardization",
+   "fact": [
+    "ISO 3166 standard",
+    "published_by",
+    "International Organization for Standardization"
+   ],
+   "batch": 3,
+   "closed_book": "International Organization for Standardization (ISO)",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is Jenna Coleman's nationality?",
+   "answer": "English",
+   "fact": [
+    "Jenna Coleman",
+    "nationality",
+    "English"
+   ],
+   "batch": 0,
+   "closed_book": "British",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When did the American Revolutionary War end?",
+   "answer": "September 3, 1783",
+   "fact": [
+    "American Revolutionary War",
+    "occurred_on",
+    "April 19, 1775 -- September 3, 1783"
+   ],
+   "batch": 7,
+   "closed_book": "1783",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was the USB introduced?",
+   "answer": "January 1996",
+   "fact": [
+    "USB",
+    "introduced_in",
+    "January 1996"
+   ],
+   "batch": 5,
+   "closed_book": "January 1996",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the population of Paris?",
+   "answer": "40,000",
+   "fact": [
+    "Paris",
+    "population",
+    "40,000"
+   ],
+   "batch": 5,
+   "closed_book": "About 2.1 million in the city",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was Charles Mingus born?",
+   "answer": "Nogales, Arizona",
+   "fact": [
+    "Charles Mingus",
+    "born_in",
+    "Nogales, Arizona"
+   ],
+   "batch": 5,
+   "closed_book": "Nogales, Arizona",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is Atlantic City, New Jersey located?",
+   "answer": "South Jersey",
+   "fact": [
+    "Atlantic City, New Jersey",
+    "located_in",
+    "South Jersey"
+   ],
+   "batch": 1,
+   "closed_book": "Southeastern New Jersey coast",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was The Legend of Zelda: Twilight Princess released?",
+   "answer": "November 2006",
+   "fact": [
+    "The Legend of Zelda: Twilight Princess",
+    "released_on",
+    "November 2006"
+   ],
+   "batch": 3,
+   "closed_book": "November 19, 2006 (Wii); December 2, 2006 (GameCube)",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What was the American Revolutionary War also known as?",
+   "answer": "American War of Independence",
+   "fact": [
+    "American Revolutionary War",
+    "also_known_as",
+    "American War of Independence"
+   ],
+   "batch": 8,
+   "closed_book": "American War of Independence",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What was the capital of the Togo?",
+   "answer": "Lom\u00e9",
+   "fact": [
+    "Togo",
+    "capital",
+    "Lom\u00e9"
+   ],
+   "batch": 2,
+   "closed_book": "Lom\u00e9",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was the House of Representatives founded?",
+   "answer": "2015",
+   "fact": [
+    "House of Representatives",
+    "established_in_year",
+    "2015"
+   ],
+   "batch": 7,
+   "closed_book": "March 4, 1789",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who created The Night Shift?",
+   "answer": "Gabe Sachs",
+   "fact": [
+    "The Night Shift",
+    "created_by",
+    "Gabe Sachs"
+   ],
+   "batch": 0,
+   "closed_book": "Gabe Sachs and Jeff Judah",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the capital of Soviet Union?",
+   "answer": "Moscow",
+   "fact": [
+    "Moscow",
+    "capital_of",
+    "Soviet Union"
+   ],
+   "batch": 5,
+   "closed_book": "Moscow",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is Strasbourg located?",
+   "answer": "France",
+   "fact": [
+    "Strasbourg",
+    "part_of",
+    "France"
+   ],
+   "batch": 1,
+   "closed_book": "Northeastern France, near the German border",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the IPod?",
+   "answer": "Apple's first successful handheld device",
+   "fact": [
+    "iPod",
+    "is_a",
+    "Apple's first successful handheld device"
+   ],
+   "batch": 3,
+   "closed_book": "Apple's portable media player",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is Andy Serkis's full name?",
+   "answer": "Andrew Clement Serkis",
+   "fact": [
+    "Andy Serkis",
+    "full_name",
+    "Andrew Clement Serkis"
+   ],
+   "batch": 1,
+   "closed_book": "Andrew Clement Serkis",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who wrote Charlie and the Chocolate Factory?",
+   "answer": "John August",
+   "fact": [
+    "Charlie and the Chocolate Factory",
+    "written_by",
+    "John August"
+   ],
+   "batch": 6,
+   "closed_book": "Roald Dahl",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When did William Howard Taft die?",
+   "answer": "March 8, 1930",
+   "fact": [
+    "William Howard Taft",
+    "died_on",
+    "March 8, 1930"
+   ],
+   "batch": 3,
+   "closed_book": "March 8, 1930",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was Beyonc\u00e9 born?",
+   "answer": "Houston, Texas",
+   "fact": [
+    "Beyonc\u00e9",
+    "born_in",
+    "Houston, Texas"
+   ],
+   "batch": 7,
+   "closed_book": "Houston, Texas",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was George VI born?",
+   "answer": "14 December 1895",
+   "fact": [
+    "George VI",
+    "born_on",
+    "14 December 1895"
+   ],
+   "batch": 0,
+   "closed_book": "December 14, 1895",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was Gustave Courbet born?",
+   "answer": "Ornans",
+   "fact": [
+    "Gustave Courbet",
+    "born_in",
+    "Ornans"
+   ],
+   "batch": 1,
+   "closed_book": "Ornans, France",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was Avicenna born?",
+   "answer": "Af\u0161ana",
+   "fact": [
+    "Avicenna",
+    "born_in",
+    "Af\u0161ana"
+   ],
+   "batch": 3,
+   "closed_book": "Afshana, near Bukhara",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the capital of Soviet Union?",
+   "answer": "Moscow",
+   "fact": [
+    "Moscow",
+    "capital_of",
+    "Soviet Union"
+   ],
+   "batch": 4,
+   "closed_book": "Moscow",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was Avicenna born?",
+   "answer": "Af\u0161ana",
+   "fact": [
+    "Avicenna",
+    "born_in",
+    "Af\u0161ana"
+   ],
+   "batch": 1,
+   "closed_book": "Afshana, near Bukhara",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who directed The Post?",
+   "answer": "Steven Spielberg",
+   "fact": [
+    "The Post",
+    "directed_by",
+    "Steven Spielberg"
+   ],
+   "batch": 3,
+   "closed_book": "Steven Spielberg",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who directed Wet Hot American Summer?",
+   "answer": "David Wain",
+   "fact": [
+    "Wet Hot American Summer",
+    "directed_by",
+    "David Wain"
+   ],
+   "batch": 8,
+   "closed_book": "David Wain",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Constance Marie born?",
+   "answer": "September 9, 1965",
+   "fact": [
+    "Constance Marie",
+    "born_on",
+    "September 9, 1965"
+   ],
+   "batch": 6,
+   "closed_book": "September 9, 1965",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the population of Oklahoma City?",
+   "answer": "620,602",
+   "fact": [
+    "Oklahoma City",
+    "population",
+    "620,602"
+   ],
+   "batch": 3,
+   "closed_book": "About 681,000 (2020 census)",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was 'Skin' released?",
+   "answer": "1981",
+   "fact": [
+    "The Skin",
+    "released_in_year",
+    "1981"
+   ],
+   "batch": 2,
+   "closed_book": "26 January 2017",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the birth date of Gal Gadot?",
+   "answer": "April 30, 1985",
+   "fact": [
+    "Gal Gadot",
+    "born_on",
+    "April 30, 1985"
+   ],
+   "batch": 0,
+   "closed_book": "April 30, 1985",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was Thomas Paine born?",
+   "answer": "Thetford",
+   "fact": [
+    "Thomas Paine",
+    "born_in",
+    "Thetford"
+   ],
+   "batch": 3,
+   "closed_book": "Thetford, England",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the Catalan language language also known as?",
+   "answer": "Valencian",
+   "fact": [
+    "Catalan language",
+    "also_known_as",
+    "Valencian"
+   ],
+   "batch": 7,
+   "closed_book": "Valencian",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What was Lionel Messi's full name?",
+   "answer": "Lionel Andr\u00e9s Messi",
+   "fact": [
+    "Lionel Messi",
+    "full_name",
+    "Lionel Andr\u00e9s Messi"
+   ],
+   "batch": 2,
+   "closed_book": "Lionel Andr\u00e9s Messi Cuccittini",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When did the French and Indian War end?",
+   "answer": "10 February 1763",
+   "fact": [
+    "French and Indian War",
+    "ended_on",
+    "10 February 1763"
+   ],
+   "batch": 0,
+   "closed_book": "1763",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the birthplace of Vladimir Lenin?",
+   "answer": "Simbirsk",
+   "fact": [
+    "Vladimir Lenin",
+    "born_in",
+    "Simbirsk"
+   ],
+   "batch": 2,
+   "closed_book": "Simbirsk, Russian Empire",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When did India gain independence?",
+   "answer": "August 1947",
+   "fact": [
+    "India",
+    "became_independent_in",
+    "August 1947"
+   ],
+   "batch": 4,
+   "closed_book": "15 August 1947",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who directed Willy Wonka & the Chocolate Factory?",
+   "answer": "Mel Stuart",
+   "fact": [
+    "Willy Wonka & the Chocolate Factory",
+    "directed_by",
+    "Mel Stuart"
+   ],
+   "batch": 3,
+   "closed_book": "Mel Stuart",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who developed The Legend of Zelda: Twilight Princess?",
+   "answer": "Nintendo",
+   "fact": [
+    "The Legend of Zelda: Twilight Princess",
+    "developed_by",
+    "Nintendo"
+   ],
+   "batch": 6,
+   "closed_book": "Nintendo EAD",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was the Constitution of India first published?",
+   "answer": "1949",
+   "fact": [
+    "Constitution of India",
+    "published_in_year",
+    "1949"
+   ],
+   "batch": 2,
+   "closed_book": "1950",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is the New York Yankees headquartered?",
+   "answer": "The Bronx (New York City borough of the Bronx)",
+   "fact": [
+    "New York Yankees",
+    "based_in",
+    "New York City borough of the Bronx"
+   ],
+   "batch": 2,
+   "closed_book": "Yankee Stadium, Bronx, New York City",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who directed the first Back to the Future film?",
+   "answer": "Robert Zemeckis",
+   "fact": [
+    "Back to the Future",
+    "directed_by",
+    "Robert Zemeckis"
+   ],
+   "batch": 8,
+   "closed_book": "Robert Zemeckis",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Josh Radnor born?",
+   "answer": "July 29, 1974",
+   "fact": [
+    "Josh Radnor",
+    "born_on",
+    "July 29, 1974"
+   ],
+   "batch": 1,
+   "closed_book": "July 29, 1974",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is Portland, Oregon located?",
+   "answer": "United States",
+   "fact": [
+    "Portland, Oregon",
+    "located_in",
+    "United States"
+   ],
+   "batch": 3,
+   "closed_book": "Pacific Northwest, on the Willamette River",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Paul McCartney born?",
+   "answer": "18 June 1942",
+   "fact": [
+    "Paul McCartney",
+    "born_on",
+    "18 June 1942"
+   ],
+   "batch": 2,
+   "closed_book": "June 18, 1942",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who designed the Buckingham Palace?",
+   "answer": "William Winde",
+   "fact": [
+    "Buckingham Palace",
+    "designed_by",
+    "William Winde"
+   ],
+   "batch": 0,
+   "closed_book": "William Winde, John Nash, Edward Blore, Aston Webb",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Dell founded?",
+   "answer": "1991",
+   "fact": [
+    "Dell",
+    "founded_in_year",
+    "1991"
+   ],
+   "batch": 5,
+   "closed_book": "1984",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was Serena Ryder born?",
+   "answer": "Millbrook, Ontario",
+   "fact": [
+    "Serena Ryder",
+    "born_in",
+    "Millbrook, Ontario"
+   ],
+   "batch": 1,
+   "closed_book": "Toronto, Ontario",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was the Nintendo Entertainment System released?",
+   "answer": "July 15, 1983",
+   "fact": [
+    "Nintendo Entertainment System",
+    "released_on",
+    "July 15, 1983"
+   ],
+   "batch": 0,
+   "closed_book": "1985",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is Pam Beesly married to?",
+   "answer": "Jim",
+   "fact": [
+    "Jim",
+    "married",
+    "Pam Beesly"
+   ],
+   "batch": 5,
+   "closed_book": "Jim Halpert",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Josh Radnor born?",
+   "answer": "July 29, 1974",
+   "fact": [
+    "Josh Radnor",
+    "born_on",
+    "July 29, 1974"
+   ],
+   "batch": 2,
+   "closed_book": "July 29, 1974",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Dwyane Wade born?",
+   "answer": "January 17, 1982",
+   "fact": [
+    "Dwyane Wade",
+    "born_on",
+    "January 17, 1982"
+   ],
+   "batch": 1,
+   "closed_book": "January 17, 1982",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When were Official Languages Acts established?",
+   "answer": "1969",
+   "fact": [
+    "Official Languages Act",
+    "founded_in_year",
+    "1969"
+   ],
+   "batch": 1,
+   "closed_book": "Canada: 1969, 1988, 2003",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Beyonc\u00e9 born?",
+   "answer": "September 4, 1981",
+   "fact": [
+    "Beyonc\u00e9",
+    "born_on",
+    "September 4, 1981"
+   ],
+   "batch": 1,
+   "closed_book": "September 4, 1981",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was the Los Angeles Dodgers founded?",
+   "answer": "1883",
+   "fact": [
+    "Los Angeles Dodgers",
+    "established_in_year",
+    "1883"
+   ],
+   "batch": 5,
+   "closed_book": "1883",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the population of Saudi Arabia?",
+   "answer": "33 million (2017)",
+   "fact": [
+    "Saudi Arabia",
+    "population",
+    "33 million (2017)"
+   ],
+   "batch": 7,
+   "closed_book": "About 36 million",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was the National Hockey League (NHL) based?",
+   "answer": "North America",
+   "fact": [
+    "National Hockey League",
+    "located_in",
+    "North America"
+   ],
+   "batch": 3,
+   "closed_book": "New York City",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the population of Los Angeles?",
+   "answer": "3.7 million",
+   "fact": [
+    "Los Angeles",
+    "population",
+    "3.7 million"
+   ],
+   "batch": 5,
+   "closed_book": "About 3.9 million",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was United States located?",
+   "answer": "North America",
+   "fact": [
+    "United States",
+    "located_in",
+    "North America"
+   ],
+   "batch": 4,
+   "closed_book": "North America",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Warriors released?",
+   "answer": "2003 to 2004",
+   "fact": [
+    "Warriors (novel series)",
+    "released_in",
+    "2003 to 2004"
+   ],
+   "batch": 0,
+   "closed_book": "September 18, 2014",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was John Kerry born?",
+   "answer": "Aurora, Colorado",
+   "fact": [
+    "John Kerry",
+    "born_in",
+    "Aurora, Colorado"
+   ],
+   "batch": 7,
+   "closed_book": "Aurora, Colorado",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who were the members of the Huguenots?",
+   "answer": "200 clergy",
+   "fact": [
+    "Huguenots",
+    "has_member",
+    "200 clergy"
+   ],
+   "batch": 1,
+   "closed_book": "French Calvinist Protestants",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who founded the Acura?",
+   "answer": "Honda",
+   "fact": [
+    "Honda",
+    "established",
+    "Acura"
+   ],
+   "batch": 6,
+   "closed_book": "Honda",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is Mexico City located?",
+   "answer": "wetlands",
+   "fact": [
+    "Mexico City",
+    "located_in",
+    "wetlands"
+   ],
+   "batch": 2,
+   "closed_book": "South-central Mexico",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where are the California Golden Seals based?",
+   "answer": "Oakland, California",
+   "fact": [
+    "California Golden Seals",
+    "located_in",
+    "Oakland, California"
+   ],
+   "batch": 3,
+   "closed_book": "Oakland, California",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Avengers: Age of Ultron released?",
+   "answer": "May 1, 2015",
+   "fact": [
+    "Avengers: Age of Ultron",
+    "released_on",
+    "May 1, 2015"
+   ],
+   "batch": 1,
+   "closed_book": "May 1, 2015",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the release date of Super Smash Bros.?",
+   "answer": "1999",
+   "fact": [
+    "Super Smash Bros.",
+    "released_in_year",
+    "1999"
+   ],
+   "batch": 0,
+   "closed_book": "January 21, 1999",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When did Voyager 2 pass the termination shock?",
+   "answer": "August 30, 2007",
+   "fact": [
+    "Voyager 2",
+    "passed_termination_shock_on",
+    "August 30, 2007"
+   ],
+   "batch": 0,
+   "closed_book": "August 30, 2007",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who directed Batman v Superman: Dawn of Justice?",
+   "answer": "Zack Snyder",
+   "fact": [
+    "Batman v Superman: Dawn of Justice",
+    "directed_by",
+    "Zack Snyder"
+   ],
+   "batch": 2,
+   "closed_book": "Zack Snyder",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the occupation of Ernie K-Doe?",
+   "answer": "singer",
+   "fact": [
+    "Ernie K-Doe",
+    "occupation",
+    "singer"
+   ],
+   "batch": 2,
+   "closed_book": "R&B singer",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was Beyonc\u00e9 born?",
+   "answer": "Houston, Texas",
+   "fact": [
+    "Beyonc\u00e9",
+    "born_in",
+    "Houston, Texas"
+   ],
+   "batch": 3,
+   "closed_book": "Houston, Texas",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is Oslo located?",
+   "answer": "Norway",
+   "fact": [
+    "Oslo",
+    "located_in",
+    "Norway"
+   ],
+   "batch": 7,
+   "closed_book": "Norway, on the Oslofjord",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was LeBron James born?",
+   "answer": "December 30, 1984",
+   "fact": [
+    "LeBron James",
+    "born_on",
+    "December 30, 1984"
+   ],
+   "batch": 3,
+   "closed_book": "December 30, 1984",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the population of the Saudi Arabia?",
+   "answer": "33 million (2017)",
+   "fact": [
+    "Saudi Arabia",
+    "population",
+    "33 million (2017)"
+   ],
+   "batch": 7,
+   "closed_book": "About 35 million",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was the Dell founded?",
+   "answer": "1991",
+   "fact": [
+    "Dell",
+    "founded_in_year",
+    "1991"
+   ],
+   "batch": 6,
+   "closed_book": "1984",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was Stephen Curry born?",
+   "answer": "Akron, Ohio",
+   "fact": [
+    "Stephen Curry",
+    "born_in",
+    "Akron, Ohio"
+   ],
+   "batch": 0,
+   "closed_book": "Akron, Ohio",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who wrote Historia Regum Britanniae?",
+   "answer": "Geoffrey of Monmouth",
+   "fact": [
+    "Historia Regum Britanniae",
+    "written_by",
+    "Geoffrey of Monmouth"
+   ],
+   "batch": 3,
+   "closed_book": "Geoffrey of Monmouth",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the Beatles?",
+   "answer": "rock band",
+   "fact": [
+    "the Beatles",
+    "is_a",
+    "rock band"
+   ],
+   "batch": 1,
+   "closed_book": "English rock band",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was 'Back to the Future' released?",
+   "answer": "1985",
+   "fact": [
+    "Back to the Future",
+    "released_in_year",
+    "1985"
+   ],
+   "batch": 1,
+   "closed_book": "July 3, 1985",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is George Berkeley's nationality?",
+   "answer": "Irish",
+   "fact": [
+    "George Berkeley",
+    "has_nationality",
+    "Irish"
+   ],
+   "batch": 8,
+   "closed_book": "Irish",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the population of Germany?",
+   "answer": "81,083,600",
+   "fact": [
+    "Germany",
+    "population",
+    "81,083,600"
+   ],
+   "batch": 4,
+   "closed_book": "about 84 million",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When did the Super Bowl occur?",
+   "answer": "January 15, 1967 (first played)",
+   "fact": [
+    "Super Bowl",
+    "first_played_on",
+    "January 15, 1967"
+   ],
+   "batch": 1,
+   "closed_book": "Annually since January 15, 1967",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Border Security Force founded?",
+   "answer": "1965",
+   "fact": [
+    "Border Security Force",
+    "founded_in_year",
+    "1965"
+   ],
+   "batch": 7,
+   "closed_book": "1 December 1965",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who directed Miracle on 34th Street?",
+   "answer": "George Seaton",
+   "fact": [
+    "Miracle on 34th Street",
+    "directed_by",
+    "George Seaton"
+   ],
+   "batch": 6,
+   "closed_book": "George Seaton",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was George VI born?",
+   "answer": "14 December 1895",
+   "fact": [
+    "George VI",
+    "born_on",
+    "14 December 1895"
+   ],
+   "batch": 0,
+   "closed_book": "December 14, 1895",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is Titian?",
+   "answer": "A late Renaissance painter",
+   "fact": [
+    "Titian",
+    "known_for",
+    "late Renaissance painter"
+   ],
+   "batch": 6,
+   "closed_book": "Venetian Renaissance painter",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is Wilkes Land located?",
+   "answer": "eastern Antarctica",
+   "fact": [
+    "Wilkes Land",
+    "located_in",
+    "eastern Antarctica"
+   ],
+   "batch": 1,
+   "closed_book": "East Antarctica",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When did Hurricane Harvey affect Texas?",
+   "answer": "August 26, 2017",
+   "fact": [
+    "Hurricane Harvey",
+    "impacted_texas_on",
+    "August 26, 2017"
+   ],
+   "batch": 3,
+   "closed_book": "August 2017",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the current term limit for the President of India?",
+   "answer": "Five years",
+   "fact": [
+    "President of India",
+    "term_length",
+    "Five years"
+   ],
+   "batch": 3,
+   "closed_book": "Five years per term",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was Beyonc\u00e9 born?",
+   "answer": "Houston, Texas",
+   "fact": [
+    "Beyonc\u00e9",
+    "born_in",
+    "Houston, Texas"
+   ],
+   "batch": 1,
+   "closed_book": "Houston, Texas",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Peter Cullen born?",
+   "answer": "July 28, 1941",
+   "fact": [
+    "Peter Cullen",
+    "born_on",
+    "July 28, 1941"
+   ],
+   "batch": 4,
+   "closed_book": "July 28, 1941",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What are the Franco-Prussian War?",
+   "answer": "conflict",
+   "fact": [
+    "Franco-Prussian War",
+    "is_a",
+    "conflict"
+   ],
+   "batch": 8,
+   "closed_book": "1870\u201371 war; Prussia defeated France, enabling German unification.",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What was the capital of the Qing dynasty?",
+   "answer": "Beijing",
+   "fact": [
+    "Beijing",
+    "capital_of",
+    "Qing dynasty"
+   ],
+   "batch": 7,
+   "closed_book": "Beijing",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the genre of The Handmaid's Tale?",
+   "answer": "dystopian",
+   "fact": [
+    "The Handmaid's Tale",
+    "has_genre",
+    "dystopian"
+   ],
+   "batch": 4,
+   "closed_book": "Dystopian speculative fiction",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Incheon International Airport opened?",
+   "answer": "2001",
+   "fact": [
+    "Incheon International Airport",
+    "opened_in_year",
+    "2001"
+   ],
+   "batch": 5,
+   "closed_book": "March 29, 2001",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What position did LeBron James play?",
+   "answer": "Small forward",
+   "fact": [
+    "LeBron James",
+    "occupation",
+    "Small forward"
+   ],
+   "batch": 1,
+   "closed_book": "Small forward (also power forward, point guard)",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was the European Central Bank founded?",
+   "answer": "1998",
+   "fact": [
+    "European Central Bank",
+    "founded_in_year",
+    "1998"
+   ],
+   "batch": 3,
+   "closed_book": "1 June 1998",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is the Liverpool F.C. located?",
+   "answer": "Liverpool, England",
+   "fact": [
+    "Liverpool F.C.",
+    "located_in",
+    "Liverpool, England"
+   ],
+   "batch": 1,
+   "closed_book": "Liverpool, England",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Mike Trout born?",
+   "answer": "August 7, 1991",
+   "fact": [
+    "Mike Trout",
+    "born_on",
+    "August 7, 1991"
+   ],
+   "batch": 2,
+   "closed_book": "August 7, 1991",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the CBC Television?",
+   "answer": "broadcaster",
+   "fact": [
+    "CBC Television",
+    "is_a",
+    "broadcaster"
+   ],
+   "batch": 2,
+   "closed_book": "Canada's English-language public TV network",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What was the Battle of Iwo Jima?",
+   "answer": "A major battle",
+   "fact": [
+    "Battle of Iwo Jima",
+    "is_a",
+    "major battle"
+   ],
+   "batch": 5,
+   "closed_book": "A major 1945 U.S.\u2013Japan WWII battle on Iwo Jima.",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is the Mississippi River located?",
+   "answer": "Missouri",
+   "fact": [
+    "Mississippi River",
+    "located_in",
+    "Missouri"
+   ],
+   "batch": 2,
+   "closed_book": "United States, North America",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was the USB introduced?",
+   "answer": "January 1996",
+   "fact": [
+    "USB",
+    "introduced_in",
+    "January 1996"
+   ],
+   "batch": 4,
+   "closed_book": "January 1996",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What was Kevin Drew's occupation?",
+   "answer": "musician and songwriter",
+   "fact": [
+    "Kevin Drew",
+    "has_occupation",
+    "musician and songwriter"
+   ],
+   "batch": 5,
+   "closed_book": "Musician",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Antonio Vivaldi born?",
+   "answer": "4 March 1678",
+   "fact": [
+    "Antonio Vivaldi",
+    "born_on",
+    "4 March 1678"
+   ],
+   "batch": 1,
+   "closed_book": "March 4, 1678",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was The Mistress first aired?",
+   "answer": "1992",
+   "fact": [
+    "Mistress",
+    "released_in_year",
+    "1992"
+   ],
+   "batch": 0,
+   "closed_book": "July 1987",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was the American Civil War fought?",
+   "answer": "United States",
+   "fact": [
+    "American Civil War",
+    "located_in",
+    "United States"
+   ],
+   "batch": 3,
+   "closed_book": "Mostly in the Southern United States",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who starred in Mystic Pizza?",
+   "answer": "Julia Roberts",
+   "fact": [
+    "Julia Roberts",
+    "starring_in",
+    "Mystic Pizza"
+   ],
+   "batch": 1,
+   "closed_book": "Julia Roberts, Annabeth Gish, Lili Taylor",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the origin or meaning of the Child labour?",
+   "answer": "The employment of children in work that deprives them of their childhood",
+   "fact": [
+    "Child labour",
+    "defined_as",
+    "the employment of children in work that deprives them of their childhood"
+   ],
+   "batch": 0,
+   "closed_book": "Exploitative work by children, rooted in poverty and industrialization",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Roman Republic founded?",
+   "answer": "509 BC",
+   "fact": [
+    "Roman Republic",
+    "founded_in_year",
+    "509 BC"
+   ],
+   "batch": 4,
+   "closed_book": "509 BCE",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When did Warren Hastings die?",
+   "answer": "22 August 1818",
+   "fact": [
+    "Warren Hastings",
+    "died_on",
+    "22 August 1818"
+   ],
+   "batch": 8,
+   "closed_book": "22 August 1818",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was the Virginia Commonwealth University based?",
+   "answer": "Richmond, Virginia",
+   "fact": [
+    "Virginia Commonwealth University",
+    "located_in",
+    "Richmond, Virginia"
+   ],
+   "batch": 0,
+   "closed_book": "Richmond, Virginia",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is the United States Postal Service located?",
+   "answer": "United States",
+   "fact": [
+    "United States Postal Service",
+    "located_in",
+    "United States"
+   ],
+   "batch": 5,
+   "closed_book": "Washington, D.C.",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was \"You're the Best Thing That Ever Happened to Me\" released?",
+   "answer": "1973",
+   "fact": [
+    "You're the Best Thing That Ever Happened to Me",
+    "released_in_year",
+    "1973"
+   ],
+   "batch": 4,
+   "closed_book": "1973",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is University of Kansas located?",
+   "answer": "Lawrence",
+   "fact": [
+    "University of Kansas",
+    "located_in",
+    "Lawrence"
+   ],
+   "batch": 1,
+   "closed_book": "Lawrence, Kansas",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who created The Young and the Restless?",
+   "answer": "Lee Phillip Bell",
+   "fact": [
+    "The Young and the Restless",
+    "created_by",
+    "Lee Phillip Bell"
+   ],
+   "batch": 2,
+   "closed_book": "William J. Bell and Lee Phillip Bell",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Jaime Murray born?",
+   "answer": "21 July 1976",
+   "fact": [
+    "Jaime Murray",
+    "born_on",
+    "21 July 1976"
+   ],
+   "batch": 1,
+   "closed_book": "July 21, 1976",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was King James Version released?",
+   "answer": "1611",
+   "fact": [
+    "King James Version",
+    "published_in_year",
+    "1611"
+   ],
+   "batch": 5,
+   "closed_book": "1611",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Gal Gadot born?",
+   "answer": "April 30, 1985",
+   "fact": [
+    "Gal Gadot",
+    "born_on",
+    "April 30, 1985"
+   ],
+   "batch": 6,
+   "closed_book": "April 30, 1985",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When did the Black Death end?",
+   "answer": "1351",
+   "fact": [
+    "Black Death",
+    "occurred_on",
+    "1347 to 1351"
+   ],
+   "batch": 6,
+   "closed_book": "Around 1351",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is MetLife Stadium located?",
+   "answer": "New York metropolitan area",
+   "fact": [
+    "MetLife Stadium",
+    "located_in",
+    "New York metropolitan area"
+   ],
+   "batch": 1,
+   "closed_book": "East Rutherford, New Jersey",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was the GNU General Public License published?",
+   "answer": "1989",
+   "fact": [
+    "GNU General Public License",
+    "released_in_year",
+    "1989"
+   ],
+   "batch": 1,
+   "closed_book": "1989",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the population of Thailand?",
+   "answer": "over 68 million",
+   "fact": [
+    "Thailand",
+    "population",
+    "over 68 million"
+   ],
+   "batch": 1,
+   "closed_book": "About 71 million",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the nationality of Madonna?",
+   "answer": "Italian-Catholic",
+   "fact": [
+    "Madonna",
+    "has_nationality",
+    "Italian-Catholic"
+   ],
+   "batch": 1,
+   "closed_book": "American",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Beyonc\u00e9 born?",
+   "answer": "September 4, 1981",
+   "fact": [
+    "Beyonc\u00e9",
+    "born_on",
+    "September 4, 1981"
+   ],
+   "batch": 0,
+   "closed_book": "September 4, 1981",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Carolina Panthers founded?",
+   "answer": "1995",
+   "fact": [
+    "Carolina Panthers",
+    "founded_in_year",
+    "1995"
+   ],
+   "batch": 3,
+   "closed_book": "October 26, 1993",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who founded Warsaw Pact?",
+   "answer": "Soviet Union",
+   "fact": [
+    "Warsaw Pact",
+    "formed_by",
+    "Soviet Union"
+   ],
+   "batch": 5,
+   "closed_book": "Soviet Union",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was the Louisiana Purchase located?",
+   "answer": "Kingdom of France",
+   "fact": [
+    "Louisiana Purchase",
+    "located_in",
+    "Kingdom of France"
+   ],
+   "batch": 5,
+   "closed_book": "West of the Mississippi River in North America",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the Bharat Ratna?",
+   "answer": "The highest civilian award in India",
+   "fact": [
+    "Bharat Ratna",
+    "is_a",
+    "highest civilian award in India"
+   ],
+   "batch": 8,
+   "closed_book": "India's highest civilian award",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What genre is the Beatles?",
+   "answer": "beat",
+   "fact": [
+    "The Beatles",
+    "has_genre",
+    "beat"
+   ],
+   "batch": 4,
+   "closed_book": "Rock, pop, psychedelic rock",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who participated in the Japanese attack on Pearl Harbor?",
+   "answer": "Germany",
+   "fact": [
+    "Germany",
+    "participated_in",
+    "Japanese attack on Pearl Harbor"
+   ],
+   "batch": 8,
+   "closed_book": "Imperial Japanese Navy carrier strike force",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was New Delhi founded?",
+   "answer": "1911",
+   "fact": [
+    "New Delhi",
+    "founded_in_year",
+    "1911"
+   ],
+   "batch": 0,
+   "closed_book": "1911 (inaugurated 1931)",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the population of Pittsburgh?",
+   "answer": "303,625",
+   "fact": [
+    "Pittsburgh",
+    "has_population",
+    "303,625"
+   ],
+   "batch": 3,
+   "closed_book": "About 303,000",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What position did Guangxu Emperor hold?",
+   "answer": "Emperor of the Qing dynasty",
+   "fact": [
+    "Guangxu Emperor",
+    "held_position",
+    "Emperor of the Qing dynasty"
+   ],
+   "batch": 7,
+   "closed_book": "Emperor of China",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What genre of music does Sonic Youth play?",
+   "answer": "alternative rock",
+   "fact": [
+    "Sonic Youth",
+    "is_a",
+    "American alternative rock band"
+   ],
+   "batch": 6,
+   "closed_book": "Alternative rock, noise rock, experimental rock",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Paul McCartney born?",
+   "answer": "18 June 1942",
+   "fact": [
+    "Paul McCartney",
+    "born_on",
+    "18 June 1942"
+   ],
+   "batch": 5,
+   "closed_book": "June 18, 1942",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Marshall Islands founded?",
+   "answer": "1947",
+   "fact": [
+    "Marshall Islands",
+    "founded_in_year",
+    "1947"
+   ],
+   "batch": 3,
+   "closed_book": "1986",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was the Iran founded?",
+   "answer": "3200\u20132800 BC",
+   "fact": [
+    "Iran",
+    "formed_in",
+    "3200\u20132800 BC"
+   ],
+   "batch": 5,
+   "closed_book": "550 BCE (Achaemenid Empire); modern state 1979",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was Beyonc\u00e9 born?",
+   "answer": "Houston, Texas",
+   "fact": [
+    "Beyonc\u00e9",
+    "born_in",
+    "Houston, Texas"
+   ],
+   "batch": 7,
+   "closed_book": "Houston, Texas",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was the Pan-Slavism?",
+   "answer": "the Balkans",
+   "fact": [
+    "Pan-Slavism",
+    "located_in",
+    "the Balkans"
+   ],
+   "batch": 0,
+   "closed_book": "Russia, the Balkans, and Central/Eastern Europe",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who directed The Bourne Legacy?",
+   "answer": "Tony Gilroy",
+   "fact": [
+    "The Bourne Legacy",
+    "directed_by",
+    "Tony Gilroy"
+   ],
+   "batch": 4,
+   "closed_book": "Tony Gilroy",
+   "known": true
+  }
+ ]
+}

@@ -99,35 +99,45 @@
    "reader_prompt_tokens": 1342.342,
    "passages": 4.887,
    "reader_calls": 1.0
+  },
+  "graph_qbranch_hist": {
+   "n": 1000,
+   "em": 0.594,
+   "f1": 0.7548148046398047,
+   "judge": 0.896,
+   "recall@5": 0.93925,
+   "reader_prompt_tokens": 1344.387,
+   "passages": 4.837,
+   "reader_calls": 1.0
   }
  },
  "usage": {
   "by_model": {
    "google/gemini-embedding-2": {
-    "calls": 447,
+    "calls": 169,
     "cached_calls": 0,
-    "prompt": 317737,
+    "prompt": 121058,
     "completion": 0,
     "reasoning": 0,
-    "cost": 0.06354739999999999
+    "cost": 0.024211600000000014
    },
    "openai/gpt-6-luna": {
     "calls": 1000,
     "cached_calls": 0,
-    "prompt": 1342342,
-    "completion": 111452,
-    "reasoning": 65359,
-    "cost": 0.21833252499999992
+    "prompt": 1344387,
+    "completion": 113791,
+    "reasoning": 67698,
+    "cost": 0.21977809999999992
    },
    "anthropic/claude-haiku-5.5": {
-    "calls": 73,
-    "cached_calls": 927,
-    "prompt": 11345,
-    "completion": 20519,
-    "reasoning": 20158,
-    "cost": 0.011393999999999998
+    "calls": 63,
+    "cached_calls": 937,
+    "prompt": 9636,
+    "completion": 15033,
+    "reasoning": 14719,
+    "cost": 0.0084801
    }
   },
-  "total_cost_usd": 0.2933
+  "total_cost_usd": 0.2525
  }
 }

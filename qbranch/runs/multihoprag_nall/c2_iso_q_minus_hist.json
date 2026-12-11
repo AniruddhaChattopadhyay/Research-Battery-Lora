@@ -1,0 +1,149 @@
+{
+ "mode": "diff",
+ "files": [
+  "runs/multihoprag_nall/c2_qbranch_hist_h.json",
+  "runs/multihoprag_nall/c2_qbranch_hist_q_h.json"
+ ],
+ "min_batch": 1,
+ "name_only_rule": true,
+ "base": {
+  "rows": 3401,
+  "entities": 834,
+  "pred": [
+   0.1697,
+   0.1404,
+   0.2008
+  ],
+  "ctrl": [
+   0.0903,
+   0.0729,
+   0.1088
+  ],
+  "gap": [
+   0.0794,
+   0.0483,
+   0.1144
+  ],
+  "gap_n": 3401,
+  "gap_new": [
+   0.0662,
+   0.0385,
+   0.0996
+  ],
+  "gap_new_n": 3401,
+  "gap_shared": [
+   0.0928,
+   0.0585,
+   0.1303
+  ],
+  "gap_shared_n": 3353,
+  "gap_nopool": [
+   0.0875,
+   0.0525,
+   0.1285
+  ],
+  "gap_nopool_n": 2788,
+  "pred_new": [
+   0.1191,
+   0.0929,
+   0.1499
+  ],
+  "pred_nopool": [
+   0.1808,
+   0.1483,
+   0.2156
+  ]
+ },
+ "new": {
+  "rows": 3549,
+  "entities": 739,
+  "pred": [
+   0.2065,
+   0.1631,
+   0.2542
+  ],
+  "ctrl": [
+   0.1059,
+   0.0863,
+   0.1276
+  ],
+  "gap": [
+   0.1006,
+   0.0522,
+   0.1556
+  ],
+  "gap_n": 3549,
+  "gap_new": [
+   0.0851,
+   0.0454,
+   0.1362
+  ],
+  "gap_new_n": 3549,
+  "gap_shared": [
+   0.1159,
+   0.0658,
+   0.1728
+  ],
+  "gap_shared_n": 3519,
+  "gap_nopool": [
+   0.1211,
+   0.0655,
+   0.1881
+  ],
+  "gap_nopool_n": 2692,
+  "pred_new": [
+   0.1347,
+   0.0964,
+   0.1832
+  ],
+  "pred_nopool": [
+   0.2333,
+   0.1816,
+   0.2902
+  ]
+ },
+ "shared_entities": 471,
+ "new_minus_base_gap": [
+  0.0212,
+  -0.0232,
+  0.066
+ ],
+ "new_minus_base_pred": [
+  0.0369,
+  -0.0038,
+  0.0779
+ ],
+ "new_minus_base_gap_shared": [
+  0.0232,
+  -0.0224,
+  0.0696
+ ],
+ "new_minus_base_gap_new": [
+  0.0189,
+  -0.0127,
+  0.0519
+ ],
+ "new_minus_base_gap_nopool": [
+  0.0336,
+  -0.0149,
+  0.0806
+ ],
+ "new_minus_base_pred_new": [
+  0.0156,
+  -0.0131,
+  0.0469
+ ],
+ "new_minus_base_pred_nopool": [
+  0.0525,
+  0.0089,
+  0.0962
+ ],
+ "name_only_answers_removed": {
+  "c2_qbranch_hist_h.json pred": 15,
+  "c2_qbranch_hist_h.json random_fit": 16,
+  "c2_qbranch_hist_h.json random_fit_shared": 13,
+  "c2_qbranch_hist_q_h.json pred": 8,
+  "c2_qbranch_hist_q_h.json random_fit": 30,
+  "c2_qbranch_hist_q_h.json random_fit_shared": 43
+ }
+}

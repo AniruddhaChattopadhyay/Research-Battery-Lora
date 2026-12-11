@@ -1,0 +1,23 @@
+{
+ "by_model": {
+  "deepseek/deepseek-v4.1-flash": {
+   "calls": 4609,
+   "cached_calls": 0,
+   "prompt": 6626641,
+   "completion": 4544979,
+   "reasoning": 0,
+   "cost": 3.3631203102599985
+  },
+  "google/gemini-embedding-2": {
+   "calls": 451,
+   "cached_calls": 0,
+   "prompt": 434888,
+   "completion": 0,
+   "reasoning": 0,
+   "cost": 0.08697759999999996
+  }
+ },
+ "total_cost_usd": 3.4501,
+ "build_cost_from_records_usd": 3.271,
+ "model": "deepseek/deepseek-v4.1-flash"
+}

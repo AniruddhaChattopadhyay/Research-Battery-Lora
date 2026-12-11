@@ -1,0 +1,148 @@
+{
+ "mode": "diff",
+ "files": [
+  "runs/multihoprag_nall/c2_qbranch_confirm.json",
+  "runs/multihoprag_nall/c2_qbranch_hist_q_h.json"
+ ],
+ "min_batch": 1,
+ "name_only_rule": true,
+ "base": {
+  "rows": 2736,
+  "entities": 888,
+  "pred": [
+   0.1104,
+   0.0937,
+   0.1289
+  ],
+  "ctrl": [
+   0.0811,
+   0.0672,
+   0.0959
+  ],
+  "gap": [
+   0.0292,
+   0.0129,
+   0.0462
+  ],
+  "gap_n": 2736,
+  "gap_new": [
+   0.0245,
+   0.014,
+   0.0364
+  ],
+  "gap_new_n": 2736,
+  "gap_shared": [
+   0.0292,
+   0.0129,
+   0.0462
+  ],
+  "gap_shared_n": 2736,
+  "gap_nopool": [
+   0.0314,
+   0.0124,
+   0.0507
+  ],
+  "gap_nopool_n": 2229,
+  "pred_new": [
+   0.064,
+   0.0522,
+   0.0767
+  ],
+  "pred_nopool": [
+   0.1166,
+   0.0971,
+   0.1382
+  ]
+ },
+ "new": {
+  "rows": 3549,
+  "entities": 739,
+  "pred": [
+   0.2065,
+   0.1631,
+   0.2542
+  ],
+  "ctrl": [
+   0.1059,
+   0.0863,
+   0.1276
+  ],
+  "gap": [
+   0.1006,
+   0.0522,
+   0.1556
+  ],
+  "gap_n": 3549,
+  "gap_new": [
+   0.0851,
+   0.0454,
+   0.1362
+  ],
+  "gap_new_n": 3549,
+  "gap_shared": [
+   0.1159,
+   0.0658,
+   0.1728
+  ],
+  "gap_shared_n": 3519,
+  "gap_nopool": [
+   0.1211,
+   0.0655,
+   0.1881
+  ],
+  "gap_nopool_n": 2692,
+  "pred_new": [
+   0.1347,
+   0.0964,
+   0.1832
+  ],
+  "pred_nopool": [
+   0.2333,
+   0.1816,
+   0.2902
+  ]
+ },
+ "shared_entities": 477,
+ "new_minus_base_gap": [
+  0.0714,
+  0.0208,
+  0.1279
+ ],
+ "new_minus_base_pred": [
+  0.0962,
+  0.052,
+  0.1456
+ ],
+ "new_minus_base_gap_shared": [
+  0.0867,
+  0.0339,
+  0.1433
+ ],
+ "new_minus_base_gap_new": [
+  0.0606,
+  0.0189,
+  0.1115
+ ],
+ "new_minus_base_gap_nopool": [
+  0.0897,
+  0.0298,
+  0.1565
+ ],
+ "new_minus_base_pred_new": [
+  0.0707,
+  0.0308,
+  0.1185
+ ],
+ "new_minus_base_pred_nopool": [
+  0.1166,
+  0.064,
+  0.1757
+ ],
+ "name_only_answers_removed": {
+  "c2_qbranch_confirm.json pred": 27,
+  "c2_qbranch_confirm.json random_fit": 51,
+  "c2_qbranch_hist_q_h.json pred": 8,
+  "c2_qbranch_hist_q_h.json random_fit": 30,
+  "c2_qbranch_hist_q_h.json random_fit_shared": 43
+ }
+}

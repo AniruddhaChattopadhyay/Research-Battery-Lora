@@ -1,0 +1,146 @@
+{
+ "mode": "diff",
+ "files": [
+  "runs/multihoprag_nall/c2_qbranch_m-dspro.json",
+  "runs/multihoprag_nall/c2_qbranch_hist_m-dspro_h_basefacts.json"
+ ],
+ "min_batch": 1,
+ "name_only_rule": true,
+ "base": {
+  "rows": 2909,
+  "entities": 911,
+  "pred": [
+   0.1382,
+   0.1161,
+   0.1613
+  ],
+  "ctrl": [
+   0.0787,
+   0.0627,
+   0.095
+  ],
+  "gap": [
+   0.0595,
+   0.0388,
+   0.08
+  ],
+  "gap_n": 2909,
+  "gap_new": [
+   0.0371,
+   0.0209,
+   0.0537
+  ],
+  "gap_new_n": 2909,
+  "gap_shared": [
+   0.0595,
+   0.0388,
+   0.08
+  ],
+  "gap_shared_n": 2909,
+  "gap_nopool": [
+   0.0579,
+   0.0354,
+   0.079
+  ],
+  "gap_nopool_n": 2434,
+  "pred_new": [
+   0.0784,
+   0.0627,
+   0.0955
+  ],
+  "pred_nopool": [
+   0.1397,
+   0.1179,
+   0.1617
+  ]
+ },
+ "new": {
+  "rows": 2606,
+  "entities": 684,
+  "pred": [
+   0.0714,
+   0.0484,
+   0.096
+  ],
+  "ctrl": [
+   0.0683,
+   0.0544,
+   0.0825
+  ],
+  "gap": [
+   0.0031,
+   -0.0216,
+   0.0297
+  ],
+  "gap_n": 2606,
+  "gap_new": [
+   0.0058,
+   -0.0139,
+   0.0263
+  ],
+  "gap_new_n": 2606,
+  "gap_shared": [
+   0.0031,
+   -0.0216,
+   0.0297
+  ],
+  "gap_shared_n": 2606,
+  "gap_nopool": [
+   0.0029,
+   -0.0236,
+   0.0317
+  ],
+  "gap_nopool_n": 2069,
+  "pred_new": [
+   0.0464,
+   0.0292,
+   0.0655
+  ],
+  "pred_nopool": [
+   0.0681,
+   0.0444,
+   0.095
+  ]
+ },
+ "shared_entities": 523,
+ "new_minus_base_gap": [
+  -0.0564,
+  -0.0829,
+  -0.0295
+ ],
+ "new_minus_base_pred": [
+  -0.0668,
+  -0.0883,
+  -0.0451
+ ],
+ "new_minus_base_gap_shared": [
+  -0.0564,
+  -0.0829,
+  -0.0295
+ ],
+ "new_minus_base_gap_new": [
+  -0.0314,
+  -0.0525,
+  -0.0099
+ ],
+ "new_minus_base_gap_nopool": [
+  -0.055,
+  -0.0848,
+  -0.0234
+ ],
+ "new_minus_base_pred_new": [
+  -0.0319,
+  -0.0478,
+  -0.0152
+ ],
+ "new_minus_base_pred_nopool": [
+  -0.0715,
+  -0.0962,
+  -0.0455
+ ],
+ "name_only_answers_removed": {
+  "c2_qbranch_hist_m-dspro_h_basefacts.json pred": 1,
+  "c2_qbranch_m-dspro.json pred": 6,
+  "c2_qbranch_m-dspro.json random_fit": 3
+ }
+}

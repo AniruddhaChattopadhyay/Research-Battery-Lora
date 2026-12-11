@@ -7,6 +7,8 @@ Variant "qbranch_qa": "qbranch" plus held-out question-answer pairs of the datas
 Variant "qbranch_events": "qbranch", and the open questions can also be open outcomes of events (news).
 Variant "qbranch_hist": "qbranch" plus history context: the related facts and open questions of earlier batches.
 Variant "qbranch_hist_qa": "qbranch_hist" plus the question-answer pairs of "qbranch_qa" (budgeted oracle).
+Variants "qbranch_hist_f" and "qbranch_hist_q": "qbranch_hist" with only the facts or only the open questions
+of memory in the prompt (ablations of 2026-12-10).
 Between batches, the most frequent relation names go into the prompt, so the schema can grow
 and be reused (a light form of schema normalization).
 """
@@ -29,8 +31,9 @@ def _norm_rel(r):
 TEMPLATES = {"qbranch": prompts.BUILD_QBRANCH, "qbranch_noopen": prompts.BUILD_QBRANCH_NOOPEN,
              "openie": prompts.BUILD_OPENIE, "qbranch_qa": prompts.BUILD_QBRANCH_QA,
              "qbranch_events": prompts.BUILD_QBRANCH_EVENTS, "qbranch_hist": prompts.BUILD_QBRANCH_HIST,
-             "qbranch_hist_qa": prompts.BUILD_QBRANCH_HIST_QA}
-HIST = ("qbranch_hist", "qbranch_hist_qa")
+             "qbranch_hist_qa": prompts.BUILD_QBRANCH_HIST_QA,
+             "qbranch_hist_f": prompts.BUILD_QBRANCH_HIST_F, "qbranch_hist_q": prompts.BUILD_QBRANCH_HIST_Q}
+HIST = ("qbranch_hist", "qbranch_hist_qa", "qbranch_hist_f", "qbranch_hist_q")
 QA = ("qbranch_qa", "qbranch_hist_qa")
 MEM_FACTS, MEM_OPEN = 20, 8
 
@@ -85,21 +88,22 @@ class Memory:
         return out
 
 
-def _call(variant, passage, vocab, model, examples="", mem=("", "")):
+def _call(variant, passage, vocab, model, examples="", mem=("", ""), kw=None):
     tmpl = TEMPLATES[variant]
     rule = prompts.TITLE_RULE_NEWS if "time" in passage else prompts.TITLE_RULE_WIKI
     msg = tmpl.format(relations=", ".join(vocab) if vocab else "(none yet)", title_rule=rule,
                       title=passage["title"], text=passage["text"], examples=examples,
                       mem_facts=mem[0], mem_open=mem[1])
     for tag in ("", "retry1", "retry2"):
-        r = llm.chat(model, msg, seed_tag=tag, **BUILD_KW)
+        r = llm.chat(model, msg, seed_tag=tag, **(kw or BUILD_KW))
         j = llm.parse_json(r["text"])
         if isinstance(j, dict) and isinstance(j.get("triples" if variant == "openie" else "questions"), list):
             return j, r["usage"]
     return None, r["usage"]
 
 
-def build(passages_by_batch, variant, out_dir, model=BUILD_MODEL, workers=12, vocab_size=80, examples_fn=None):
+def build(passages_by_batch, variant, out_dir, model=BUILD_MODEL, workers=12, vocab_size=80, examples_fn=None,
+          kw=None):
     """examples_fn(pid) -> the example text for the prompt of the variant qbranch_qa."""
     if variant in QA and examples_fn is None:
         raise ValueError("%s needs examples_fn" % variant)
@@ -113,10 +117,14 @@ def build(passages_by_batch, variant, out_dir, model=BUILD_MODEL, workers=12, vo
         else:
             vocab = [r for r, _ in rel_count.most_common(vocab_size)]
             mem = memory.lookup(batch) if memory else {}
+            if variant == "qbranch_hist_f":  # the record keeps only what the prompt showed
+                mem = {k: (v[0], "") for k, v in mem.items()}
+            elif variant == "qbranch_hist_q":
+                mem = {k: ("", v[1]) for k, v in mem.items()}
             with ThreadPoolExecutor(workers) as ex:
                 outs = list(ex.map(lambda p: _call(variant, p, vocab, model,
                                                    examples_fn(p["pid"]) if examples_fn else "",
-                                                   mem.get(p["pid"], ("", ""))), batch))
+                                                   mem.get(p["pid"], ("", "")), kw), batch))
             recs = [{"pid": p["pid"], "title": p["title"], "batch": t, "out": j, "usage": u,
                      **({"mem": list(mem[p["pid"]])} if memory else {})}
                     for p, (j, u) in zip(batch, outs)]

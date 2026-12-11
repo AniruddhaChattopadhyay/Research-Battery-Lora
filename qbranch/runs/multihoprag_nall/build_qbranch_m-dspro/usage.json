@@ -1,0 +1,15 @@
+{
+ "by_model": {
+  "deepseek/deepseek-v4-pro": {
+   "calls": 4578,
+   "cached_calls": 0,
+   "prompt": 4558921,
+   "completion": 4629037,
+   "reasoning": 0,
+   "cost": 9.609460735832016
+  }
+ },
+ "total_cost_usd": 9.6095,
+ "build_cost_from_records_usd": 9.5893,
+ "model": "deepseek/deepseek-v4-pro"
+}

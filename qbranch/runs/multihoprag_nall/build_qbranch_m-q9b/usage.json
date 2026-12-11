@@ -1,0 +1,15 @@
+{
+ "by_model": {
+  "qwen/qwen3.5-9b": {
+   "calls": 4582,
+   "cached_calls": 0,
+   "prompt": 4604499,
+   "completion": 3964665,
+   "reasoning": 0,
+   "cost": 1.134686122640003
+  }
+ },
+ "total_cost_usd": 1.1347,
+ "build_cost_from_records_usd": 1.1284,
+ "model": "qwen/qwen3.5-9b"
+}

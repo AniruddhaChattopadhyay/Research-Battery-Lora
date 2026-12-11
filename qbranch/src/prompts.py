@@ -76,6 +76,22 @@ _HIST = ("Memory. The graph holds these items from earlier passages (only the mo
          "Known relations: {relations}")
 BUILD_QBRANCH_HIST = BUILD_QBRANCH.replace("Known relations: {relations}", _HIST)
 BUILD_QBRANCH_HIST_QA = BUILD_QBRANCH_QA.replace("Known relations: {relations}", _HIST)
+# Memory ablations (meeting 2026-11-27): the same memory, but the prompt shows only one of its two parts.
+# They separate the effect of the known facts from the effect of the open questions.
+_HIST_F = ("Memory. The graph holds these items from earlier passages (only the most related items are shown).\n"
+           "Known facts:\n{mem_facts}\n"
+           "Use the memory in Step 1. Do not write an open question that a known fact answers. Write the open "
+           "questions that are still not answered after you read the memory and this passage together.\n\n"
+           "Known relations: {relations}")
+_HIST_Q = ("Memory. The graph holds these items from earlier passages (only the most related items are shown).\n"
+           "Open questions (no passage answered them yet):\n{mem_open}\n"
+           "Use the memory in Step 1. If this passage answers an open question of the memory, write it as an answered "
+           "question. Do not repeat an open question of the memory. Write the open questions that are still not "
+           "answered after you read the memory and this passage together.\n\n"
+           "Known relations: {relations}")
+BUILD_QBRANCH_HIST_F = BUILD_QBRANCH.replace("Known relations: {relations}", _HIST_F)
+BUILD_QBRANCH_HIST_Q = BUILD_QBRANCH.replace("Known relations: {relations}", _HIST_Q)
+assert "{mem_open}" not in BUILD_QBRANCH_HIST_F and "{mem_facts}" not in BUILD_QBRANCH_HIST_Q
 assert "{mem_facts}" in BUILD_QBRANCH_HIST and "{mem_facts}" in BUILD_QBRANCH_HIST_QA and "{examples}" in BUILD_QBRANCH_HIST_QA
 
 TITLE_RULE_WIKI = "The passage title names its main entity: always call the main entity by its title, without the text in parentheses. Call other entities by their full names as the passage writes them."

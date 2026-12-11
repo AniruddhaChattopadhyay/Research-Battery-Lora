@@ -1,0 +1,26 @@
+multihoprag: 300 questions, 4574 passages, 10 batches -> /Users/aniruddha/Documents/research/qbranch/src/../runs/multihoprag_nall/build_qbranch_m-q9b
+batch 0: 458 passages, 0 failed, 2320 relation names
+batch 1: 458 passages, 0 failed, 2900 relation names
+batch 2: 458 passages, 1 failed, 3429 relation names
+batch 3: 458 passages, 0 failed, 3948 relation names
+batch 4: 458 passages, 0 failed, 4342 relation names
+batch 5: 458 passages, 0 failed, 4811 relation names
+batch 6: 458 passages, 1 failed, 5255 relation names
+batch 7: 458 passages, 0 failed, 5686 relation names
+batch 8: 458 passages, 0 failed, 6026 relation names
+batch 9: 452 passages, 0 failed, 6456 relation names
+{
+ "by_model": {
+  "qwen/qwen3.5-9b": {
+   "calls": 4582,
+   "cached_calls": 0,
+   "prompt": 4604499,
+   "completion": 3964665,
+   "reasoning": 0,
+   "cost": 1.134686122640003
+  }
+ },
+ "total_cost_usd": 1.1347,
+ "build_cost_from_records_usd": 1.1284,
+ "model": "qwen/qwen3.5-9b"
+}

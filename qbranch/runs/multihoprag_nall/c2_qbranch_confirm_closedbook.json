@@ -1,0 +1,7369 @@
+{
+ "file": "runs/multihoprag_nall/c2_qbranch_confirm.json",
+ "model": "deepseek/deepseek-v4.1-flash",
+ "min_batch": 0,
+ "pred": {
+  "n": 300,
+  "known_closed_book": [
+   0.7433,
+   0.6933,
+   0.7933
+  ]
+ },
+ "random_fit": {
+  "n": 265,
+  "known_closed_book": [
+   0.683,
+   0.6264,
+   0.7396
+  ]
+ },
+ "cost_usd": 0.0304,
+ "rows": [
+  {
+   "kind": "pred",
+   "question": "Who developed Mario + Rabbids Sparks of Hope?",
+   "answer": "Ubisoft",
+   "fact": [
+    "Mario + Rabbids Sparks of Hope",
+    "developed_by",
+    "Ubisoft"
+   ],
+   "batch": 1,
+   "closed_book": "Ubisoft Milan and Ubisoft Paris",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the jersey number of Russell Wilson?",
+   "answer": "3",
+   "fact": [
+    "Russell Wilson",
+    "jersey_number",
+    "3"
+   ],
+   "batch": 6,
+   "closed_book": "3",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team will Shohei Ohtani sign with?",
+   "answer": "Los Angeles Dodgers",
+   "fact": [
+    "Shohei Ohtani",
+    "signed_with",
+    "Los Angeles Dodgers"
+   ],
+   "batch": 7,
+   "closed_book": "Los Angeles Dodgers",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the full name of the Northern Lights?",
+   "answer": "aurora borealis",
+   "fact": [
+    "Northern Lights",
+    "also_known_as",
+    "aurora borealis"
+   ],
+   "batch": 1,
+   "closed_book": "aurora borealis",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the Digital Services Act (DSA)?",
+   "answer": "The European Union's rebooted digital rulebook",
+   "fact": [
+    "Digital Services Act",
+    "is_a",
+    "European Union\u2019s rebooted digital rulebook"
+   ],
+   "batch": 2,
+   "closed_book": "EU law regulating online platforms",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the full name of Caesars Sportsbook?",
+   "answer": "NEWS1000",
+   "fact": [
+    "Caesars Sportsbook",
+    "has_full_name",
+    "NEWS1000"
+   ],
+   "batch": 3,
+   "closed_book": "Caesars Sportsbook & Casino",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is Levy's occupation?",
+   "answer": "Newsreader",
+   "fact": [
+    "Levy",
+    "worked_as",
+    "newsreader for i24News"
+   ],
+   "batch": 7,
+   "closed_book": "I don't know",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Rugby Australia?",
+   "answer": "Phil Waugh",
+   "fact": [
+    "Rugby Australia",
+    "has_ceo",
+    "Phil Waugh"
+   ],
+   "batch": 2,
+   "closed_book": "Phil Waugh",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What team does David Montgomery play for?",
+   "answer": "Detroit",
+   "fact": [
+    "David Montgomery",
+    "plays_for",
+    "Detroit"
+   ],
+   "batch": 7,
+   "closed_book": "Detroit Lions",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What team does Aaron Rodgers play for?",
+   "answer": "New York Jets",
+   "fact": [
+    "New York Jets",
+    "has_quarterback",
+    "Aaron Rodgers"
+   ],
+   "batch": 0,
+   "closed_book": "New York Jets",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Google?",
+   "answer": "Sundar Pichai",
+   "fact": [
+    "Google",
+    "has_ceo",
+    "Sundar Pichai"
+   ],
+   "batch": 1,
+   "closed_book": "Sundar Pichai",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When did Hamas launch deadly attacks on Israelis?",
+   "answer": "2023-10-07 (October 7, 2023)",
+   "fact": [
+    "Hamas",
+    "occurred_on",
+    "2023-10-07"
+   ],
+   "batch": 2,
+   "closed_book": "October 7, 2023",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which NFL team does Dallas Goedert play for?",
+   "answer": "Philadelphia Eagles",
+   "fact": [
+    "Dallas Goedert",
+    "plays_for",
+    "Philadelphia Eagles"
+   ],
+   "batch": 0,
+   "closed_book": "Philadelphia Eagles",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was ChatGPT released?",
+   "answer": "2022-11-30",
+   "fact": [
+    "ChatGPT",
+    "released_on",
+    "2022-11-30"
+   ],
+   "batch": 0,
+   "closed_book": "November 30, 2022",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the release date of Marvel's Spider-Man 2?",
+   "answer": "2023-11-01",
+   "fact": [
+    "Marvel's Spider-Man 2",
+    "released_on",
+    "2023-11-01"
+   ],
+   "batch": 4,
+   "closed_book": "October 20, 2023",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was the Apple Watch Series 9 released?",
+   "answer": "2023-09",
+   "fact": [
+    "Apple Watch Series 9",
+    "released_on",
+    "2023-09"
+   ],
+   "batch": 4,
+   "closed_book": "September 22, 2023",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Meta?",
+   "answer": "Mark Zuckerberg",
+   "fact": [
+    "Meta",
+    "has_ceo",
+    "Mark Zuckerberg"
+   ],
+   "batch": 0,
+   "closed_book": "Mark Zuckerberg",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Epic Games?",
+   "answer": "Tim Sweeney",
+   "fact": [
+    "Epic Games",
+    "has_ceo",
+    "Tim Sweeney"
+   ],
+   "batch": 4,
+   "closed_book": "Tim Sweeney",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What are the specific rules attached to Target's price-matching policy?",
+   "answer": "Price adjustments apply to purchases made between Oct. 22 and Dec. 24, if the price lowers and proof of purchase is shown.",
+   "fact": [
+    "Target",
+    "has_feature",
+    "price adjustment for purchases made between Oct. 22 and Dec. 24 if the cost lowers and proof of purchase is shown"
+   ],
+   "batch": 4,
+   "closed_book": "Matches select retailers, identical in-stock items, 14-day window, exclusions apply.",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was OpenAI founded?",
+   "answer": "Late 2015",
+   "fact": [
+    "OpenAI",
+    "founded_in_year",
+    "late 2015"
+   ],
+   "batch": 6,
+   "closed_book": "December 2015",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the developer of Diablo 4?",
+   "answer": "Blizzard Entertainment",
+   "fact": [
+    "Diablo 4",
+    "developed_by",
+    "Blizzard Entertainment"
+   ],
+   "batch": 0,
+   "closed_book": "Blizzard Entertainment",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Fields play for?",
+   "answer": "Chicago Bears",
+   "fact": [
+    "Fields",
+    "plays_for",
+    "Chicago Bears"
+   ],
+   "batch": 1,
+   "closed_book": "Pittsburgh Steelers (for Justin Fields)",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was Erling Haaland born?",
+   "answer": "2000",
+   "fact": [
+    "Erling Haaland",
+    "born_on",
+    "2000"
+   ],
+   "batch": 5,
+   "closed_book": "July 21, 2000",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Rachaad White play for?",
+   "answer": "Tampa Bay Buccaneers",
+   "fact": [
+    "Rachaad White",
+    "plays_for",
+    "Tampa Bay Buccaneers"
+   ],
+   "batch": 2,
+   "closed_book": "Tampa Bay Buccaneers",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the release date of Spider-Man: Across the Spider-Verse?",
+   "answer": "2023-11-03",
+   "fact": [
+    "Spider-Man: Across the Spider-Verse",
+    "published_on",
+    "2023-11-03"
+   ],
+   "batch": 1,
+   "closed_book": "June 2, 2023",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was FTX founded?",
+   "answer": "2019",
+   "fact": [
+    "FTX",
+    "founded_in_year",
+    "2019"
+   ],
+   "batch": 2,
+   "closed_book": "2019",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is Walmart's price-matching policy?",
+   "answer": "Walmart does not price match competitors or online purchases that later decrease in price.",
+   "fact": [
+    "Walmart",
+    "has_feature",
+    "no price matching with competitors or for online purchases that later decrease in price"
+   ],
+   "batch": 4,
+   "closed_book": "Store-level price matching; varies by location, online exclusions apply.",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is Dak Prescott's full name?",
+   "answer": "Rayne Dakota Prescott",
+   "fact": [
+    "Dak Prescott",
+    "has_full_name",
+    "Rayne Dakota Prescott"
+   ],
+   "batch": 1,
+   "closed_book": "Rayne Dakota Prescott",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where is Gogoro headquartered?",
+   "answer": "Taiwan",
+   "fact": [
+    "Gogoro",
+    "headquartered_in",
+    "Taiwan"
+   ],
+   "batch": 4,
+   "closed_book": "Taoyuan, Taiwan",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the name of the company that owns Twitch?",
+   "answer": "Amazon",
+   "fact": [
+    "Twitch",
+    "owned_by",
+    "Amazon"
+   ],
+   "batch": 3,
+   "closed_book": "Amazon",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the regular price of a Masterclass membership?",
+   "answer": "$10 a month",
+   "fact": [
+    "MasterClass membership",
+    "has_price",
+    "$10 a month"
+   ],
+   "batch": 6,
+   "closed_book": "About $120 per year",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is David Moyes?",
+   "answer": "Coach of West Ham",
+   "fact": [
+    "David Moyes",
+    "has_role",
+    "coach of West Ham"
+   ],
+   "batch": 0,
+   "closed_book": "d Moyes is a Scottish professional football manager and former player. He is best known for managing Everton and Manchester United, among other clubs. He also had a brief playing career as a defender.",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was Netflix founded?",
+   "answer": "2021",
+   "fact": [
+    "Netflix",
+    "founded_in_year",
+    "2021"
+   ],
+   "batch": 2,
+   "closed_book": "August 29, 1997",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Which team is Wilson on?",
+   "answer": "New York Jets",
+   "fact": [
+    "Wilson",
+    "plays_for",
+    "New York Jets"
+   ],
+   "batch": 2,
+   "closed_book": "Cannot be determined",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What team does Williams play for?",
+   "answer": "South East Melbourne",
+   "fact": [
+    "Williams",
+    "plays_for",
+    "South East Melbourne"
+   ],
+   "batch": 2,
+   "closed_book": "insufficient context to determine",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Deebo Samuel play for?",
+   "answer": "San Francisco 49ers",
+   "fact": [
+    "Deebo Samuel",
+    "plays_for",
+    "San Francisco 49ers"
+   ],
+   "batch": 8,
+   "closed_book": "Washington Commanders",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Joe Flacco play for?",
+   "answer": "Cleveland Browns",
+   "fact": [
+    "Joe Flacco",
+    "plays_for",
+    "Cleveland Browns"
+   ],
+   "batch": 8,
+   "closed_book": "Cleveland Browns",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Lionel Messi play for?",
+   "answer": "Inter Miami",
+   "fact": [
+    "Lionel Messi",
+    "plays_for",
+    "Inter Miami"
+   ],
+   "batch": 1,
+   "closed_book": "Inter Miami",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What position does Breece Hall play?",
+   "answer": "running back",
+   "fact": [
+    "Breece Hall",
+    "plays_position",
+    "running back"
+   ],
+   "batch": 5,
+   "closed_book": "Running back",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the manager of Liverpool?",
+   "answer": "Jurgen Klopp",
+   "fact": [
+    "Jurgen Klopp",
+    "manager_of",
+    "Liverpool"
+   ],
+   "batch": 8,
+   "closed_book": "Arne Slot",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Harrison Butker play for?",
+   "answer": "Kansas City Chiefs",
+   "fact": [
+    "Harrison Butker",
+    "played_for",
+    "Kansas City Chiefs"
+   ],
+   "batch": 0,
+   "closed_book": "Kansas City Chiefs",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the price of the Beats Fit Pro?",
+   "answer": "$159",
+   "fact": [
+    "Beats Fit Pro",
+    "has_price",
+    "$159"
+   ],
+   "batch": 2,
+   "closed_book": "$199.99",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Why is Dorian Thompson-Robinson out for the Browns?",
+   "answer": "concussion",
+   "fact": [
+    "Dorian Thompson-Robinson",
+    "has_injury",
+    "concussion"
+   ],
+   "batch": 7,
+   "closed_book": "Calf injury",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What position does Jaylen Warren play?",
+   "answer": "Running back (RB)",
+   "fact": [
+    "Jaylen Warren",
+    "is",
+    "a high-ceiling RB2 in a run-first offense"
+   ],
+   "batch": 7,
+   "closed_book": "Running back",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was FTX founded?",
+   "answer": "2019",
+   "fact": [
+    "FTX",
+    "founded_in_year",
+    "2019"
+   ],
+   "batch": 1,
+   "closed_book": "2019",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the price of the Apple Watch Ultra 2?",
+   "answer": "$739",
+   "fact": [
+    "Apple Watch Ultra 2",
+    "has_price",
+    "$739"
+   ],
+   "batch": 2,
+   "closed_book": "$799 starting price",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was FTX founded?",
+   "answer": "2019",
+   "fact": [
+    "FTX",
+    "founded_in_year",
+    "2019"
+   ],
+   "batch": 0,
+   "closed_book": "2019",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who founded Pebble?",
+   "answer": "Eric Migicovsky",
+   "fact": [
+    "Eric Migicovsky",
+    "founded",
+    "Pebble"
+   ],
+   "batch": 3,
+   "closed_book": "Eric Migicovsky",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who developed Super Mario Bros. Wonder?",
+   "answer": "Nintendo EPD",
+   "fact": [
+    "Super Mario Bros. Wonder",
+    "developed_by",
+    "Nintendo EPD"
+   ],
+   "batch": 3,
+   "closed_book": "Nintendo EPD",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When did Will Smith and Jada Pinkett Smith get married?",
+   "answer": "1997",
+   "fact": [
+    "Will Smith",
+    "married_in_year",
+    "1997"
+   ],
+   "batch": 2,
+   "closed_book": "December 31, 1997",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was the re-recorded version of 1989 released?",
+   "answer": "October 2023",
+   "fact": [
+    "1989 (Taylor's Version)",
+    "released_on",
+    "October 2023"
+   ],
+   "batch": 2,
+   "closed_book": "October 27, 2023",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Cooper Kupp play for?",
+   "answer": "Los Angeles Rams",
+   "fact": [
+    "Cooper Kupp",
+    "plays_for",
+    "Los Angeles Rams"
+   ],
+   "batch": 7,
+   "closed_book": "Seattle Seahawks",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is the final score of Inter Miami vs FC Cincinnati?",
+   "answer": "1-0",
+   "fact": [
+    "Inter Miami vs FC Cincinnati",
+    "final_score",
+    "1-0"
+   ],
+   "batch": 1,
+   "closed_book": "Need match date/competition to answer.",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was the Apple Watch SE released?",
+   "answer": "2022",
+   "fact": [
+    "Apple Watch SE",
+    "released_in_year",
+    "2022"
+   ],
+   "batch": 6,
+   "closed_book": "September 25, 2020",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is the founding year of OpenAI?",
+   "answer": "2015",
+   "fact": [
+    "OpenAI",
+    "founded_in_year",
+    "2015"
+   ],
+   "batch": 0,
+   "closed_book": "2015",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Cooper Kupp play for?",
+   "answer": "Los Angeles Rams",
+   "fact": [
+    "Cooper Kupp",
+    "plays_for",
+    "Los Angeles Rams"
+   ],
+   "batch": 7,
+   "closed_book": "Seattle Seahawks",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What team does Jahmyr Gibbs play for?",
+   "answer": "Detroit",
+   "fact": [
+    "Jahmyr Gibbs",
+    "plays_for",
+    "Detroit"
+   ],
+   "batch": 7,
+   "closed_book": "Detroit Lions",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What injury did Kenneth Walker III suffer?",
+   "answer": "oblique",
+   "fact": [
+    "Kenneth Walker III",
+    "has_injury",
+    "oblique"
+   ],
+   "batch": 6,
+   "closed_book": "Oblique injury",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What team does Travis Kelce play for?",
+   "answer": "Kansas City Chiefs",
+   "fact": [
+    "Travis Kelce",
+    "plays_for",
+    "Kansas City Chiefs"
+   ],
+   "batch": 0,
+   "closed_book": "Kansas City Chiefs",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What team does Yoshinobu Yamamoto play for?",
+   "answer": "Los Angeles Dodgers",
+   "fact": [
+    "Yoshinobu Yamamoto",
+    "plays_for",
+    "Los Angeles Dodgers"
+   ],
+   "batch": 7,
+   "closed_book": "Los Angeles Dodgers",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What team does Matt Olson play for?",
+   "answer": "Atlanta Braves",
+   "fact": [
+    "Atlanta Braves",
+    "has_player",
+    "Matt Olson"
+   ],
+   "batch": 2,
+   "closed_book": "Atlanta Braves",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the Carolina Panthers' head coach?",
+   "answer": "Frank Reich",
+   "fact": [
+    "Carolina Panthers",
+    "has_head_coach",
+    "Frank Reich"
+   ],
+   "batch": 1,
+   "closed_book": "Dave Canales",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Microsoft?",
+   "answer": "Satya Nadella",
+   "fact": [
+    "Microsoft",
+    "has_ceo",
+    "Satya Nadella"
+   ],
+   "batch": 2,
+   "closed_book": "Satya Nadella",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was FTX founded?",
+   "answer": "2019",
+   "fact": [
+    "FTX",
+    "founded_in_year",
+    "2019"
+   ],
+   "batch": 0,
+   "closed_book": "2019",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Drake London play for?",
+   "answer": "Atlanta Falcons",
+   "fact": [
+    "Drake London",
+    "plays_for",
+    "Atlanta Falcons"
+   ],
+   "batch": 7,
+   "closed_book": "Atlanta Falcons",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Jalen Hurts play for?",
+   "answer": "Philadelphia Eagles",
+   "fact": [
+    "Jalen Hurts",
+    "plays_for",
+    "Philadelphia Eagles"
+   ],
+   "batch": 2,
+   "closed_book": "Philadelphia Eagles",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the headquarters of OpenAI?",
+   "answer": "San Francisco",
+   "fact": [
+    "OpenAI",
+    "headquartered_in",
+    "San Francisco"
+   ],
+   "batch": 0,
+   "closed_book": "San Francisco, California",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Meta?",
+   "answer": "Mark Zuckerberg",
+   "fact": [
+    "Meta",
+    "has_ceo",
+    "Mark Zuckerberg"
+   ],
+   "batch": 3,
+   "closed_book": "Mark Zuckerberg",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What team does Travis Kelce play for?",
+   "answer": "Kansas City Chiefs",
+   "fact": [
+    "Travis Kelce",
+    "plays_for",
+    "Kansas City Chiefs"
+   ],
+   "batch": 2,
+   "closed_book": "Kansas City Chiefs",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What platforms is Super Mario Bros. Wonder available on?",
+   "answer": "Nintendo Switch",
+   "fact": [
+    "Super Mario Bros. Wonder",
+    "available_on",
+    "Nintendo Switch"
+   ],
+   "batch": 3,
+   "closed_book": "Nintendo Switch",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the creator of Super Mario Bros. Wonder?",
+   "answer": "Nintendo EPD",
+   "fact": [
+    "Super Mario Bros. Wonder",
+    "developed_by",
+    "Nintendo EPD"
+   ],
+   "batch": 3,
+   "closed_book": "Shiro Mouri (director)",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Who created ChatGPT?",
+   "answer": "OpenAI",
+   "fact": [
+    "ChatGPT",
+    "developed_by",
+    "OpenAI"
+   ],
+   "batch": 0,
+   "closed_book": "OpenAI",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who founded Alameda Research?",
+   "answer": "Sam Bankman-Fried",
+   "fact": [
+    "Sam Bankman-Fried",
+    "founded",
+    "Alameda Research"
+   ],
+   "batch": 2,
+   "closed_book": "Sam Bankman-Fried",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the battery life of Sony WH-CH720N?",
+   "answer": "Up to 35 hours of continuous playback",
+   "fact": [
+    "Sony WH-CH720N",
+    "has_feature",
+    "up to 35 hours of continuous playback"
+   ],
+   "batch": 1,
+   "closed_book": "35 hours with ANC on, 50 hours off",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What position does Cheslin Kolbe play?",
+   "answer": "winger",
+   "fact": [
+    "Cheslin Kolbe",
+    "plays_position",
+    "winger"
+   ],
+   "batch": 3,
+   "closed_book": "Winger",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the name of Bankman-Fried's father?",
+   "answer": "Joseph Bankman",
+   "fact": [
+    "Joseph Bankman",
+    "has_child",
+    "Sam Bankman-Fried"
+   ],
+   "batch": 1,
+   "closed_book": "Joseph Bankman",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What team does David Montgomery play for?",
+   "answer": "Detroit Lions",
+   "fact": [
+    "David Montgomery",
+    "plays_for",
+    "Detroit Lions"
+   ],
+   "batch": 2,
+   "closed_book": "Detroit Lions",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the current club of Lionel Messi?",
+   "answer": "Inter Miami",
+   "fact": [
+    "Lionel Messi",
+    "plays_for",
+    "Inter Miami"
+   ],
+   "batch": 2,
+   "closed_book": "Inter Miami",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who owns the Carolina Panthers?",
+   "answer": "David Tepper",
+   "fact": [
+    "Carolina Panthers",
+    "owned_by",
+    "David Tepper"
+   ],
+   "batch": 5,
+   "closed_book": "David Tepper",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Snap?",
+   "answer": "Evan Spiegel",
+   "fact": [
+    "Snap",
+    "has_ceo",
+    "Evan Spiegel"
+   ],
+   "batch": 5,
+   "closed_book": "Evan Spiegel",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Jordan Love play for?",
+   "answer": "Green Bay Packers",
+   "fact": [
+    "Jordan Love",
+    "plays_for",
+    "Green Bay Packers"
+   ],
+   "batch": 1,
+   "closed_book": "Green Bay Packers",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What team does Jaxon Smith-Njigba play for?",
+   "answer": "Seattle Seahawks",
+   "fact": [
+    "Jaxon Smith-Njigba",
+    "plays_for",
+    "Seattle Seahawks"
+   ],
+   "batch": 7,
+   "closed_book": "Seattle Seahawks",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of OpenAI?",
+   "answer": "Sam Altman",
+   "fact": [
+    "OpenAI",
+    "has_ceo",
+    "Sam Altman"
+   ],
+   "batch": 0,
+   "closed_book": "Sam Altman",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What are the specific rules attached to Walmart's price-matching policy?",
+   "answer": "Walmart does not price match competitors, and does not price match online purchases that later decrease in price.",
+   "fact": [
+    "Walmart",
+    "has_feature",
+    "no price matching with competitors or for online purchases that later decrease in price"
+   ],
+   "batch": 4,
+   "closed_book": "Varies by store; often limited to identical in-stock items with proof, excluding clearance and marketplace sellers.",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is the battery life of the Sony WH-1000XM4?",
+   "answer": "Up to 30 hours on a single charge",
+   "fact": [
+    "Sony WH-1000XM4",
+    "has_feature",
+    "up to 30 hours on a single charge"
+   ],
+   "batch": 7,
+   "closed_book": "Up to 30 hours (ANC on)",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Google?",
+   "answer": "Sundar Pichai",
+   "fact": [
+    "Google",
+    "has_ceo",
+    "Sundar Pichai"
+   ],
+   "batch": 3,
+   "closed_book": "Sundar Pichai",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where are the Kansas City Chiefs located?",
+   "answer": "AFC West",
+   "fact": [
+    "Kansas City Chiefs",
+    "located_in",
+    "AFC West"
+   ],
+   "batch": 5,
+   "closed_book": "Kansas City, Missouri",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does George Kittle play for?",
+   "answer": "San Francisco 49ers",
+   "fact": [
+    "George Kittle",
+    "plays_for",
+    "San Francisco 49ers"
+   ],
+   "batch": 1,
+   "closed_book": "San Francisco 49ers",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Wilson play for?",
+   "answer": "New York Jets",
+   "fact": [
+    "Wilson",
+    "plays_for",
+    "New York Jets"
+   ],
+   "batch": 1,
+   "closed_book": "Need more context",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Which NFL team does Matthew Stafford play for?",
+   "answer": "Los Angeles Rams",
+   "fact": [
+    "Matthew Stafford",
+    "plays_for",
+    "Los Angeles Rams"
+   ],
+   "batch": 8,
+   "closed_book": "Los Angeles Rams",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the head coach of the Wallabies?",
+   "answer": "Eddie Jones",
+   "fact": [
+    "Wallabies",
+    "has_coach",
+    "Eddie Jones"
+   ],
+   "batch": 1,
+   "closed_book": "Joe Schmidt",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is the name of the company that owns TikTok?",
+   "answer": "ByteDance",
+   "fact": [
+    "TikTok",
+    "owned_by",
+    "ByteDance"
+   ],
+   "batch": 3,
+   "closed_book": "ByteDance",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the full name of the person being interviewed?",
+   "answer": "Tim Sweeney",
+   "fact": [
+    "Tim Sweeney",
+    "is_a",
+    "interviewee"
+   ],
+   "batch": 2,
+   "closed_book": "Cannot be determined",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Who founded Google?",
+   "answer": "Larry Page",
+   "fact": [
+    "Larry Page",
+    "founded",
+    "Google"
+   ],
+   "batch": 3,
+   "closed_book": "Larry Page and Sergey Brin",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Meta?",
+   "answer": "Mark Zuckerberg",
+   "fact": [
+    "Meta",
+    "has_ceo",
+    "Mark Zuckerberg"
+   ],
+   "batch": 7,
+   "closed_book": "Mark Zuckerberg",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of OpenAI?",
+   "answer": "Sam Altman",
+   "fact": [
+    "OpenAI",
+    "has_ceo",
+    "Sam Altman"
+   ],
+   "batch": 7,
+   "closed_book": "Sam Altman",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Meta?",
+   "answer": "Mark Zuckerberg",
+   "fact": [
+    "Meta",
+    "has_ceo",
+    "Mark Zuckerberg"
+   ],
+   "batch": 7,
+   "closed_book": "Mark Zuckerberg",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the full name of the NFL?",
+   "answer": "National Football League",
+   "fact": [
+    "NFL",
+    "has_full_name",
+    "National Football League"
+   ],
+   "batch": 5,
+   "closed_book": "National Football League",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which club does Mohammed Kudus play for?",
+   "answer": "West Ham",
+   "fact": [
+    "Mohammed Kudus",
+    "played_for",
+    "West Ham"
+   ],
+   "batch": 8,
+   "closed_book": "West Ham United",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is Travis Kelce's occupation?",
+   "answer": "football player",
+   "fact": [
+    "Travis Kelce",
+    "occupation",
+    "football player"
+   ],
+   "batch": 4,
+   "closed_book": "NFL tight end",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which NFL team does Davante Adams play for?",
+   "answer": "Raiders",
+   "fact": [
+    "Davante Adams",
+    "plays_for",
+    "Raiders"
+   ],
+   "batch": 7,
+   "closed_book": "New York Jets",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is the full name of BetMGM?",
+   "answer": "TSN50",
+   "fact": [
+    "BetMGM",
+    "has_full_name",
+    "TSN50"
+   ],
+   "batch": 1,
+   "closed_book": "BetMGM, LLC",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was FTX founded?",
+   "answer": "2019",
+   "fact": [
+    "FTX",
+    "founded_in_year",
+    "2019"
+   ],
+   "batch": 1,
+   "closed_book": "2019",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Disney?",
+   "answer": "Bob Iger",
+   "fact": [
+    "Disney",
+    "has_ceo",
+    "Bob Iger"
+   ],
+   "batch": 2,
+   "closed_book": "Bob Iger",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Shohei Ohtani currently play for?",
+   "answer": "Los Angeles Dodgers",
+   "fact": [
+    "Shohei Ohtani",
+    "plays_for",
+    "Los Angeles Dodgers"
+   ],
+   "batch": 7,
+   "closed_book": "Los Angeles Dodgers",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the return and exchange period for Target?",
+   "answer": "Target accepts most unopened items in new condition within 90 days of purchase.",
+   "fact": [
+    "Target",
+    "has_return_policy",
+    "accept most unopened items in new condition within 90 days of purchase"
+   ],
+   "batch": 4,
+   "closed_book": "90 days (most items)",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Snap?",
+   "answer": "Evan Spiegel",
+   "fact": [
+    "Snap",
+    "has_ceo",
+    "Evan Spiegel"
+   ],
+   "batch": 5,
+   "closed_book": "Evan Spiegel",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Bryce Harper play for?",
+   "answer": "Philadelphia Phillies",
+   "fact": [
+    "Bryce Harper",
+    "played_for",
+    "Philadelphia Phillies"
+   ],
+   "batch": 1,
+   "closed_book": "Philadelphia Phillies",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the price of a Nest Aware membership?",
+   "answer": "$6 per month",
+   "fact": [
+    "Nest Aware",
+    "has_price",
+    "$6 per month"
+   ],
+   "batch": 2,
+   "closed_book": "About $6\u2013$12 per month",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is the full name of the NFL?",
+   "answer": "National Football League",
+   "fact": [
+    "NFL",
+    "has_full_name",
+    "National Football League"
+   ],
+   "batch": 2,
+   "closed_book": "National Football League",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Joshua Dobbs play for?",
+   "answer": "Minnesota Vikings",
+   "fact": [
+    "Joshua Dobbs",
+    "plays_for",
+    "Minnesota Vikings"
+   ],
+   "batch": 1,
+   "closed_book": "San Francisco 49ers",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Which NFL team does Tyrique Stevenson play for?",
+   "answer": "Chicago Bears",
+   "fact": [
+    "Tyrique Stevenson",
+    "plays_for",
+    "Chicago Bears"
+   ],
+   "batch": 1,
+   "closed_book": "Chicago Bears",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Meta?",
+   "answer": "Mark Zuckerberg",
+   "fact": [
+    "Meta",
+    "has_ceo",
+    "Mark Zuckerberg"
+   ],
+   "batch": 3,
+   "closed_book": "Mark Zuckerberg",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is OpenAI's parent company?",
+   "answer": "OpenAI, Inc.",
+   "fact": [
+    "OpenAI",
+    "owned_by",
+    "OpenAI, Inc."
+   ],
+   "batch": 0,
+   "closed_book": "OpenAI, Inc. (nonprofit foundation)",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is Justin Jefferson's injury status?",
+   "answer": "out",
+   "fact": [
+    "Justin Jefferson",
+    "has_injury",
+    "out"
+   ],
+   "batch": 5,
+   "closed_book": "Unknown without current updates",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Sam Froling play for?",
+   "answer": "Illawarra Hawks",
+   "fact": [
+    "Sam Froling",
+    "member_of",
+    "Illawarra Hawks"
+   ],
+   "batch": 3,
+   "closed_book": "Illawarra Hawks",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was ChatGPT released?",
+   "answer": "November 30, 2022",
+   "fact": [
+    "ChatGPT",
+    "released_on",
+    "2022-11-30"
+   ],
+   "batch": 6,
+   "closed_book": "November 30, 2022",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Microsoft?",
+   "answer": "Satya Nadella",
+   "fact": [
+    "Microsoft",
+    "has_ceo",
+    "Satya Nadella"
+   ],
+   "batch": 6,
+   "closed_book": "Satya Nadella",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the price-matching policy of Walmart?",
+   "answer": "Walmart does not price match with competitors or for online purchases that later decrease in price.",
+   "fact": [
+    "Walmart",
+    "has_feature",
+    "no price matching with competitors or for online purchases that later decrease in price"
+   ],
+   "batch": 4,
+   "closed_book": "Generally no competitor price matching; limited exceptions may apply.",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What team does Chris Olave play for?",
+   "answer": "Saints",
+   "fact": [
+    "Chris Olave",
+    "plays_for",
+    "Saints"
+   ],
+   "batch": 7,
+   "closed_book": "New Orleans Saints",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is Best Buy's price-matching policy?",
+   "answer": "Best Buy price matches from qualified competitors.",
+   "fact": [
+    "Best Buy",
+    "has_feature",
+    "price matching from qualified competitors"
+   ],
+   "batch": 4,
+   "closed_book": "Price match for identical in-stock items from qualifying competitors, with exclusions.",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Zach Charbonnet play for?",
+   "answer": "Seattle Seahawks",
+   "fact": [
+    "Zach Charbonnet",
+    "plays_for",
+    "Seattle Seahawks"
+   ],
+   "batch": 6,
+   "closed_book": "Seattle Seahawks",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the price-matching policy of Amazon?",
+   "answer": "Amazon has no price matching.",
+   "fact": [
+    "Amazon",
+    "has_feature",
+    "no price matching"
+   ],
+   "batch": 4,
+   "closed_book": "No price matching on Amazon purchases",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Dallas Goedert play for?",
+   "answer": "Philadelphia Eagles",
+   "fact": [
+    "Dallas Goedert",
+    "plays_for",
+    "Philadelphia Eagles"
+   ],
+   "batch": 1,
+   "closed_book": "Philadelphia Eagles",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team will sign Shohei Ohtani?",
+   "answer": "Los Angeles Dodgers",
+   "fact": [
+    "Shohei Ohtani",
+    "signed_with",
+    "Los Angeles Dodgers"
+   ],
+   "batch": 7,
+   "closed_book": "Los Angeles Dodgers",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was OpenAI founded?",
+   "answer": "2015",
+   "fact": [
+    "OpenAI",
+    "founded_in_year",
+    "2015"
+   ],
+   "batch": 2,
+   "closed_book": "December 2015",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where is Manchester United located?",
+   "answer": "Newton Heath",
+   "fact": [
+    "Manchester United",
+    "located_in",
+    "Newton Heath"
+   ],
+   "batch": 3,
+   "closed_book": "Old Trafford, Greater Manchester, England",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was OpenAI founded?",
+   "answer": "Late 2015",
+   "fact": [
+    "OpenAI",
+    "founded_in_year",
+    "late 2015"
+   ],
+   "batch": 7,
+   "closed_book": "December 2015",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was ChatGPT initially launched?",
+   "answer": "2022-11-30",
+   "fact": [
+    "ChatGPT",
+    "released_on",
+    "2022-11-30"
+   ],
+   "batch": 0,
+   "closed_book": "November 30, 2022",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the full name of the NBA?",
+   "answer": "National Basketball Association",
+   "fact": [
+    "NBA",
+    "has_full_name",
+    "National Basketball Association"
+   ],
+   "batch": 5,
+   "closed_book": "National Basketball Association",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Brandon Aiyuk play for?",
+   "answer": "49ers",
+   "fact": [
+    "Brandon Aiyuk",
+    "plays_for",
+    "49ers"
+   ],
+   "batch": 1,
+   "closed_book": "San Francisco 49ers",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When did Hamas attack Israelis?",
+   "answer": "October 7",
+   "fact": [
+    "Hamas",
+    "occurred_on",
+    "October 7"
+   ],
+   "batch": 3,
+   "closed_book": "October 7, 2023",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the resolution of the Blink Outdoor 4?",
+   "answer": "1080p",
+   "fact": [
+    "Blink Outdoor 4",
+    "has_feature",
+    "1080p resolution"
+   ],
+   "batch": 1,
+   "closed_book": "1080p",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What team does Maxx Crosby play for?",
+   "answer": "Las Vegas Raiders",
+   "fact": [
+    "Maxx Crosby",
+    "plays_for",
+    "Las Vegas Raiders"
+   ],
+   "batch": 4,
+   "closed_book": "Las Vegas Raiders",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of FTX?",
+   "answer": "Sam Bankman-Fried",
+   "fact": [
+    "FTX",
+    "has_ceo",
+    "Sam Bankman-Fried"
+   ],
+   "batch": 1,
+   "closed_book": "Sam Bankman-Fried",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Jahmyr Gibbs play for?",
+   "answer": "Detroit Lions",
+   "fact": [
+    "Jahmyr Gibbs",
+    "plays_for",
+    "Detroit Lions"
+   ],
+   "batch": 4,
+   "closed_book": "Detroit Lions",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who directed Renaissance: A Film by Beyonc\u00e9?",
+   "answer": "Beyonc\u00e9",
+   "fact": [
+    "Renaissance: A Film by Beyonc\u00e9",
+    "directed_by",
+    "Beyonc\u00e9"
+   ],
+   "batch": 5,
+   "closed_book": "Beyonc\u00e9",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Aaron Donald play for?",
+   "answer": "Los Angeles Rams",
+   "fact": [
+    "Aaron Donald",
+    "plays_for",
+    "Los Angeles Rams"
+   ],
+   "batch": 6,
+   "closed_book": "Los Angeles Rams",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Meta?",
+   "answer": "Mark Zuckerberg",
+   "fact": [
+    "Meta",
+    "has_ceo",
+    "Mark Zuckerberg"
+   ],
+   "batch": 3,
+   "closed_book": "Mark Zuckerberg",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Meta?",
+   "answer": "Mark Zuckerberg",
+   "fact": [
+    "Meta",
+    "has_ceo",
+    "Mark Zuckerberg"
+   ],
+   "batch": 2,
+   "closed_book": "Mark Zuckerberg",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was ChatGPT released?",
+   "answer": "2022-11-30",
+   "fact": [
+    "ChatGPT",
+    "released_on",
+    "2022-11-30"
+   ],
+   "batch": 0,
+   "closed_book": "November 30, 2022",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Jason Kelce play for?",
+   "answer": "Philadelphia Eagles",
+   "fact": [
+    "Jason Kelce",
+    "plays_for",
+    "Philadelphia Eagles"
+   ],
+   "batch": 0,
+   "closed_book": "Philadelphia Eagles",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of OpenAI?",
+   "answer": "Sam Altman",
+   "fact": [
+    "OpenAI",
+    "has_ceo",
+    "Sam Altman"
+   ],
+   "batch": 0,
+   "closed_book": "Sam Altman",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Twitch founded?",
+   "answer": "2015",
+   "fact": [
+    "Twitch",
+    "founded_in_year",
+    "2015"
+   ],
+   "batch": 3,
+   "closed_book": "June 2011",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What team does Tyler Glasnow play for?",
+   "answer": "Los Angeles Dodgers",
+   "fact": [
+    "Tyler Glasnow",
+    "plays_for",
+    "Los Angeles Dodgers"
+   ],
+   "batch": 6,
+   "closed_book": "Los Angeles Dodgers",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the final result of the Inter Miami vs FC Cincinnati match?",
+   "answer": "1-0",
+   "fact": [
+    "Inter Miami vs FC Cincinnati",
+    "final_score",
+    "1-0"
+   ],
+   "batch": 1,
+   "closed_book": "Need match date/competition.",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is the legal basis that Meta claimed for running the ads, as disputed between DPAs?",
+   "answer": "Performance of a contract, and then legitimate interests for the processing",
+   "fact": [
+    "Meta",
+    "stated",
+    "it claimed performance of a contract and then legitimate interests for the processing"
+   ],
+   "batch": 0,
+   "closed_book": "Contract necessity under GDPR Art. 6(1)(b)",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Justin Jefferson play for?",
+   "answer": "Minnesota Vikings",
+   "fact": [
+    "Justin Jefferson",
+    "plays_for",
+    "Minnesota Vikings"
+   ],
+   "batch": 2,
+   "closed_book": "Minnesota Vikings",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is Derek Carr's current team?",
+   "answer": "New Orleans Saints",
+   "fact": [
+    "Derek Carr",
+    "plays_for",
+    "New Orleans Saints"
+   ],
+   "batch": 8,
+   "closed_book": "New Orleans Saints",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Mozilla?",
+   "answer": "Mitchell Baker",
+   "fact": [
+    "Mitchell Baker",
+    "ceo_of",
+    "Mozilla"
+   ],
+   "batch": 5,
+   "closed_book": "Laura Chambers",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Who fired Sam Altman from OpenAI?",
+   "answer": "OpenAI board of directors",
+   "fact": [
+    "OpenAI board of directors",
+    "laid_off",
+    "Sam Altman"
+   ],
+   "batch": 6,
+   "closed_book": "OpenAI's board of directors",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What team does Patrick Mahomes play for?",
+   "answer": "Kansas City Chiefs",
+   "fact": [
+    "Patrick Mahomes",
+    "plays_for",
+    "Kansas City Chiefs"
+   ],
+   "batch": 7,
+   "closed_book": "Kansas City Chiefs",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was the Sony WF-1000XM5 released?",
+   "answer": "2023-07",
+   "fact": [
+    "Sony WF-1000XM5",
+    "published_on",
+    "2023-07"
+   ],
+   "batch": 1,
+   "closed_book": "July 24, 2023",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who created Castlevania: Nocturne?",
+   "answer": "Clive Bradley",
+   "fact": [
+    "Castlevania: Nocturne",
+    "created_by",
+    "Clive Bradley"
+   ],
+   "batch": 0,
+   "closed_book": "Clive Bradley",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which club does Alphonso Davies play for?",
+   "answer": "Bayern",
+   "fact": [
+    "Alphonso Davies",
+    "plays_for",
+    "Bayern"
+   ],
+   "batch": 1,
+   "closed_book": "Bayern Munich",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was FTX founded?",
+   "answer": "2019",
+   "fact": [
+    "FTX",
+    "founded_in_year",
+    "2019"
+   ],
+   "batch": 0,
+   "closed_book": "2019",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When did Jada Pinkett Smith and Will Smith get married?",
+   "answer": "1997",
+   "fact": [
+    "Will Smith",
+    "married_in_year",
+    "1997"
+   ],
+   "batch": 2,
+   "closed_book": "December 31, 1997",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the price of the MacBook Pro?",
+   "answer": "$1,800",
+   "fact": [
+    "MacBook Pro",
+    "has_price",
+    "$1,800"
+   ],
+   "batch": 2,
+   "closed_book": "Starts at $1,599 (14-inch) / $2,499 (16-inch)",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was Bard released?",
+   "answer": "2023-02 (February 2023)",
+   "fact": [
+    "Bard",
+    "released_on",
+    "2023-02"
+   ],
+   "batch": 2,
+   "closed_book": "March 21, 2023",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What team does Jared Goff play for?",
+   "answer": "Detroit Lions",
+   "fact": [
+    "Jared Goff",
+    "plays_for",
+    "Detroit Lions"
+   ],
+   "batch": 2,
+   "closed_book": "Detroit Lions",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What team does Rashee Rice play for?",
+   "answer": "Kansas City Chiefs",
+   "fact": [
+    "Rashee Rice",
+    "plays_for",
+    "Kansas City Chiefs"
+   ],
+   "batch": 7,
+   "closed_book": "Kansas City Chiefs",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the promo code for Bet365?",
+   "answer": "TSNCO",
+   "fact": [
+    "Bet365",
+    "has_bonus_code",
+    "TSNCO"
+   ],
+   "batch": 7,
+   "closed_book": "No universal code; check Bet365 directly",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is the price-matching policy of Target?",
+   "answer": "Target offers a price adjustment for purchases made between Oct. 22 and Dec. 24 if the price drops and proof of purchase is shown.",
+   "fact": [
+    "Target",
+    "has_feature",
+    "price adjustment for purchases made between Oct. 22 and Dec. 24 if the cost lowers and proof of purchase is shown"
+   ],
+   "batch": 4,
+   "closed_book": "Matches select competitor prices with exclusions",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is the price of Nintendo Switch Online subscription?",
+   "answer": "$19.99 a year",
+   "fact": [
+    "Nintendo Switch Online",
+    "has_price",
+    "$19.99 a year"
+   ],
+   "batch": 6,
+   "closed_book": "About $19.99/year for Individual; Family $34.99/year",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is Erik ten Hag's role at Manchester United?",
+   "answer": "Manager of Manchester United",
+   "fact": [
+    "Erik ten Hag",
+    "has_role",
+    "manager of Manchester United"
+   ],
+   "batch": 4,
+   "closed_book": "Former manager",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Snap?",
+   "answer": "Evan Spiegel",
+   "fact": [
+    "Snap",
+    "has_ceo",
+    "Evan Spiegel"
+   ],
+   "batch": 5,
+   "closed_book": "Evan Spiegel",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When did Jada Pinkett Smith and Will Smith get married?",
+   "answer": "1997",
+   "fact": [
+    "Will Smith",
+    "married_in_year",
+    "1997"
+   ],
+   "batch": 2,
+   "closed_book": "December 31, 1997",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Levy born?",
+   "answer": "England",
+   "fact": [
+    "Levy",
+    "born_in",
+    "England"
+   ],
+   "batch": 7,
+   "closed_book": "Cannot be determined without more context",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What team does Jayden Reed play for?",
+   "answer": "Green Bay Packers",
+   "fact": [
+    "Jayden Reed",
+    "plays_for",
+    "Green Bay Packers"
+   ],
+   "batch": 7,
+   "closed_book": "Green Bay Packers",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Lionel Messi play for?",
+   "answer": "Inter Miami",
+   "fact": [
+    "Lionel Messi",
+    "plays_for",
+    "Inter Miami"
+   ],
+   "batch": 1,
+   "closed_book": "Inter Miami",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What platform is Super Mario Bros. Wonder available on?",
+   "answer": "Nintendo Switch",
+   "fact": [
+    "Super Mario Bros. Wonder",
+    "available_on",
+    "Nintendo Switch"
+   ],
+   "batch": 3,
+   "closed_book": "Nintendo Switch",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Puka Nacua play for?",
+   "answer": "Los Angeles Rams",
+   "fact": [
+    "Puka Nacua",
+    "plays_for",
+    "Los Angeles Rams"
+   ],
+   "batch": 7,
+   "closed_book": "Los Angeles Rams",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Trevor Lawrence play for?",
+   "answer": "Jacksonville Jaguars",
+   "fact": [
+    "Trevor Lawrence",
+    "plays_for",
+    "Jacksonville Jaguars"
+   ],
+   "batch": 0,
+   "closed_book": "Jacksonville Jaguars",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Gardner Minshew play for?",
+   "answer": "Indianapolis Colts",
+   "fact": [
+    "Gardner Minshew",
+    "plays_for",
+    "Indianapolis Colts"
+   ],
+   "batch": 2,
+   "closed_book": "Las Vegas Raiders",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Epic Games?",
+   "answer": "Tim Sweeney",
+   "fact": [
+    "Epic Games",
+    "has_ceo",
+    "Tim Sweeney"
+   ],
+   "batch": 0,
+   "closed_book": "Tim Sweeney",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which NFL team does Tony Pollard play for?",
+   "answer": "Dallas Cowboys",
+   "fact": [
+    "Tony Pollard",
+    "plays_for",
+    "Dallas Cowboys"
+   ],
+   "batch": 6,
+   "closed_book": "Tennessee Titans",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was OpenAI founded?",
+   "answer": "Late 2015",
+   "fact": [
+    "OpenAI",
+    "founded_in_year",
+    "late 2015"
+   ],
+   "batch": 6,
+   "closed_book": "December 2015",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Rachin Ravindra play for?",
+   "answer": "Chennai Super Kings",
+   "fact": [
+    "Rachin Ravindra",
+    "played_for",
+    "Chennai Super Kings"
+   ],
+   "batch": 6,
+   "closed_book": "New Zealand, Wellington, Chennai Super Kings",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What team does Sam LaPorta play for?",
+   "answer": "Detroit Lions",
+   "fact": [
+    "Sam LaPorta",
+    "plays_for",
+    "Detroit Lions"
+   ],
+   "batch": 7,
+   "closed_book": "Detroit Lions",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the College Football Playoff?",
+   "answer": "A playoff that starts with the New Year's Six bowl games, with two of them serving as semifinals to determine the teams in the National Championship.",
+   "fact": [
+    "College Football Playoff",
+    "defined_as",
+    "starts with the New Year's Six bowl games, of which two act as semifinal games to determine which teams will play in the National Championship"
+   ],
+   "batch": 8,
+   "closed_book": "A postseason tournament to decide the FBS national champion.",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was OpenAI founded?",
+   "answer": "2015",
+   "fact": [
+    "OpenAI",
+    "founded_in_year",
+    "2015"
+   ],
+   "batch": 0,
+   "closed_book": "December 2015",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the result of the match between Inter Miami and FC Cincinnati?",
+   "answer": "1-0",
+   "fact": [
+    "Inter Miami vs FC Cincinnati",
+    "final_score",
+    "1-0"
+   ],
+   "batch": 1,
+   "closed_book": "Need match date for result.",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is Sam Howell's team?",
+   "answer": "Commanders",
+   "fact": [
+    "Sam Howell",
+    "plays_for",
+    "Commanders"
+   ],
+   "batch": 8,
+   "closed_book": "Seattle Seahawks",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is Justin Jefferson's injury status?",
+   "answer": "out",
+   "fact": [
+    "Justin Jefferson",
+    "has_injury",
+    "out"
+   ],
+   "batch": 6,
+   "closed_book": "Unknown without current updates",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Which NFL team does Derrick Henry play for?",
+   "answer": "Tennessee Titans",
+   "fact": [
+    "Derrick Henry",
+    "plays_for",
+    "Tennessee Titans"
+   ],
+   "batch": 6,
+   "closed_book": "Baltimore Ravens",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Which club does Jamal Musiala play for?",
+   "answer": "Bayern Munich",
+   "fact": [
+    "Jamal Musiala",
+    "plays_for",
+    "Bayern Munich"
+   ],
+   "batch": 0,
+   "closed_book": "Bayern Munich",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the outcome of the Google and Epic Games trial?",
+   "answer": "Google was defeated by Epic Games in the lawsuit.",
+   "fact": [
+    "Epic Games lawsuit",
+    "defeated",
+    "Google"
+   ],
+   "batch": 6,
+   "closed_book": "Google lost; remedies ordered, appeal pending.",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who founded FTX?",
+   "answer": "Sam Bankman-Fried",
+   "fact": [
+    "FTX",
+    "founded_by",
+    "Sam Bankman-Fried"
+   ],
+   "batch": 1,
+   "closed_book": "Sam Bankman-Fried",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which NFL team does Justin Jefferson play for?",
+   "answer": "Vikings",
+   "fact": [
+    "Justin Jefferson",
+    "plays_for",
+    "Vikings"
+   ],
+   "batch": 7,
+   "closed_book": "Minnesota Vikings",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Jared Goff play for?",
+   "answer": "Detroit Lions",
+   "fact": [
+    "Jared Goff",
+    "plays_for",
+    "Detroit Lions"
+   ],
+   "batch": 1,
+   "closed_book": "Detroit Lions",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of OpenAI?",
+   "answer": "Sam Altman",
+   "fact": [
+    "OpenAI",
+    "has_ceo",
+    "Sam Altman"
+   ],
+   "batch": 8,
+   "closed_book": "Sam Altman",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is Geno Smith's injury?",
+   "answer": "elbow issue",
+   "fact": [
+    "Geno Smith",
+    "has_feature",
+    "elbow issue"
+   ],
+   "batch": 0,
+   "closed_book": "Knee injury",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is Levy's role or position?",
+   "answer": "foreign media advisor",
+   "fact": [
+    "Levy",
+    "role_at",
+    "foreign media advisor"
+   ],
+   "batch": 7,
+   "closed_book": "depends on context",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Mozilla?",
+   "answer": "Mitchell Baker",
+   "fact": [
+    "Mitchell Baker",
+    "ceo_of",
+    "Mozilla"
+   ],
+   "batch": 5,
+   "closed_book": "Laura Chambers",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Cheslin Kolbe play for?",
+   "answer": "Springboks",
+   "fact": [
+    "Cheslin Kolbe",
+    "plays_for",
+    "Springboks"
+   ],
+   "batch": 3,
+   "closed_book": "Tokyo Sungoliath",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What position does Travis Kelce play?",
+   "answer": "tight end",
+   "fact": [
+    "Travis Kelce",
+    "plays_position",
+    "tight end"
+   ],
+   "batch": 7,
+   "closed_book": "Tight end",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is Taylor Swift's occupation?",
+   "answer": "singer",
+   "fact": [
+    "Taylor Swift",
+    "occupation",
+    "singer"
+   ],
+   "batch": 2,
+   "closed_book": "Singer-songwriter",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which club does Alejandro Garnacho play for?",
+   "answer": "Manchester United",
+   "fact": [
+    "Alejandro Garnacho",
+    "plays_for",
+    "Manchester United"
+   ],
+   "batch": 2,
+   "closed_book": "Manchester United",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of OpenAI?",
+   "answer": "Sam Altman",
+   "fact": [
+    "OpenAI",
+    "has_ceo",
+    "Sam Altman"
+   ],
+   "batch": 6,
+   "closed_book": "Sam Altman",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which NFL team does Tyjae Spears play for?",
+   "answer": "Tennessee Titans",
+   "fact": [
+    "Tyjae Spears",
+    "plays_for",
+    "Tennessee Titans"
+   ],
+   "batch": 6,
+   "closed_book": "Tennessee Titans",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who developed Fortnite?",
+   "answer": "Epic",
+   "fact": [
+    "Fortnite",
+    "developed_by",
+    "Epic"
+   ],
+   "batch": 3,
+   "closed_book": "Epic Games",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Super Smash Bros. Ultimate released?",
+   "answer": "2018",
+   "fact": [
+    "Super Smash Bros. Ultimate",
+    "released_in_year",
+    "2018"
+   ],
+   "batch": 3,
+   "closed_book": "December 7, 2018",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Jaxon Smith-Njigba play for?",
+   "answer": "Seattle Seahawks",
+   "fact": [
+    "Jaxon Smith-Njigba",
+    "plays_for",
+    "Seattle Seahawks"
+   ],
+   "batch": 7,
+   "closed_book": "Seattle Seahawks",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who developed Super Mario Bros. Wonder?",
+   "answer": "Nintendo EPD",
+   "fact": [
+    "Super Mario Bros. Wonder",
+    "developed_by",
+    "Nintendo EPD"
+   ],
+   "batch": 3,
+   "closed_book": "Nintendo EPD",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was Engadget founded?",
+   "answer": "2004",
+   "fact": [
+    "Engadget",
+    "founded_in_year",
+    "2004"
+   ],
+   "batch": 1,
+   "closed_book": "March 2004",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the Digital Services Act?",
+   "answer": "The European Union's rebooted digital rulebook",
+   "fact": [
+    "Digital Services Act",
+    "is_a",
+    "European Union\u2019s rebooted digital rulebook"
+   ],
+   "batch": 2,
+   "closed_book": "EU law regulating online platforms for safety and transparency",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Curtis Samuel play for?",
+   "answer": "Washington",
+   "fact": [
+    "Curtis Samuel",
+    "plays_for",
+    "Washington"
+   ],
+   "batch": 5,
+   "closed_book": "Buffalo Bills",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was ChatGPT launched?",
+   "answer": "2022-11-30",
+   "fact": [
+    "ChatGPT",
+    "released_on",
+    "2022-11-30"
+   ],
+   "batch": 0,
+   "closed_book": "November 30, 2022",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What team does Jason Kelce play for?",
+   "answer": "Philadelphia Eagles",
+   "fact": [
+    "Jason Kelce",
+    "plays_for",
+    "Philadelphia Eagles"
+   ],
+   "batch": 0,
+   "closed_book": "Philadelphia Eagles",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who created Castlevania: Nocturne?",
+   "answer": "Clive Bradley",
+   "fact": [
+    "Castlevania: Nocturne",
+    "created_by",
+    "Clive Bradley"
+   ],
+   "batch": 0,
+   "closed_book": "Clive Bradley",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who developed Super Mario Bros. Wonder?",
+   "answer": "Nintendo EPD",
+   "fact": [
+    "Super Mario Bros. Wonder",
+    "developed_by",
+    "Nintendo EPD"
+   ],
+   "batch": 3,
+   "closed_book": "Nintendo EPD",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the name of the author of the passage?",
+   "answer": "Medea",
+   "fact": [
+    "Medea",
+    "has_role",
+    "author"
+   ],
+   "batch": 5,
+   "closed_book": "Cannot be determined without the passage",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Microsoft?",
+   "answer": "Satya Nadella",
+   "fact": [
+    "Microsoft",
+    "has_ceo",
+    "Satya Nadella"
+   ],
+   "batch": 6,
+   "closed_book": "Satya Nadella",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Google?",
+   "answer": "Sundar Pichai",
+   "fact": [
+    "Google",
+    "has_ceo",
+    "Sundar Pichai"
+   ],
+   "batch": 3,
+   "closed_book": "Sundar Pichai",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does C.J. Stroud play for?",
+   "answer": "Houston Texans",
+   "fact": [
+    "C.J. Stroud",
+    "plays_for",
+    "Houston Texans"
+   ],
+   "batch": 7,
+   "closed_book": "Houston Texans",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the Sporting News?",
+   "answer": "a sports news publication",
+   "fact": [
+    "Sporting News",
+    "is_a",
+    "sports news publication"
+   ],
+   "batch": 0,
+   "closed_book": "American sports publication",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Christian McCaffrey play for?",
+   "answer": "San Francisco 49ers",
+   "fact": [
+    "Christian McCaffrey",
+    "plays_for",
+    "San Francisco 49ers"
+   ],
+   "batch": 6,
+   "closed_book": "San Francisco 49ers",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which NBA team did Anthony Lamb play for?",
+   "answer": "Golden State Warriors",
+   "fact": [
+    "Anthony Lamb",
+    "played_for",
+    "Golden State Warriors"
+   ],
+   "batch": 3,
+   "closed_book": "Golden State Warriors",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the release date of the Sony WF-1000XM5?",
+   "answer": "2023-07",
+   "fact": [
+    "Sony WF-1000XM5",
+    "published_on",
+    "2023-07"
+   ],
+   "batch": 2,
+   "closed_book": "August 2023",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of OpenAI?",
+   "answer": "Sam Altman",
+   "fact": [
+    "OpenAI",
+    "has_ceo",
+    "Sam Altman"
+   ],
+   "batch": 7,
+   "closed_book": "Sam Altman",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Apple?",
+   "answer": "Tim Cook",
+   "fact": [
+    "Apple",
+    "has_ceo",
+    "Tim Cook"
+   ],
+   "batch": 4,
+   "closed_book": "Tim Cook",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is Tye Brady's occupation?",
+   "answer": "Chief technologist for robotics",
+   "fact": [
+    "Tye Brady",
+    "has_role",
+    "chief technologist for robotics"
+   ],
+   "batch": 4,
+   "closed_book": "Chief Technologist at Amazon Robotics",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of OpenAI?",
+   "answer": "Sam Altman",
+   "fact": [
+    "OpenAI",
+    "has_ceo",
+    "Sam Altman"
+   ],
+   "batch": 2,
+   "closed_book": "Sam Altman",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is Travis Kelce's position?",
+   "answer": "tight end",
+   "fact": [
+    "Travis Kelce",
+    "plays_position",
+    "tight end"
+   ],
+   "batch": 0,
+   "closed_book": "Tight end",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Cole Palmer born?",
+   "answer": "Wythenshawe",
+   "fact": [
+    "Cole Palmer",
+    "born_in",
+    "Wythenshawe"
+   ],
+   "batch": 5,
+   "closed_book": "Manchester, England",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was FTX founded?",
+   "answer": "2019",
+   "fact": [
+    "FTX",
+    "founded_in_year",
+    "2019"
+   ],
+   "batch": 1,
+   "closed_book": "2019",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When did Eddie Jones become the coach of the Wallabies?",
+   "answer": "2023",
+   "fact": [
+    "Eddie Jones",
+    "named_coach_on",
+    "2023"
+   ],
+   "batch": 2,
+   "closed_book": "January 2023",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of OpenAI?",
+   "answer": "Sam Altman",
+   "fact": [
+    "OpenAI",
+    "has_ceo",
+    "Sam Altman"
+   ],
+   "batch": 7,
+   "closed_book": "Sam Altman",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was FTX founded?",
+   "answer": "2019",
+   "fact": [
+    "FTX",
+    "founded_in_year",
+    "2019"
+   ],
+   "batch": 0,
+   "closed_book": "2019",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Garrett Wilson play for?",
+   "answer": "New York Jets",
+   "fact": [
+    "Garrett Wilson",
+    "plays_for",
+    "New York Jets"
+   ],
+   "batch": 2,
+   "closed_book": "New York Jets",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who created Castlevania: Nocturne?",
+   "answer": "Clive Bradley",
+   "fact": [
+    "Castlevania: Nocturne",
+    "created_by",
+    "Clive Bradley"
+   ],
+   "batch": 0,
+   "closed_book": "Clive Bradley",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What team does Travis Kelce play for?",
+   "answer": "Kansas City Chiefs",
+   "fact": [
+    "Travis Kelce",
+    "plays_for",
+    "Kansas City Chiefs"
+   ],
+   "batch": 4,
+   "closed_book": "Kansas City Chiefs",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What team does Tyler Glasnow play for?",
+   "answer": "Los Angeles Dodgers",
+   "fact": [
+    "Tyler Glasnow",
+    "plays_for",
+    "Los Angeles Dodgers"
+   ],
+   "batch": 6,
+   "closed_book": "Los Angeles Dodgers",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was OpenAI founded?",
+   "answer": "Late 2015",
+   "fact": [
+    "OpenAI",
+    "founded_in_year",
+    "late 2015"
+   ],
+   "batch": 7,
+   "closed_book": "December 2015",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the price of the ESR travel kit?",
+   "answer": "$40",
+   "fact": [
+    "ESR travel kit",
+    "has_price",
+    "$40"
+   ],
+   "batch": 2,
+   "closed_book": "Varies by kit and retailer",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is Jaylen Waddle's jersey number?",
+   "answer": "17",
+   "fact": [
+    "Jaylen Waddle",
+    "jersey_number",
+    "17"
+   ],
+   "batch": 3,
+   "closed_book": "17",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What was the Federal Reserve's main interest rate level as of the article?",
+   "answer": "above 5.25 per cent",
+   "fact": [
+    "Federal Reserve",
+    "has_interest_rate",
+    "above 5.25 per cent"
+   ],
+   "batch": 0,
+   "closed_book": "Cannot determine without the article",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Facundo Farias play for?",
+   "answer": "Inter Miami",
+   "fact": [
+    "Facundo Farias",
+    "plays_for",
+    "Inter Miami"
+   ],
+   "batch": 1,
+   "closed_book": "Inter Miami CF",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Synapse?",
+   "answer": "Sankaet Pathak",
+   "fact": [
+    "Synapse",
+    "ceo",
+    "Sankaet Pathak"
+   ],
+   "batch": 0,
+   "closed_book": "Sankaet Pathak",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What platforms is Super Mario Bros. Wonder available on?",
+   "answer": "Nintendo Switch",
+   "fact": [
+    "Super Mario Bros. Wonder",
+    "available_on",
+    "Nintendo Switch"
+   ],
+   "batch": 3,
+   "closed_book": "Nintendo Switch",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is Sam Altman's role at OpenAI?",
+   "answer": "CEO",
+   "fact": [
+    "Sam Altman",
+    "ceo_of",
+    "OpenAI"
+   ],
+   "batch": 6,
+   "closed_book": "CEO and co-founder",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is Jake Paul?",
+   "answer": "An influencer boxer",
+   "fact": [
+    "Jake Paul",
+    "is_a",
+    "influencer boxer"
+   ],
+   "batch": 0,
+   "closed_book": "American YouTuber and professional boxer",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is Justin Jefferson's injury status?",
+   "answer": "out",
+   "fact": [
+    "Justin Jefferson",
+    "has_injury",
+    "out"
+   ],
+   "batch": 5,
+   "closed_book": "Unknown without current updates",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Who developed Diablo 4?",
+   "answer": "Blizzard Entertainment",
+   "fact": [
+    "Diablo 4",
+    "developed_by",
+    "Blizzard Entertainment"
+   ],
+   "batch": 3,
+   "closed_book": "Blizzard Entertainment",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is Benjamin Netanyahu?",
+   "answer": "Prime Minister of Israel",
+   "fact": [
+    "Benjamin Netanyahu",
+    "has_role",
+    "Prime Minister of Israel"
+   ],
+   "batch": 3,
+   "closed_book": "Israeli Prime Minister",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was FTX founded?",
+   "answer": "2019",
+   "fact": [
+    "FTX",
+    "founded_in_year",
+    "2019"
+   ],
+   "batch": 1,
+   "closed_book": "2019",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the verdict in Sam Bankman-Fried's court case?",
+   "answer": "Guilty on seven counts, including wire fraud",
+   "fact": [
+    "Sam Bankman-Fried",
+    "is",
+    "guilty on seven counts including charges of wire fraud"
+   ],
+   "batch": 0,
+   "closed_book": "Guilty on all counts",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where is Hamas based?",
+   "answer": "Gaza",
+   "fact": [
+    "Hamas",
+    "located_in",
+    "Gaza"
+   ],
+   "batch": 2,
+   "closed_book": "Gaza Strip",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which NFL team does Stefon Diggs play for?",
+   "answer": "Bills",
+   "fact": [
+    "Stefon Diggs",
+    "plays_for",
+    "Bills"
+   ],
+   "batch": 7,
+   "closed_book": "Houston Texans",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the interviewee?",
+   "answer": "Tim Sweeney",
+   "fact": [
+    "Tim Sweeney",
+    "is_a",
+    "interviewee"
+   ],
+   "batch": 4,
+   "closed_book": "Cannot be determined",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Meta?",
+   "answer": "Mark Zuckerberg",
+   "fact": [
+    "Meta",
+    "has_ceo",
+    "Mark Zuckerberg"
+   ],
+   "batch": 7,
+   "closed_book": "Mark Zuckerberg",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the manager of Manchester United?",
+   "answer": "Erik ten Hag",
+   "fact": [
+    "Manchester United",
+    "has_manager",
+    "Erik ten Hag"
+   ],
+   "batch": 5,
+   "closed_book": "R\u00faben Amorim",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was OpenAI founded?",
+   "answer": "Late 2015",
+   "fact": [
+    "OpenAI",
+    "founded_in_year",
+    "late 2015"
+   ],
+   "batch": 6,
+   "closed_book": "December 2015",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When was the Apple Watch Ultra 2 released?",
+   "answer": "2023-09 (September 2023)",
+   "fact": [
+    "Apple Watch Ultra 2",
+    "released_on",
+    "2023-09"
+   ],
+   "batch": 2,
+   "closed_book": "September 22, 2023",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is FTX?",
+   "answer": "A failed cryptocurrency exchange",
+   "fact": [
+    "FTX",
+    "is_a",
+    "failed cryptocurrency exchange"
+   ],
+   "batch": 0,
+   "closed_book": "A collapsed cryptocurrency exchange",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Jayden Reed play for?",
+   "answer": "Green Bay Packers",
+   "fact": [
+    "Jayden Reed",
+    "plays_for",
+    "Green Bay Packers"
+   ],
+   "batch": 8,
+   "closed_book": "Green Bay Packers",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Joe Burrow play for?",
+   "answer": "Cincinnati Bengals",
+   "fact": [
+    "Joe Burrow",
+    "plays_for",
+    "Cincinnati Bengals"
+   ],
+   "batch": 5,
+   "closed_book": "Cincinnati Bengals",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team is Chuba Hubbard associated with?",
+   "answer": "Carolina Panthers",
+   "fact": [
+    "Chuba Hubbard",
+    "plays_for",
+    "Carolina Panthers"
+   ],
+   "batch": 1,
+   "closed_book": "Carolina Panthers",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who founded Flexport?",
+   "answer": "Ryan Petersen",
+   "fact": [
+    "Flexport",
+    "founded_by",
+    "Ryan Petersen"
+   ],
+   "batch": 1,
+   "closed_book": "Ryan Petersen",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who developed Stardew Valley?",
+   "answer": "Eric Barone",
+   "fact": [
+    "Stardew Valley",
+    "created_by",
+    "Eric Barone"
+   ],
+   "batch": 3,
+   "closed_book": "Eric Barone (ConcernedApe)",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where was Levy born?",
+   "answer": "England",
+   "fact": [
+    "Levy",
+    "born_in",
+    "England"
+   ],
+   "batch": 7,
+   "closed_book": "Cannot be determined without more context",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Sam LaPorta play for?",
+   "answer": "Detroit Lions",
+   "fact": [
+    "Sam LaPorta",
+    "plays_for",
+    "Detroit Lions"
+   ],
+   "batch": 2,
+   "closed_book": "Detroit Lions",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Google?",
+   "answer": "Sundar Pichai",
+   "fact": [
+    "Google",
+    "has_ceo",
+    "Sundar Pichai"
+   ],
+   "batch": 3,
+   "closed_book": "Sundar Pichai",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Pebble?",
+   "answer": "Gabor Cselle",
+   "fact": [
+    "Pebble",
+    "has_ceo",
+    "Gabor Cselle"
+   ],
+   "batch": 3,
+   "closed_book": "Eric Migicovsky",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What team does Patrick Mahomes play for?",
+   "answer": "Kansas City Chiefs",
+   "fact": [
+    "Patrick Mahomes",
+    "plays_for",
+    "Kansas City Chiefs"
+   ],
+   "batch": 0,
+   "closed_book": "Kansas City Chiefs",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What team does T.J. Hockenson play for?",
+   "answer": "Minnesota Vikings",
+   "fact": [
+    "T.J. Hockenson",
+    "plays_for",
+    "Minnesota Vikings"
+   ],
+   "batch": 5,
+   "closed_book": "Minnesota Vikings",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the price-matching policy for Amazon?",
+   "answer": "Amazon has no price matching.",
+   "fact": [
+    "Amazon",
+    "has_feature",
+    "no price matching"
+   ],
+   "batch": 4,
+   "closed_book": "No general price-matching policy",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the release date of Marvel's Spider-Man 2?",
+   "answer": "2023-11-01",
+   "fact": [
+    "Marvel's Spider-Man 2",
+    "released_on",
+    "2023-11-01"
+   ],
+   "batch": 2,
+   "closed_book": "October 20, 2023",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Chase Young play for?",
+   "answer": "San Francisco 49ers",
+   "fact": [
+    "Chase Young",
+    "plays_for",
+    "San Francisco 49ers"
+   ],
+   "batch": 4,
+   "closed_book": "New Orleans Saints",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was OpenAI founded?",
+   "answer": "2015",
+   "fact": [
+    "OpenAI",
+    "founded_in_year",
+    "2015"
+   ],
+   "batch": 0,
+   "closed_book": "December 2015",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Salvon Ahmed play for?",
+   "answer": "Miami Dolphins",
+   "fact": [
+    "Salvon Ahmed",
+    "plays_for",
+    "Miami Dolphins"
+   ],
+   "batch": 1,
+   "closed_book": "Miami Dolphins",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What team does Chase Young play for?",
+   "answer": "San Francisco 49ers",
+   "fact": [
+    "Chase Young",
+    "plays_for",
+    "San Francisco 49ers"
+   ],
+   "batch": 4,
+   "closed_book": "New Orleans Saints",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is Tank Dell's injury?",
+   "answer": "fibula",
+   "fact": [
+    "Tank Dell",
+    "has_injury",
+    "fibula"
+   ],
+   "batch": 8,
+   "closed_book": "Torn ACL and knee damage",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "When was IronNet founded?",
+   "answer": "2014",
+   "fact": [
+    "IronNet",
+    "founded_in_year",
+    "2014"
+   ],
+   "batch": 0,
+   "closed_book": "2014",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is Ben Clark's occupation?",
+   "answer": "portfolio manager",
+   "fact": [
+    "Ben Clark",
+    "has_role",
+    "portfolio manager"
+   ],
+   "batch": 2,
+   "closed_book": "insufficient context",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What is the usual street price of Apple AirPods (2nd Gen)?",
+   "answer": "$80",
+   "fact": [
+    "Apple AirPods (2nd Gen)",
+    "has_price",
+    "$80"
+   ],
+   "batch": 1,
+   "closed_book": "About $90\u2013$130",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "What team does Jordan Love play for?",
+   "answer": "Green Bay Packers",
+   "fact": [
+    "Jordan Love",
+    "plays_for",
+    "Green Bay Packers"
+   ],
+   "batch": 7,
+   "closed_book": "Green Bay Packers",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of OpenAI?",
+   "answer": "Sam Altman",
+   "fact": [
+    "OpenAI",
+    "has_ceo",
+    "Sam Altman"
+   ],
+   "batch": 7,
+   "closed_book": "Sam Altman",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Drake London play for?",
+   "answer": "Atlanta Falcons",
+   "fact": [
+    "Drake London",
+    "plays_for",
+    "Atlanta Falcons"
+   ],
+   "batch": 2,
+   "closed_book": "Atlanta Falcons",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What position does Rashee Rice play?",
+   "answer": "wide receiver",
+   "fact": [
+    "Rashee Rice",
+    "plays_position",
+    "wide receiver"
+   ],
+   "batch": 8,
+   "closed_book": "Wide receiver",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "When did Will Smith and Jada Pinkett Smith marry?",
+   "answer": "1997",
+   "fact": [
+    "Will Smith",
+    "married_in_year",
+    "1997"
+   ],
+   "batch": 2,
+   "closed_book": "December 31, 1997",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the outcome of Sam Bankman-Fried's trial?",
+   "answer": "Guilty on seven counts, including wire fraud",
+   "fact": [
+    "Sam Bankman-Fried",
+    "is",
+    "guilty on seven counts including charges of wire fraud"
+   ],
+   "batch": 2,
+   "closed_book": "Convicted and sentenced to 25 years",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What club team does Christian Pulisic play for?",
+   "answer": "Milan",
+   "fact": [
+    "Christian Pulisic",
+    "plays_for",
+    "Milan"
+   ],
+   "batch": 2,
+   "closed_book": "AC Milan",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who developed Stardew Valley?",
+   "answer": "Eric Barone",
+   "fact": [
+    "Stardew Valley",
+    "created_by",
+    "Eric Barone"
+   ],
+   "batch": 3,
+   "closed_book": "Eric Barone (ConcernedApe)",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does James Cook play for?",
+   "answer": "Buffalo Bills",
+   "fact": [
+    "James Cook",
+    "plays_for",
+    "Buffalo Bills"
+   ],
+   "batch": 2,
+   "closed_book": "Buffalo Bills",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the battery life of the Sony WF-1000XM5 wireless earbuds?",
+   "answer": "Seven to eight hours with average use",
+   "fact": [
+    "Sony WF-1000XM5",
+    "has_feature",
+    "seven to eight hours with average use"
+   ],
+   "batch": 1,
+   "closed_book": "Up to 8 hours (buds), 24 hours total with case",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Justin Jefferson play for?",
+   "answer": "Minnesota Vikings",
+   "fact": [
+    "Justin Jefferson",
+    "plays_for",
+    "Minnesota Vikings"
+   ],
+   "batch": 3,
+   "closed_book": "Minnesota Vikings",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Where is Gogoro headquartered?",
+   "answer": "Taiwan",
+   "fact": [
+    "Gogoro",
+    "headquartered_in",
+    "Taiwan"
+   ],
+   "batch": 4,
+   "closed_book": "Taoyuan, Taiwan",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Derek Carr play for?",
+   "answer": "New Orleans Saints",
+   "fact": [
+    "Derek Carr",
+    "plays_for",
+    "New Orleans Saints"
+   ],
+   "batch": 8,
+   "closed_book": "New Orleans Saints",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who developed Diablo 4?",
+   "answer": "Blizzard Entertainment",
+   "fact": [
+    "Diablo 4",
+    "developed_by",
+    "Blizzard Entertainment"
+   ],
+   "batch": 3,
+   "closed_book": "Blizzard Entertainment",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the price of Sony WH-1000XM5?",
+   "answer": "$328",
+   "fact": [
+    "Sony WH-1000XM5",
+    "has_price",
+    "$328"
+   ],
+   "batch": 7,
+   "closed_book": "About $399.99",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Which NFL team does Jaylen Warren play for?",
+   "answer": "Steelers",
+   "fact": [
+    "Jaylen Warren",
+    "plays_for",
+    "Steelers"
+   ],
+   "batch": 7,
+   "closed_book": "Pittsburgh Steelers",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who is the CEO of Apple?",
+   "answer": "Tim Cook",
+   "fact": [
+    "Apple",
+    "has_ceo",
+    "Tim Cook"
+   ],
+   "batch": 2,
+   "closed_book": "Tim Cook",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Who founded Twitch?",
+   "answer": "Emmett Shear",
+   "fact": [
+    "Emmett Shear",
+    "founded",
+    "Twitch"
+   ],
+   "batch": 3,
+   "closed_book": "Emmett Shear, Justin Kan, Michael Seibel, and Kyle Vogt",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Garrett Wilson play for?",
+   "answer": "New York Jets",
+   "fact": [
+    "Garrett Wilson",
+    "plays_for",
+    "New York Jets"
+   ],
+   "batch": 2,
+   "closed_book": "New York Jets",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What position does Joe Burrow play?",
+   "answer": "quarterback",
+   "fact": [
+    "Joe Burrow",
+    "plays_position",
+    "quarterback"
+   ],
+   "batch": 5,
+   "closed_book": "Quarterback",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What team does Justin Jefferson play for?",
+   "answer": "Minnesota Vikings",
+   "fact": [
+    "Justin Jefferson",
+    "plays_for",
+    "Minnesota Vikings"
+   ],
+   "batch": 0,
+   "closed_book": "Minnesota Vikings",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Aidan O'Connell play for?",
+   "answer": "Las Vegas Raiders",
+   "fact": [
+    "Aidan O'Connell",
+    "plays_for",
+    "Las Vegas Raiders"
+   ],
+   "batch": 5,
+   "closed_book": "Las Vegas Raiders",
+   "known": true
+  },
+  {
+   "kind": "pred",
+   "question": "What is the population of Israel?",
+   "answer": "9.2 million",
+   "fact": [
+    "Israel",
+    "has_population",
+    "9.2 million"
+   ],
+   "batch": 1,
+   "closed_book": "about 9.8\u201310 million",
+   "known": false
+  },
+  {
+   "kind": "pred",
+   "question": "Which team does Joshua Dobbs play for?",
+   "answer": "Minnesota Vikings",
+   "fact": [
+    "Joshua Dobbs",
+    "plays_for",
+    "Minnesota Vikings"
+   ],
+   "batch": 5,
+   "closed_book": "San Francisco 49ers",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is Sam Altman?",
+   "answer": "CEO of OpenAI",
+   "fact": [
+    "Sam Altman",
+    "ceo_of",
+    "OpenAI"
+   ],
+   "batch": 6,
+   "closed_book": "CEO of OpenAI",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who developed Monster Hunter Now?",
+   "answer": "Niantic",
+   "fact": [
+    "Monster Hunter Now",
+    "developed_by",
+    "Niantic"
+   ],
+   "batch": 3,
+   "closed_book": "Niantic and Capcom",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What organization does Ja'Marr Chase work for?",
+   "answer": "Cincinnati Bengals",
+   "fact": [
+    "Ja'Marr Chase",
+    "plays_for",
+    "Cincinnati Bengals"
+   ],
+   "batch": 5,
+   "closed_book": "Cincinnati Bengals",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the price of Apple AirPods (3rd Gen)?",
+   "answer": "$140",
+   "fact": [
+    "Apple AirPods (3rd-gen)",
+    "has_price",
+    "$140"
+   ],
+   "batch": 6,
+   "closed_book": "$179\u2013$189 depending on case",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What organization is Kenneth Walker III associated with?",
+   "answer": "Seahawks",
+   "fact": [
+    "Kenneth Walker III",
+    "plays_for",
+    "Seahawks"
+   ],
+   "batch": 6,
+   "closed_book": "Seattle Seahawks",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Patrick Mahomes play for?",
+   "answer": "Kansas City Chiefs",
+   "fact": [
+    "Patrick Mahomes",
+    "plays_for",
+    "Kansas City Chiefs"
+   ],
+   "batch": 0,
+   "closed_book": "Kansas City Chiefs",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the battery life of Sony WH-1000XM4?",
+   "answer": "Up to 30 hours on a single charge",
+   "fact": [
+    "Sony WH-1000XM4",
+    "has_feature",
+    "up to 30 hours on a single charge"
+   ],
+   "batch": 1,
+   "closed_book": "Up to 30 hours (ANC on)",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was OpenAI founded?",
+   "answer": "2015",
+   "fact": [
+    "OpenAI",
+    "founded_in_year",
+    "2015"
+   ],
+   "batch": 0,
+   "closed_book": "December 2015",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was OpenAI founded?",
+   "answer": "2015",
+   "fact": [
+    "OpenAI",
+    "founded_in_year",
+    "2015"
+   ],
+   "batch": 0,
+   "closed_book": "December 2015",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the CEO of FTX?",
+   "answer": "Sam Bankman-Fried",
+   "fact": [
+    "FTX",
+    "has_ceo",
+    "Sam Bankman-Fried"
+   ],
+   "batch": 0,
+   "closed_book": "Sam Bankman-Fried",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Zach Wilson play for?",
+   "answer": "New York Jets",
+   "fact": [
+    "Zach Wilson",
+    "plays_for",
+    "New York Jets"
+   ],
+   "batch": 6,
+   "closed_book": "Denver Broncos",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is Sam Bankman-Fried's occupation?",
+   "answer": "CEO of FTX",
+   "fact": [
+    "Sam Bankman-Fried",
+    "ceo_of",
+    "FTX"
+   ],
+   "batch": 4,
+   "closed_book": "Former cryptocurrency exchange CEO",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What team does Travis Kelce play for?",
+   "answer": "Kansas City Chiefs",
+   "fact": [
+    "Travis Kelce",
+    "plays_for",
+    "Kansas City Chiefs"
+   ],
+   "batch": 0,
+   "closed_book": "Kansas City Chiefs",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is OpenAI headquartered?",
+   "answer": "San Francisco",
+   "fact": [
+    "OpenAI",
+    "headquartered_in",
+    "San Francisco"
+   ],
+   "batch": 0,
+   "closed_book": "San Francisco, California",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the headquarters of OpenAI?",
+   "answer": "San Francisco",
+   "fact": [
+    "OpenAI",
+    "headquartered_in",
+    "San Francisco"
+   ],
+   "batch": 0,
+   "closed_book": "San Francisco, California",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where does Jared Goff work?",
+   "answer": "Detroit Lions",
+   "fact": [
+    "Jared Goff",
+    "plays_for",
+    "Detroit Lions"
+   ],
+   "batch": 2,
+   "closed_book": "Detroit Lions",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What team does Max Scherzer play for?",
+   "answer": "Rangers",
+   "fact": [
+    "Max Scherzer",
+    "plays_for",
+    "Rangers"
+   ],
+   "batch": 4,
+   "closed_book": "Toronto Blue Jays",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who developed Diablo 4?",
+   "answer": "Blizzard Entertainment",
+   "fact": [
+    "Diablo 4",
+    "developed_by",
+    "Blizzard Entertainment"
+   ],
+   "batch": 3,
+   "closed_book": "Blizzard Entertainment",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the full name of OpenAI?",
+   "answer": "OpenAI Global, LLC",
+   "fact": [
+    "OpenAI",
+    "has_name",
+    "OpenAI Global, LLC"
+   ],
+   "batch": 0,
+   "closed_book": "OpenAI, Inc.",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the battery life of the Sony WF-1000XM5?",
+   "answer": "Seven to eight hours with average use",
+   "fact": [
+    "Sony WF-1000XM5",
+    "has_feature",
+    "seven to eight hours with average use"
+   ],
+   "batch": 1,
+   "closed_book": "8 hours (ANC on), 12 hours (ANC off); up to 24\u201336 hours with case",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the CEO of Web Summit?",
+   "answer": "Katherine Maher",
+   "fact": [
+    "Web Summit",
+    "has_ceo",
+    "Katherine Maher"
+   ],
+   "batch": 3,
+   "closed_book": "Paddy Cosgrave",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the leader of Google?",
+   "answer": "Sundar Pichai",
+   "fact": [
+    "Google",
+    "has_ceo",
+    "Sundar Pichai"
+   ],
+   "batch": 3,
+   "closed_book": "Sundar Pichai",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What club does Lionel Messi play for?",
+   "answer": "Inter Miami",
+   "fact": [
+    "Lionel Messi",
+    "plays_for",
+    "Inter Miami"
+   ],
+   "batch": 1,
+   "closed_book": "Inter Miami",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was the study published?",
+   "answer": "2023-10-05",
+   "fact": [
+    "study",
+    "published_on",
+    "2023-10-05"
+   ],
+   "batch": 0,
+   "closed_book": "Cannot determine",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who developed Super Mario Bros. Wonder?",
+   "answer": "Nintendo EPD",
+   "fact": [
+    "Super Mario Bros. Wonder",
+    "developed_by",
+    "Nintendo EPD"
+   ],
+   "batch": 3,
+   "closed_book": "Nintendo EPD",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the CEO of Snap?",
+   "answer": "Evan Spiegel",
+   "fact": [
+    "Snap",
+    "has_ceo",
+    "Evan Spiegel"
+   ],
+   "batch": 3,
+   "closed_book": "Evan Spiegel",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Donald Trump born?",
+   "answer": "14 June",
+   "fact": [
+    "Donald Trump",
+    "born_on",
+    "14 June"
+   ],
+   "batch": 0,
+   "closed_book": "June 14, 1946",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is Adam Yedidia?",
+   "answer": "A college roommate of Sam Bankman-Fried",
+   "fact": [
+    "Adam Yedidia",
+    "is_a",
+    "college roommate of Bankman-Fried"
+   ],
+   "batch": 1,
+   "closed_book": "Mathematician and FTX engineer",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the founding year of OpenAI?",
+   "answer": "2015 (late 2015)",
+   "fact": [
+    "OpenAI",
+    "founded_in_year",
+    "late 2015"
+   ],
+   "batch": 7,
+   "closed_book": "2015",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where are the Carolina Panthers located?",
+   "answer": "Charlotte",
+   "fact": [
+    "Carolina Panthers",
+    "located_in",
+    "Charlotte"
+   ],
+   "batch": 5,
+   "closed_book": "Charlotte, North Carolina",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the battery life of the Amazon Echo Buds (2023)?",
+   "answer": "About five hours per charge",
+   "fact": [
+    "Amazon Echo Buds (2023)",
+    "has_feature",
+    "five or so hours per charge"
+   ],
+   "batch": 1,
+   "closed_book": "Up to 5 hours (20 hours with case)",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What position does Brock Purdy play?",
+   "answer": "quarterback",
+   "fact": [
+    "Brock Purdy",
+    "plays_position",
+    "quarterback"
+   ],
+   "batch": 2,
+   "closed_book": "Quarterback",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which NFL team does Jordan Love play for?",
+   "answer": "Green Bay Packers",
+   "fact": [
+    "Jordan Love",
+    "plays_for",
+    "Green Bay Packers"
+   ],
+   "batch": 8,
+   "closed_book": "Green Bay Packers",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the price of the Apple AirTag?",
+   "answer": "$29",
+   "fact": [
+    "Apple AirTag",
+    "has_price",
+    "$29"
+   ],
+   "batch": 6,
+   "closed_book": "$29 per AirTag (4-pack $99)",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the bet365?",
+   "answer": "A sportsbook",
+   "fact": [
+    "Bet365",
+    "is_a",
+    "sportsbook"
+   ],
+   "batch": 2,
+   "closed_book": "Online gambling company",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What team does Jason Kelce play for?",
+   "answer": "Philadelphia Eagles",
+   "fact": [
+    "Jason Kelce",
+    "plays_for",
+    "Philadelphia Eagles"
+   ],
+   "batch": 0,
+   "closed_book": "Philadelphia Eagles",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the exact price of the Ray-Ban Meta smart glasses?",
+   "answer": "$299",
+   "fact": [
+    "Ray-Ban Meta Smart Glasses",
+    "has_price",
+    "$299"
+   ],
+   "batch": 3,
+   "closed_book": "No single exact price; starts around $299",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was Ross Chastain born?",
+   "answer": "Florida",
+   "fact": [
+    "Ross Chastain",
+    "born_in",
+    "Florida"
+   ],
+   "batch": 5,
+   "closed_book": "Alva, Florida",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where does Isiah Pacheco work?",
+   "answer": "Kansas City Chiefs",
+   "fact": [
+    "Isiah Pacheco",
+    "plays_for",
+    "Kansas City Chiefs"
+   ],
+   "batch": 0,
+   "closed_book": "Kansas City Chiefs",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the CEO of OpenAI?",
+   "answer": "Sam Altman",
+   "fact": [
+    "OpenAI",
+    "has_ceo",
+    "Sam Altman"
+   ],
+   "batch": 6,
+   "closed_book": "Sam Altman",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was the study published?",
+   "answer": "2023-10-05",
+   "fact": [
+    "study",
+    "published_on",
+    "2023-10-05"
+   ],
+   "batch": 0,
+   "closed_book": "Cannot determine",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Tyreek Hill play for?",
+   "answer": "Miami Dolphins",
+   "fact": [
+    "Tyreek Hill",
+    "plays_for",
+    "Miami Dolphins"
+   ],
+   "batch": 5,
+   "closed_book": "Miami Dolphins",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the price of the Sony LinkBuds?",
+   "answer": "$179.99",
+   "fact": [
+    "Sony LinkBuds",
+    "has_price",
+    "$179.99"
+   ],
+   "batch": 1,
+   "closed_book": "Around $180 USD at launch",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is the Hamas located?",
+   "answer": "Gaza",
+   "fact": [
+    "Hamas",
+    "located_in",
+    "Gaza"
+   ],
+   "batch": 2,
+   "closed_book": "Gaza Strip, Palestinian territories",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the CEO of OpenAI?",
+   "answer": "Sam Altman",
+   "fact": [
+    "OpenAI",
+    "has_ceo",
+    "Sam Altman"
+   ],
+   "batch": 0,
+   "closed_book": "Sam Altman",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which club did T.J. Hockenson play for?",
+   "answer": "Minnesota Vikings",
+   "fact": [
+    "T.J. Hockenson",
+    "plays_for",
+    "Minnesota Vikings"
+   ],
+   "batch": 7,
+   "closed_book": "Detroit Lions and Minnesota Vikings",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team did Alvin Kamara play for?",
+   "answer": "New Orleans Saints",
+   "fact": [
+    "Alvin Kamara",
+    "plays_for",
+    "New Orleans Saints"
+   ],
+   "batch": 3,
+   "closed_book": "New Orleans Saints",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was the EU AI Act released?",
+   "answer": "2026",
+   "fact": [
+    "EU AI Act",
+    "released_on",
+    "2026"
+   ],
+   "batch": 7,
+   "closed_book": "Proposed 21 April 2021; entered into force 1 August 2024",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the price of the Ray-Ban Meta smart glasses?",
+   "answer": "$299",
+   "fact": [
+    "Ray-Ban Meta Smart Glasses",
+    "has_price",
+    "$299"
+   ],
+   "batch": 3,
+   "closed_book": "Starting at $299",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Joe Mixon play for?",
+   "answer": "Cincinnati Bengals",
+   "fact": [
+    "Joe Mixon",
+    "plays_for",
+    "Cincinnati Bengals"
+   ],
+   "batch": 1,
+   "closed_book": "Houston Texans",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the occupation of Travis Kelce?",
+   "answer": "football player",
+   "fact": [
+    "Travis Kelce",
+    "occupation",
+    "football player"
+   ],
+   "batch": 0,
+   "closed_book": "Professional football player",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the full name of the Caesars Sportsbook?",
+   "answer": "NEWS1000",
+   "fact": [
+    "Caesars Sportsbook",
+    "has_full_name",
+    "NEWS1000"
+   ],
+   "batch": 3,
+   "closed_book": "Caesars Sportsbook",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was ChatGPT released?",
+   "answer": "2022-11-30",
+   "fact": [
+    "ChatGPT",
+    "released_on",
+    "2022-11-30"
+   ],
+   "batch": 0,
+   "closed_book": "November 30, 2022",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is the Google located?",
+   "answer": "Paris",
+   "fact": [
+    "Google",
+    "located_in",
+    "Paris"
+   ],
+   "batch": 3,
+   "closed_book": "Mountain View, California, USA",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the full name of the CEO of Google?",
+   "answer": "Sundar Pichai",
+   "fact": [
+    "Google",
+    "has_ceo",
+    "Sundar Pichai"
+   ],
+   "batch": 3,
+   "closed_book": "Pichai Sundararajan",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who developed Marvel's Spider-Man 2?",
+   "answer": "Insomniac",
+   "fact": [
+    "Marvel's Spider-Man 2",
+    "developed_by",
+    "Insomniac"
+   ],
+   "batch": 4,
+   "closed_book": "Insomniac Games",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Hamas founded?",
+   "answer": "2006",
+   "fact": [
+    "Hamas",
+    "founded_in_year",
+    "2006"
+   ],
+   "batch": 1,
+   "closed_book": "1987",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Jackson play for?",
+   "answer": "Chelsea",
+   "fact": [
+    "Chelsea",
+    "includes",
+    "Jackson"
+   ],
+   "batch": 5,
+   "closed_book": "Cannot be determined without more context",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is Will Smith?",
+   "answer": "An actor",
+   "fact": [
+    "Will Smith",
+    "occupation",
+    "actor"
+   ],
+   "batch": 2,
+   "closed_book": "American actor and rapper",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was OpenAI founded?",
+   "answer": "Late 2015",
+   "fact": [
+    "OpenAI",
+    "founded_in_year",
+    "late 2015"
+   ],
+   "batch": 6,
+   "closed_book": "December 2015",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is interviewee' full name?",
+   "answer": "Tim Sweeney",
+   "fact": [
+    "Tim Sweeney",
+    "is_a",
+    "interviewee"
+   ],
+   "batch": 2,
+   "closed_book": "Cannot be determined",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the publisher of Mario + Rabbids Sparks of Hope?",
+   "answer": "Nintendo",
+   "fact": [
+    "Mario + Rabbids Sparks of Hope",
+    "published_by",
+    "Nintendo"
+   ],
+   "batch": 1,
+   "closed_book": "Ubisoft",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Jalen Hurts play for?",
+   "answer": "Philadelphia Eagles",
+   "fact": [
+    "Jalen Hurts",
+    "plays_for",
+    "Philadelphia Eagles"
+   ],
+   "batch": 3,
+   "closed_book": "Philadelphia Eagles",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does K.J. Osborn play for?",
+   "answer": "Minnesota Vikings",
+   "fact": [
+    "K.J. Osborn",
+    "plays_for",
+    "Minnesota Vikings"
+   ],
+   "batch": 2,
+   "closed_book": "New England Patriots",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is Shane Steichen?",
+   "answer": "Head coach of the Indianapolis Colts",
+   "fact": [
+    "Shane Steichen",
+    "has_role",
+    "head coach of Indianapolis Colts"
+   ],
+   "batch": 2,
+   "closed_book": "Indianapolis Colts head coach",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Gogoro founded?",
+   "answer": "2011",
+   "fact": [
+    "Gogoro",
+    "founded_in_year",
+    "2011"
+   ],
+   "batch": 4,
+   "closed_book": "2011",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who developed Fortnite?",
+   "answer": "Epic Games",
+   "fact": [
+    "Fortnite",
+    "developed_by",
+    "Epic"
+   ],
+   "batch": 4,
+   "closed_book": "Epic Games",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Justin Jefferson play for?",
+   "answer": "Minnesota Vikings",
+   "fact": [
+    "Justin Jefferson",
+    "plays_for",
+    "Minnesota Vikings"
+   ],
+   "batch": 2,
+   "closed_book": "Minnesota Vikings",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When is Thanksgiving in 2023?",
+   "answer": "November 23, 2023",
+   "fact": [
+    "Thanksgiving",
+    "occurred_on",
+    "2023-11-23"
+   ],
+   "batch": 5,
+   "closed_book": "November 23, 2023",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was OpenAI founded?",
+   "answer": "Late 2015",
+   "fact": [
+    "OpenAI",
+    "founded_in_year",
+    "late 2015"
+   ],
+   "batch": 6,
+   "closed_book": "December 2015",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the CEO of Manchester United?",
+   "answer": "Erik Ten Hag",
+   "fact": [
+    "Manchester United",
+    "has_ceo",
+    "Erik Ten Hag"
+   ],
+   "batch": 3,
+   "closed_book": "Omar Berrada",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Brock Purdy play for?",
+   "answer": "San Francisco 49ers",
+   "fact": [
+    "Brock Purdy",
+    "plays_for",
+    "San Francisco 49ers"
+   ],
+   "batch": 8,
+   "closed_book": "San Francisco 49ers",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the CEO of Meta?",
+   "answer": "Mark Zuckerberg",
+   "fact": [
+    "Meta",
+    "has_ceo",
+    "Mark Zuckerberg"
+   ],
+   "batch": 7,
+   "closed_book": "Mark Zuckerberg",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What organization is Isaiah Likely associated with?",
+   "answer": "Baltimore Ravens",
+   "fact": [
+    "Isaiah Likely",
+    "plays_for",
+    "Baltimore Ravens"
+   ],
+   "batch": 8,
+   "closed_book": "Baltimore Ravens",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which club does Tyreek Hill play for?",
+   "answer": "Miami Dolphins",
+   "fact": [
+    "Tyreek Hill",
+    "plays_for",
+    "Miami Dolphins"
+   ],
+   "batch": 7,
+   "closed_book": "Miami Dolphins",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the CEO of Binance?",
+   "answer": "Changpeng Zhao",
+   "fact": [
+    "Binance",
+    "has_ceo",
+    "Changpeng Zhao"
+   ],
+   "batch": 0,
+   "closed_book": "Richard Teng",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the CEO of Snap?",
+   "answer": "Evan Spiegel",
+   "fact": [
+    "Snap",
+    "has_ceo",
+    "Evan Spiegel"
+   ],
+   "batch": 3,
+   "closed_book": "Evan Spiegel",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What league do the Manchester United play in?",
+   "answer": "Premier League",
+   "fact": [
+    "Manchester United",
+    "has_score",
+    "eighth in Premier League"
+   ],
+   "batch": 8,
+   "closed_book": "Premier League",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who developed Marvel's Spider-Man 2?",
+   "answer": "Insomniac Games",
+   "fact": [
+    "Marvel's Spider-Man 2",
+    "developed_by",
+    "Insomniac Games"
+   ],
+   "batch": 2,
+   "closed_book": "Insomniac Games",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is Xi Jinping' position?",
+   "answer": "President of China",
+   "fact": [
+    "Xi Jinping",
+    "has_role",
+    "President of China"
+   ],
+   "batch": 3,
+   "closed_book": "General Secretary, President, and CMC Chairman",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was OpenAI founded?",
+   "answer": "2015",
+   "fact": [
+    "OpenAI",
+    "founded_in_year",
+    "2015"
+   ],
+   "batch": 2,
+   "closed_book": "December 2015",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What team does Aidan Hutchinson play for?",
+   "answer": "Detroit Lions",
+   "fact": [
+    "Aidan Hutchinson",
+    "plays_for",
+    "Detroit Lions"
+   ],
+   "batch": 0,
+   "closed_book": "Detroit Lions",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Cole Palmer play for?",
+   "answer": "Chelsea",
+   "fact": [
+    "Cole Palmer",
+    "plays_for",
+    "Chelsea"
+   ],
+   "batch": 6,
+   "closed_book": "Chelsea",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What team does Williams play for?",
+   "answer": "South East Melbourne",
+   "fact": [
+    "Williams",
+    "plays_for",
+    "South East Melbourne"
+   ],
+   "batch": 2,
+   "closed_book": "insufficient context to determine",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is Pokimane's full name?",
+   "answer": "Imane Anys",
+   "fact": [
+    "Imane Anys",
+    "also_known_as",
+    "Pokimane"
+   ],
+   "batch": 0,
+   "closed_book": "Imane Anys",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "\u00bfEn qu\u00e9 organizaci\u00f3n trabaja Gerald Coetzee?",
+   "answer": "Mumbai Indians",
+   "fact": [
+    "Gerald Coetzee",
+    "played_for",
+    "Mumbai Indians"
+   ],
+   "batch": 6,
+   "closed_book": "Titans",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What college did Levy attend?",
+   "answer": "University of Oxford",
+   "fact": [
+    "Levy",
+    "attended_university",
+    "University of Oxford"
+   ],
+   "batch": 7,
+   "closed_book": "Insufficient information",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is Mitchell's occupation?",
+   "answer": "photographer",
+   "fact": [
+    "Mitchell",
+    "occupation",
+    "photographer"
+   ],
+   "batch": 4,
+   "closed_book": "Cannot be determined",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Zach Charbonnet play for?",
+   "answer": "Seattle Seahawks",
+   "fact": [
+    "Zach Charbonnet",
+    "plays_for",
+    "Seattle Seahawks"
+   ],
+   "batch": 6,
+   "closed_book": "Seattle Seahawks",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What team does Brock Purdy play for?",
+   "answer": "San Francisco 49ers",
+   "fact": [
+    "Brock Purdy",
+    "plays_for",
+    "San Francisco 49ers"
+   ],
+   "batch": 8,
+   "closed_book": "San Francisco 49ers",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which club does Jaylen Waddle play for?",
+   "answer": "Miami Dolphins",
+   "fact": [
+    "Jaylen Waddle",
+    "plays_for",
+    "Miami Dolphins"
+   ],
+   "batch": 3,
+   "closed_book": "Miami Dolphins",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who was Mozilla's CEO?",
+   "answer": "Mitchell Baker",
+   "fact": [
+    "Mitchell Baker",
+    "ceo_of",
+    "Mozilla"
+   ],
+   "batch": 5,
+   "closed_book": "Mitchell Baker",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What team does Patrick Mahomes play for?",
+   "answer": "Kansas City Chiefs",
+   "fact": [
+    "Patrick Mahomes",
+    "plays_for",
+    "Kansas City Chiefs"
+   ],
+   "batch": 0,
+   "closed_book": "Kansas City Chiefs",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the full name of OpenAI?",
+   "answer": "OpenAI Global, LLC",
+   "fact": [
+    "OpenAI",
+    "has_name",
+    "OpenAI Global, LLC"
+   ],
+   "batch": 0,
+   "closed_book": "OpenAI, Inc.",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who developed Super Mario Bros. Wonder?",
+   "answer": "Nintendo EPD",
+   "fact": [
+    "Super Mario Bros. Wonder",
+    "developed_by",
+    "Nintendo EPD"
+   ],
+   "batch": 3,
+   "closed_book": "Nintendo EPD",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Williams play for?",
+   "answer": "South East Melbourne",
+   "fact": [
+    "Williams",
+    "plays_for",
+    "South East Melbourne"
+   ],
+   "batch": 2,
+   "closed_book": "Need more context",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who developed Super Mario Bros. Wonder?",
+   "answer": "Nintendo EPD",
+   "fact": [
+    "Super Mario Bros. Wonder",
+    "developed_by",
+    "Nintendo EPD"
+   ],
+   "batch": 3,
+   "closed_book": "Nintendo EPD",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was the Bose QuietComfort Ultra released?",
+   "answer": "2023-10",
+   "fact": [
+    "Bose QuietComfort Ultra",
+    "released_on",
+    "2023-10"
+   ],
+   "batch": 6,
+   "closed_book": "October 2023",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Engadget founded?",
+   "answer": "2004",
+   "fact": [
+    "Engadget",
+    "founded_in_year",
+    "2004"
+   ],
+   "batch": 6,
+   "closed_book": "March 2004",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the CEO of Chicago Bears?",
+   "answer": "Matt Eberflus",
+   "fact": [
+    "Chicago Bears",
+    "has_ceo",
+    "Matt Eberflus"
+   ],
+   "batch": 7,
+   "closed_book": "Kevin Warren",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is J\u00fcrgen Klopp's role or occupation?",
+   "answer": "Liverpool manager",
+   "fact": [
+    "J\u00fcrgen Klopp",
+    "has_title",
+    "Liverpool manager"
+   ],
+   "batch": 3,
+   "closed_book": "Football manager",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Cole Palmer play for?",
+   "answer": "Chelsea",
+   "fact": [
+    "Cole Palmer",
+    "plays_for",
+    "Chelsea"
+   ],
+   "batch": 6,
+   "closed_book": "Chelsea",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who developed Diablo 4?",
+   "answer": "Blizzard Entertainment",
+   "fact": [
+    "Diablo 4",
+    "developed_by",
+    "Blizzard Entertainment"
+   ],
+   "batch": 0,
+   "closed_book": "Blizzard Entertainment",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Cole Palmer play for?",
+   "answer": "Chelsea",
+   "fact": [
+    "Cole Palmer",
+    "plays_for",
+    "Chelsea"
+   ],
+   "batch": 6,
+   "closed_book": "Chelsea",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which club does Oren Burks play for?",
+   "answer": "San Francisco 49ers",
+   "fact": [
+    "San Francisco 49ers",
+    "includes",
+    "Oren Burks"
+   ],
+   "batch": 1,
+   "closed_book": "Philadelphia Eagles",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the CEO of Epic Games?",
+   "answer": "Tim Sweeney",
+   "fact": [
+    "Epic Games",
+    "has_ceo",
+    "Tim Sweeney"
+   ],
+   "batch": 5,
+   "closed_book": "Tim Sweeney",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What position does Travis Kelce play?",
+   "answer": "tight end",
+   "fact": [
+    "Travis Kelce",
+    "plays_position",
+    "tight end"
+   ],
+   "batch": 0,
+   "closed_book": "Tight end",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who directed the film Napoleon?",
+   "answer": "Ridley Scott",
+   "fact": [
+    "Napoleon",
+    "directed_by",
+    "Ridley Scott"
+   ],
+   "batch": 1,
+   "closed_book": "Ridley Scott",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Tank Dell support or is affiliated with?",
+   "answer": "Houston Texans",
+   "fact": [
+    "Tank Dell",
+    "plays_for",
+    "Houston Texans"
+   ],
+   "batch": 0,
+   "closed_book": "Houston Texans",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was OpenAI founded?",
+   "answer": "2015",
+   "fact": [
+    "OpenAI",
+    "founded_in_year",
+    "2015"
+   ],
+   "batch": 0,
+   "closed_book": "December 2015",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who developed Super Mario Bros. Wonder?",
+   "answer": "Nintendo EPD",
+   "fact": [
+    "Super Mario Bros. Wonder",
+    "developed_by",
+    "Nintendo EPD"
+   ],
+   "batch": 3,
+   "closed_book": "Nintendo EPD",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is OpenAI headquartered?",
+   "answer": "San Francisco",
+   "fact": [
+    "OpenAI",
+    "headquartered_in",
+    "San Francisco"
+   ],
+   "batch": 0,
+   "closed_book": "San Francisco, California",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Jake Ferguson play for?",
+   "answer": "Dallas Cowboys",
+   "fact": [
+    "Jake Ferguson",
+    "plays_for",
+    "Dallas Cowboys"
+   ],
+   "batch": 1,
+   "closed_book": "Dallas Cowboys",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who developed Fortnite?",
+   "answer": "Epic Games",
+   "fact": [
+    "Fortnite",
+    "developed_by",
+    "Epic"
+   ],
+   "batch": 4,
+   "closed_book": "Epic Games",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What team does Jared Goff play for?",
+   "answer": "Detroit Lions",
+   "fact": [
+    "Jared Goff",
+    "plays_for",
+    "Detroit Lions"
+   ],
+   "batch": 2,
+   "closed_book": "Detroit Lions",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is DeepMind's parent company?",
+   "answer": "Google",
+   "fact": [
+    "Google",
+    "acquired",
+    "DeepMind"
+   ],
+   "batch": 0,
+   "closed_book": "Alphabet Inc.",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is Sam Bankman-Fried?",
+   "answer": "A former CEO of the crypto exchange FTX",
+   "fact": [
+    "Sam Bankman-Fried",
+    "is_a",
+    "former CEO of crypto exchange FTX"
+   ],
+   "batch": 0,
+   "closed_book": "Founder of FTX convicted of fraud.",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is Yann LeCun?",
+   "answer": "A computer scientist",
+   "fact": [
+    "Yann LeCun",
+    "occupation",
+    "computer scientist"
+   ],
+   "batch": 6,
+   "closed_book": "A pioneering AI scientist, Turing Award winner, and Meta's Chief AI Scientist",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who developed Diablo 4?",
+   "answer": "Blizzard Entertainment",
+   "fact": [
+    "Diablo 4",
+    "developed_by",
+    "Blizzard Entertainment"
+   ],
+   "batch": 3,
+   "closed_book": "Blizzard Entertainment",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was OpenAI founded?",
+   "answer": "Late 2015",
+   "fact": [
+    "OpenAI",
+    "founded_in_year",
+    "late 2015"
+   ],
+   "batch": 6,
+   "closed_book": "December 2015",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is Taylor Swift?",
+   "answer": "singer",
+   "fact": [
+    "Taylor Swift",
+    "is_a",
+    "singer"
+   ],
+   "batch": 2,
+   "closed_book": "American singer-songwriter and pop superstar",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What team does Cheslin Kolbe play for?",
+   "answer": "Springboks",
+   "fact": [
+    "Cheslin Kolbe",
+    "plays_for",
+    "Springboks"
+   ],
+   "batch": 3,
+   "closed_book": "Tokyo Sungoliath",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where does Mauricio Pochettino work?",
+   "answer": "Chelsea",
+   "fact": [
+    "Mauricio Pochettino",
+    "works_at",
+    "Chelsea"
+   ],
+   "batch": 3,
+   "closed_book": "United States men's national team",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which NFL team does Justin Fields play for?",
+   "answer": "Chicago Bears",
+   "fact": [
+    "Justin Fields",
+    "plays_for",
+    "Chicago Bears"
+   ],
+   "batch": 6,
+   "closed_book": "Pittsburgh Steelers",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is Mauricio Pochettino's role?",
+   "answer": "manager of Chelsea",
+   "fact": [
+    "Mauricio Pochettino",
+    "has_role",
+    "manager of Chelsea"
+   ],
+   "batch": 3,
+   "closed_book": "Head coach of the US men's national team",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who founded Apple?",
+   "answer": "Steve Wozniak",
+   "fact": [
+    "Steve Wozniak",
+    "founded",
+    "Apple"
+   ],
+   "batch": 4,
+   "closed_book": "Steve Jobs, Steve Wozniak, and Ronald Wayne",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the best Sorcerer subclass in Baldur's Gate 3?",
+   "answer": "Draconic Bloodline",
+   "fact": [
+    "Sorcerer",
+    "has_best_subclass",
+    "Draconic Bloodline"
+   ],
+   "batch": 3,
+   "closed_book": "Draconic Bloodline",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which NFL team does Kyle Pitts play for?",
+   "answer": "Falcons",
+   "fact": [
+    "Kyle Pitts",
+    "plays_for",
+    "Falcons"
+   ],
+   "batch": 2,
+   "closed_book": "Atlanta Falcons",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the CEO of Inter Miami?",
+   "answer": "Gerardo Martino",
+   "fact": [
+    "Inter Miami",
+    "has_ceo",
+    "Gerardo Martino"
+   ],
+   "batch": 1,
+   "closed_book": "Jorge Mas",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is Donald Trump's role or title?",
+   "answer": "US President",
+   "fact": [
+    "Donald Trump",
+    "has_role",
+    "US President"
+   ],
+   "batch": 0,
+   "closed_book": "47th President of the United States",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What platforms is Super Mario Bros. Wonder available on?",
+   "answer": "Nintendo Switch",
+   "fact": [
+    "Super Mario Bros. Wonder",
+    "available_on",
+    "Nintendo Switch"
+   ],
+   "batch": 3,
+   "closed_book": "Nintendo Switch",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What team does Jordan Love play for?",
+   "answer": "Green Bay Packers",
+   "fact": [
+    "Jordan Love",
+    "plays_for",
+    "Green Bay Packers"
+   ],
+   "batch": 7,
+   "closed_book": "Green Bay Packers",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the CEO of Pebble?",
+   "answer": "Gabor Cselle",
+   "fact": [
+    "Pebble",
+    "has_ceo",
+    "Gabor Cselle"
+   ],
+   "batch": 3,
+   "closed_book": "Eric Migicovsky",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the full name of the person referred to as Dak Prescott?",
+   "answer": "Rayne Dakota Prescott",
+   "fact": [
+    "Dak Prescott",
+    "has_full_name",
+    "Rayne Dakota Prescott"
+   ],
+   "batch": 2,
+   "closed_book": "Rayne Dakota Prescott",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What position does Terry McLaurin play?",
+   "answer": "WR",
+   "fact": [
+    "Terry McLaurin",
+    "plays_position",
+    "WR"
+   ],
+   "batch": 1,
+   "closed_book": "Wide receiver",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is Manchester United located?",
+   "answer": "Newton Heath",
+   "fact": [
+    "Manchester United",
+    "located_in",
+    "Newton Heath"
+   ],
+   "batch": 8,
+   "closed_book": "Old Trafford, Greater Manchester, England",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Russell Wilson play for?",
+   "answer": "Denver Broncos",
+   "fact": [
+    "Russell Wilson",
+    "plays_for",
+    "Denver Broncos"
+   ],
+   "batch": 1,
+   "closed_book": "Pittsburgh Steelers",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Travis Kelce play for?",
+   "answer": "Kansas City Chiefs",
+   "fact": [
+    "Travis Kelce",
+    "plays_for",
+    "Kansas City Chiefs"
+   ],
+   "batch": 2,
+   "closed_book": "Kansas City Chiefs",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who conducted the study?",
+   "answer": "USC Leonard Davis School of Gerontology",
+   "fact": [
+    "USC Leonard Davis School of Gerontology",
+    "led",
+    "study"
+   ],
+   "batch": 1,
+   "closed_book": "Cannot be determined without context.",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the CEO of Pebble?",
+   "answer": "Gabor Cselle",
+   "fact": [
+    "Pebble",
+    "has_ceo",
+    "Gabor Cselle"
+   ],
+   "batch": 3,
+   "closed_book": "Eric Migicovsky",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the battery life of the Logitech G535?",
+   "answer": "30 to 35 hours per charge",
+   "fact": [
+    "Logitech G535",
+    "has_feature",
+    "30 to 35 hours per charge"
+   ],
+   "batch": 2,
+   "closed_book": "Up to 33 hours",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the price of the Bose QuietComfort Earbuds II?",
+   "answer": "$199",
+   "fact": [
+    "Bose QuietComfort Earbuds II",
+    "has_price",
+    "$199"
+   ],
+   "batch": 6,
+   "closed_book": "About $299",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the head coach of the Manchester United?",
+   "answer": "Erik ten Hag",
+   "fact": [
+    "Erik ten Hag",
+    "coach_of",
+    "Manchester United"
+   ],
+   "batch": 5,
+   "closed_book": "Ruben Amorim",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the release date of 1989 (Taylor's Version)?",
+   "answer": "October 2023",
+   "fact": [
+    "1989 (Taylor's Version)",
+    "released_on",
+    "October 2023"
+   ],
+   "batch": 5,
+   "closed_book": "October 27, 2023",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the price of the Ray-Ban Meta smart glasses?",
+   "answer": "$299",
+   "fact": [
+    "Ray-Ban Meta Smart Glasses",
+    "has_price",
+    "$299"
+   ],
+   "batch": 3,
+   "closed_book": "Starting at $299",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What club does Lamar Jackson play for?",
+   "answer": "Baltimore Ravens",
+   "fact": [
+    "Lamar Jackson",
+    "plays_for",
+    "Baltimore Ravens"
+   ],
+   "batch": 5,
+   "closed_book": "Baltimore Ravens",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is Travis Kelce?",
+   "answer": "An NFL player",
+   "fact": [
+    "Travis Kelce",
+    "is_a",
+    "NFL player"
+   ],
+   "batch": 0,
+   "closed_book": "NFL tight end for the Kansas City Chiefs",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is Russell Wilson's jersey number?",
+   "answer": "3",
+   "fact": [
+    "Russell Wilson",
+    "jersey_number",
+    "3"
+   ],
+   "batch": 6,
+   "closed_book": "3",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the price of the Google Pixel 8?",
+   "answer": "$549",
+   "fact": [
+    "Google Pixel 8",
+    "has_price",
+    "$549"
+   ],
+   "batch": 2,
+   "closed_book": "Varies; launched at $699",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What position does Yoshinobu Yamamoto play?",
+   "answer": "pitcher",
+   "fact": [
+    "Yoshinobu Yamamoto",
+    "occupation",
+    "baseball pitcher"
+   ],
+   "batch": 7,
+   "closed_book": "Pitcher",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What organization is Curtis Samuel affiliated with?",
+   "answer": "Washington",
+   "fact": [
+    "Curtis Samuel",
+    "plays_for",
+    "Washington"
+   ],
+   "batch": 5,
+   "closed_book": "Buffalo Bills",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is Travis Kelce?",
+   "answer": "NFL player",
+   "fact": [
+    "Travis Kelce",
+    "is_a",
+    "NFL player"
+   ],
+   "batch": 4,
+   "closed_book": "NFL tight end for the Kansas City Chiefs",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is OpenAI headquartered?",
+   "answer": "San Francisco",
+   "fact": [
+    "OpenAI",
+    "headquartered_in",
+    "San Francisco"
+   ],
+   "batch": 0,
+   "closed_book": "San Francisco, California",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was OpenAI founded?",
+   "answer": "Late 2015",
+   "fact": [
+    "OpenAI",
+    "founded_in_year",
+    "late 2015"
+   ],
+   "batch": 6,
+   "closed_book": "December 2015",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the developer of Fortnite?",
+   "answer": "Epic Games",
+   "fact": [
+    "Fortnite",
+    "developed_by",
+    "Epic Games"
+   ],
+   "batch": 4,
+   "closed_book": "Epic Games",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Twitch founded?",
+   "answer": "2015",
+   "fact": [
+    "Twitch",
+    "founded_in_year",
+    "2015"
+   ],
+   "batch": 3,
+   "closed_book": "June 2011",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is Jordan Love's team?",
+   "answer": "Green Bay Packers",
+   "fact": [
+    "Jordan Love",
+    "plays_for",
+    "Green Bay Packers"
+   ],
+   "batch": 0,
+   "closed_book": "Green Bay Packers",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was OpenAI founded?",
+   "answer": "Late 2015",
+   "fact": [
+    "OpenAI",
+    "founded_in_year",
+    "late 2015"
+   ],
+   "batch": 7,
+   "closed_book": "December 2015",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is Jared Goff?",
+   "answer": "A quarterback",
+   "fact": [
+    "Jared Goff",
+    "is_a",
+    "quarterback"
+   ],
+   "batch": 1,
+   "closed_book": "NFL quarterback for the Detroit Lions",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is Travis Kelce?",
+   "answer": "An NFL player",
+   "fact": [
+    "Travis Kelce",
+    "is_a",
+    "NFL player"
+   ],
+   "batch": 0,
+   "closed_book": "NFL tight end for the Kansas City Chiefs",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Spider-Man: Across the Spider-Verse released?",
+   "answer": "2023-11-03",
+   "fact": [
+    "Spider-Man: Across the Spider-Verse",
+    "published_on",
+    "2023-11-03"
+   ],
+   "batch": 1,
+   "closed_book": "June 2, 2023",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the price of the 16-inch MacBook Pro?",
+   "answer": "$2,500",
+   "fact": [
+    "16-inch MacBook Pro",
+    "has_price",
+    "$2,500"
+   ],
+   "batch": 4,
+   "closed_book": "Starts around $2,499",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the price of the Apple AirPods Pro (2nd Gen)?",
+   "answer": "$169",
+   "fact": [
+    "Apple AirPods Pro (2nd Generation)",
+    "has_price",
+    "$169"
+   ],
+   "batch": 6,
+   "closed_book": "$249 USD (official)",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is Erik ten Hag's role?",
+   "answer": "manager",
+   "fact": [
+    "Erik ten Hag",
+    "has_role",
+    "manager"
+   ],
+   "batch": 4,
+   "closed_book": "Football manager",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Terry McLaurin play for?",
+   "answer": "Washington",
+   "fact": [
+    "Terry McLaurin",
+    "plays_for",
+    "Washington"
+   ],
+   "batch": 1,
+   "closed_book": "Washington Commanders",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What platforms is Super Mario Bros. Wonder available on?",
+   "answer": "Nintendo Switch",
+   "fact": [
+    "Super Mario Bros. Wonder",
+    "available_on",
+    "Nintendo Switch"
+   ],
+   "batch": 3,
+   "closed_book": "Nintendo Switch",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What position does Jake Ferguson play?",
+   "answer": "tight end",
+   "fact": [
+    "Jake Ferguson",
+    "plays_position",
+    "tight end"
+   ],
+   "batch": 1,
+   "closed_book": "Tight end",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Isiah Pacheco play for?",
+   "answer": "Kansas City Chiefs",
+   "fact": [
+    "Isiah Pacheco",
+    "plays_for",
+    "Kansas City Chiefs"
+   ],
+   "batch": 8,
+   "closed_book": "Kansas City Chiefs",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the release date of the Apple Watch Series 9?",
+   "answer": "2023-09",
+   "fact": [
+    "Apple Watch Series 9",
+    "released_on",
+    "2023-09"
+   ],
+   "batch": 6,
+   "closed_book": "September 22, 2023",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the release date of the Sony WF-1000XM5?",
+   "answer": "2023-07",
+   "fact": [
+    "Sony WF-1000XM5",
+    "published_on",
+    "2023-07"
+   ],
+   "batch": 1,
+   "closed_book": "August 2023",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the Brock Purdy's role or title?",
+   "answer": "quarterback",
+   "fact": [
+    "Brock Purdy",
+    "plays_position",
+    "quarterback"
+   ],
+   "batch": 3,
+   "closed_book": "NFL quarterback for the 49ers",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is Amazon?",
+   "answer": "A retailer offering gift cards",
+   "fact": [
+    "Amazon",
+    "is_a",
+    "retailer offering gift cards"
+   ],
+   "batch": 5,
+   "closed_book": "Multinational tech and e-commerce company",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the price of the Samsung Galaxy Watch 6?",
+   "answer": "269",
+   "fact": [
+    "Samsung Galaxy Watch 6",
+    "has_price",
+    "269"
+   ],
+   "batch": 1,
+   "closed_book": "About $299\u2013$379 depending on model",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Derek Carr play for?",
+   "answer": "New Orleans Saints",
+   "fact": [
+    "Derek Carr",
+    "plays_for",
+    "New Orleans Saints"
+   ],
+   "batch": 6,
+   "closed_book": "New Orleans Saints",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the price of the Sony WF-1000XM5?",
+   "answer": "$248",
+   "fact": [
+    "Sony WF-1000XM5",
+    "has_price",
+    "$248"
+   ],
+   "batch": 6,
+   "closed_book": "$299.99 launch price (varies)",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the occupation of Rashee Rice?",
+   "answer": "American football wide receiver",
+   "fact": [
+    "Rashee Rice",
+    "occupation",
+    "American football wide receiver"
+   ],
+   "batch": 5,
+   "closed_book": "American football player",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is Darnell Mooney's occupation?",
+   "answer": "receiver",
+   "fact": [
+    "Darnell Mooney",
+    "has_role",
+    "receiver"
+   ],
+   "batch": 5,
+   "closed_book": "American football wide receiver",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which club does Jordan Addison play for?",
+   "answer": "Minnesota Vikings",
+   "fact": [
+    "Jordan Addison",
+    "played_for",
+    "Minnesota Vikings"
+   ],
+   "batch": 1,
+   "closed_book": "Minnesota Vikings",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What organization is Joe Burrow affiliated with?",
+   "answer": "Cincinnati Bengals",
+   "fact": [
+    "Joe Burrow",
+    "plays_for",
+    "Cincinnati Bengals"
+   ],
+   "batch": 5,
+   "closed_book": "Cincinnati Bengals",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the release date of the Sony WF-1000XM5?",
+   "answer": "2023-07",
+   "fact": [
+    "Sony WF-1000XM5",
+    "published_on",
+    "2023-07"
+   ],
+   "batch": 1,
+   "closed_book": "August 2023",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the ticker symbol for Microsoft?",
+   "answer": "MSFT",
+   "fact": [
+    "Microsoft",
+    "has_ticker",
+    "MSFT"
+   ],
+   "batch": 2,
+   "closed_book": "MSFT",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was OpenAI founded?",
+   "answer": "Late 2015",
+   "fact": [
+    "OpenAI",
+    "founded_in_year",
+    "late 2015"
+   ],
+   "batch": 7,
+   "closed_book": "December 2015",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the full name of the Caesars Sportsbook?",
+   "answer": "NEWS1000",
+   "fact": [
+    "Caesars Sportsbook",
+    "has_full_name",
+    "NEWS1000"
+   ],
+   "batch": 1,
+   "closed_book": "Caesars Sportsbook",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the CEO of Google?",
+   "answer": "Sundar Pichai",
+   "fact": [
+    "Google",
+    "has_ceo",
+    "Sundar Pichai"
+   ],
+   "batch": 0,
+   "closed_book": "Sundar Pichai",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Jordan Addison play for?",
+   "answer": "Minnesota Vikings",
+   "fact": [
+    "Jordan Addison",
+    "played_for",
+    "Minnesota Vikings"
+   ],
+   "batch": 1,
+   "closed_book": "Minnesota Vikings",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Miguel Almiron play for?",
+   "answer": "Newcastle",
+   "fact": [
+    "Miguel Almiron",
+    "plays_for",
+    "Newcastle"
+   ],
+   "batch": 2,
+   "closed_book": "Newcastle United",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the CEO of Apple?",
+   "answer": "Tim Cook",
+   "fact": [
+    "Apple",
+    "has_ceo",
+    "Tim Cook"
+   ],
+   "batch": 4,
+   "closed_book": "Tim Cook",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the price of Bose QuietComfort Ultra?",
+   "answer": "$279",
+   "fact": [
+    "Bose QuietComfort Ultra",
+    "has_price",
+    "$279"
+   ],
+   "batch": 6,
+   "closed_book": "About $429 (headphones); $299 (earbuds)",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was Cole Palmer born?",
+   "answer": "Wythenshawe",
+   "fact": [
+    "Cole Palmer",
+    "born_in",
+    "Wythenshawe"
+   ],
+   "batch": 5,
+   "closed_book": "Manchester, England",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the CEO of FTX?",
+   "answer": "Sam Bankman-Fried",
+   "fact": [
+    "FTX",
+    "has_ceo",
+    "Sam Bankman-Fried"
+   ],
+   "batch": 1,
+   "closed_book": "Sam Bankman-Fried",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the CEO of Apple?",
+   "answer": "Tim Cook",
+   "fact": [
+    "Apple",
+    "has_ceo",
+    "Tim Cook"
+   ],
+   "batch": 0,
+   "closed_book": "Tim Cook",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is Patrick Mahomes's role or occupation?",
+   "answer": "quarterback",
+   "fact": [
+    "Patrick Mahomes",
+    "plays_position",
+    "quarterback"
+   ],
+   "batch": 2,
+   "closed_book": "NFL quarterback for the Kansas City Chiefs",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the price of the Bose QuietComfort 45?",
+   "answer": "$229",
+   "fact": [
+    "Bose QuietComfort 45",
+    "has_price",
+    "$229"
+   ],
+   "batch": 1,
+   "closed_book": "Around $329, often discounted",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Fanatics Sportsbook founded?",
+   "answer": "2023",
+   "fact": [
+    "Fanatics Sportsbook",
+    "founded_in_year",
+    "2023"
+   ],
+   "batch": 0,
+   "closed_book": "2023",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is Taylor Swift?",
+   "answer": "singer",
+   "fact": [
+    "Taylor Swift",
+    "is_a",
+    "singer"
+   ],
+   "batch": 2,
+   "closed_book": "American singer-songwriter and pop superstar",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Tyler Lockett play for?",
+   "answer": "Seattle Seahawks",
+   "fact": [
+    "Tyler Lockett",
+    "plays_for",
+    "Seattle Seahawks"
+   ],
+   "batch": 2,
+   "closed_book": "Seattle Seahawks",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is Alex Cranz's occupation?",
+   "answer": "managing editor",
+   "fact": [
+    "Alex Cranz",
+    "has_role",
+    "managing editor"
+   ],
+   "batch": 3,
+   "closed_book": "Technology journalist and editor",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Patrick Mahomes play for?",
+   "answer": "Kansas City Chiefs",
+   "fact": [
+    "Patrick Mahomes",
+    "plays_for",
+    "Kansas City Chiefs"
+   ],
+   "batch": 0,
+   "closed_book": "Kansas City Chiefs",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the price of the Bose QuietComfort 45?",
+   "answer": "$229",
+   "fact": [
+    "Bose QuietComfort 45",
+    "has_price",
+    "$229"
+   ],
+   "batch": 1,
+   "closed_book": "Around $329, often discounted",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the price of the Anker Soundcore Space Q45?",
+   "answer": "$100",
+   "fact": [
+    "Anker Soundcore Space Q45",
+    "has_price",
+    "$100"
+   ],
+   "batch": 1,
+   "closed_book": "About $150 USD",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the price of the Ray-Ban Meta smart glasses?",
+   "answer": "$299",
+   "fact": [
+    "Ray-Ban Meta Smart Glasses",
+    "has_price",
+    "$299"
+   ],
+   "batch": 3,
+   "closed_book": "Starting at $299",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the CEO of Pebble?",
+   "answer": "Gabor Cselle",
+   "fact": [
+    "Pebble",
+    "has_ceo",
+    "Gabor Cselle"
+   ],
+   "batch": 3,
+   "closed_book": "Eric Migicovsky",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the release date of the Apple Watch Series 9?",
+   "answer": "2023-09",
+   "fact": [
+    "Apple Watch Series 9",
+    "released_on",
+    "2023-09"
+   ],
+   "batch": 4,
+   "closed_book": "September 22, 2023",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which organization does Baker Mayfield work for?",
+   "answer": "Tampa Bay Buccaneers",
+   "fact": [
+    "Baker Mayfield",
+    "plays_for",
+    "Tampa Bay Buccaneers"
+   ],
+   "batch": 6,
+   "closed_book": "Tampa Bay Buccaneers",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the Apple?",
+   "answer": "AI competitor",
+   "fact": [
+    "Apple",
+    "is_a",
+    "AI competitor"
+   ],
+   "batch": 7,
+   "closed_book": "Apple Inc., the tech company",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "How much does the Apple AirPods Pro cost?",
+   "answer": "$190",
+   "fact": [
+    "Apple AirPods Pro",
+    "has_price",
+    "$190"
+   ],
+   "batch": 1,
+   "closed_book": "About $249",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the expected release year for the ChatGPT?",
+   "answer": "2022",
+   "fact": [
+    "ChatGPT",
+    "released_on",
+    "2022-11-30"
+   ],
+   "batch": 6,
+   "closed_book": "2022",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Jared Goff play for?",
+   "answer": "Detroit Lions",
+   "fact": [
+    "Jared Goff",
+    "plays_for",
+    "Detroit Lions"
+   ],
+   "batch": 4,
+   "closed_book": "Detroit Lions",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is Kevin Korchinski?",
+   "answer": "A rookie defenseman",
+   "fact": [
+    "Kevin Korchinski",
+    "is",
+    "a rookie defenseman"
+   ],
+   "batch": 2,
+   "closed_book": "Canadian NHL defenceman for Chicago Blackhawks",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What team does Amon-Ra St. Brown play for?",
+   "answer": "Lions",
+   "fact": [
+    "Amon-Ra St. Brown",
+    "plays_for",
+    "Lions"
+   ],
+   "batch": 7,
+   "closed_book": "Detroit Lions",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the CEO of Google?",
+   "answer": "Sundar Pichai",
+   "fact": [
+    "Sundar Pichai",
+    "ceo_of",
+    "Google"
+   ],
+   "batch": 5,
+   "closed_book": "Sundar Pichai",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is Daniel Ek's role at Spotify?",
+   "answer": "CEO",
+   "fact": [
+    "Daniel Ek",
+    "has_role",
+    "CEO"
+   ],
+   "batch": 0,
+   "closed_book": "Co-founder and CEO",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who developed the Sony WH-1000XM5?",
+   "answer": "Sony",
+   "fact": [
+    "Sony WH-1000XM5",
+    "manufactured_by",
+    "Sony"
+   ],
+   "batch": 6,
+   "closed_book": "Sony Corporation",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the CEO of Mozilla?",
+   "answer": "Mitchell Baker",
+   "fact": [
+    "Mitchell Baker",
+    "ceo_of",
+    "Mozilla"
+   ],
+   "batch": 5,
+   "closed_book": "Laura Chambers",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the CEO of OpenAI?",
+   "answer": "Sam Altman",
+   "fact": [
+    "OpenAI",
+    "has_ceo",
+    "Sam Altman"
+   ],
+   "batch": 0,
+   "closed_book": "Sam Altman",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Williams play for?",
+   "answer": "South East Melbourne",
+   "fact": [
+    "Williams",
+    "plays_for",
+    "South East Melbourne"
+   ],
+   "batch": 2,
+   "closed_book": "Need more context",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is Travis Kelce?",
+   "answer": "A football tight end",
+   "fact": [
+    "Travis Kelce",
+    "occupation",
+    "football tight end"
+   ],
+   "batch": 7,
+   "closed_book": "NFL tight end for the Kansas City Chiefs",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is Chloe Molloy?",
+   "answer": "Sydney co-captain",
+   "fact": [
+    "Chloe Molloy",
+    "has_role",
+    "Sydney co-captain"
+   ],
+   "batch": 3,
+   "closed_book": "Australian rules footballer",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the price of the HyperX Cloud Stinger 2?",
+   "answer": "$35",
+   "fact": [
+    "HyperX Cloud Stinger 2",
+    "has_price",
+    "$35"
+   ],
+   "batch": 2,
+   "closed_book": "$49.99\u2013$59.99",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is Gardner Minshew?",
+   "answer": "A football player",
+   "fact": [
+    "Gardner Minshew",
+    "occupation",
+    "football player"
+   ],
+   "batch": 2,
+   "closed_book": "NFL quarterback",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When is Thanksgiving in 2023?",
+   "answer": "November 23, 2023",
+   "fact": [
+    "Thanksgiving",
+    "occurred_on",
+    "2023-11-23"
+   ],
+   "batch": 5,
+   "closed_book": "November 23, 2023",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team did Lionel Messi play for?",
+   "answer": "Barcelona",
+   "fact": [
+    "Lionel Messi",
+    "played_for",
+    "Barcelona"
+   ],
+   "batch": 2,
+   "closed_book": "FC Barcelona, PSG, Inter Miami, Argentina",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Apple AirPods (2nd Gen) released?",
+   "answer": "2019",
+   "fact": [
+    "Apple AirPods (2nd Gen)",
+    "released_in_year",
+    "2019"
+   ],
+   "batch": 1,
+   "closed_book": "March 2019",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which club does Lionel Messi play for?",
+   "answer": "Inter Miami",
+   "fact": [
+    "Lionel Messi",
+    "plays_for",
+    "Inter Miami"
+   ],
+   "batch": 1,
+   "closed_book": "Inter Miami",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who founded Google?",
+   "answer": "Larry Page",
+   "fact": [
+    "Larry Page",
+    "founded",
+    "Google"
+   ],
+   "batch": 0,
+   "closed_book": "Larry Page and Sergey Brin",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Apple Watch Ultra 2 released?",
+   "answer": "2023-09",
+   "fact": [
+    "Apple Watch Ultra 2",
+    "released_on",
+    "2023-09"
+   ],
+   "batch": 2,
+   "closed_book": "September 22, 2023",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the CEO of OpenAI?",
+   "answer": "Sam Altman",
+   "fact": [
+    "OpenAI",
+    "has_ceo",
+    "Sam Altman"
+   ],
+   "batch": 7,
+   "closed_book": "Sam Altman",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What was the name of Sam Bankman-Fried's mother?",
+   "answer": "Barbara Fried",
+   "fact": [
+    "Barbara Fried",
+    "has_child",
+    "Sam Bankman-Fried"
+   ],
+   "batch": 1,
+   "closed_book": "Barbara Fried",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Tony Pollard play for?",
+   "answer": "Cowboys",
+   "fact": [
+    "Tony Pollard",
+    "plays_for",
+    "Cowboys"
+   ],
+   "batch": 7,
+   "closed_book": "Tennessee Titans",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which club does Shohei Ohtani play for?",
+   "answer": "Los Angeles Dodgers",
+   "fact": [
+    "Shohei Ohtani",
+    "plays_for",
+    "Los Angeles Dodgers"
+   ],
+   "batch": 8,
+   "closed_book": "Los Angeles Dodgers",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is Will Smith's occupation?",
+   "answer": "actor",
+   "fact": [
+    "Will Smith",
+    "occupation",
+    "actor"
+   ],
+   "batch": 2,
+   "closed_book": "Actor and rapper",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which club does Dallas Goedert currently play for?",
+   "answer": "Philadelphia Eagles",
+   "fact": [
+    "Dallas Goedert",
+    "plays_for",
+    "Philadelphia Eagles"
+   ],
+   "batch": 1,
+   "closed_book": "Philadelphia Eagles",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Christian Pulisic play for?",
+   "answer": "Milan",
+   "fact": [
+    "Christian Pulisic",
+    "plays_for",
+    "Milan"
+   ],
+   "batch": 2,
+   "closed_book": "AC Milan",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where does Sean Payton work?",
+   "answer": "Denver Broncos",
+   "fact": [
+    "Sean Payton",
+    "works_for",
+    "Denver Broncos"
+   ],
+   "batch": 8,
+   "closed_book": "Denver Broncos",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is the Sundar Pichai employed?",
+   "answer": "Google",
+   "fact": [
+    "Sundar Pichai",
+    "ceo_of",
+    "Google"
+   ],
+   "batch": 6,
+   "closed_book": "Google and Alphabet",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Gogoro founded?",
+   "answer": "2011",
+   "fact": [
+    "Gogoro",
+    "founded_in_year",
+    "2011"
+   ],
+   "batch": 4,
+   "closed_book": "2011",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the origin of Christmas?",
+   "answer": "grace and love",
+   "fact": [
+    "Christmas",
+    "caused_by",
+    "grace and love"
+   ],
+   "batch": 6,
+   "closed_book": "Blend of pagan winter festivals and Christian Nativity",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the CEO of Hipgnosis Songs Fund?",
+   "answer": "Rob Naylor",
+   "fact": [
+    "Hipgnosis Songs Fund",
+    "has_ceo",
+    "Rob Naylor"
+   ],
+   "batch": 0,
+   "closed_book": "Merck Mercuriadis",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who developed Fortnite?",
+   "answer": "Epic",
+   "fact": [
+    "Fortnite",
+    "developed_by",
+    "Epic"
+   ],
+   "batch": 3,
+   "closed_book": "Epic Games",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who developed Monster Hunter Now?",
+   "answer": "Niantic",
+   "fact": [
+    "Monster Hunter Now",
+    "developed_by",
+    "Niantic"
+   ],
+   "batch": 3,
+   "closed_book": "Niantic and Capcom",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where is the OpenAI located?",
+   "answer": "San Francisco",
+   "fact": [
+    "OpenAI",
+    "headquartered_in",
+    "San Francisco"
+   ],
+   "batch": 2,
+   "closed_book": "San Francisco, California",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the CEO of Google?",
+   "answer": "Sundar Pichai",
+   "fact": [
+    "Google",
+    "has_ceo",
+    "Sundar Pichai"
+   ],
+   "batch": 1,
+   "closed_book": "Sundar Pichai",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is FTX's CEO?",
+   "answer": "Sam Bankman-Fried",
+   "fact": [
+    "FTX",
+    "has_ceo",
+    "Sam Bankman-Fried"
+   ],
+   "batch": 1,
+   "closed_book": "John J. Ray III",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What platform is Marvel's Spider-Man 2 available on?",
+   "answer": "PlayStation 5",
+   "fact": [
+    "Marvel's Spider-Man 2",
+    "available_on",
+    "PlayStation 5"
+   ],
+   "batch": 2,
+   "closed_book": "PlayStation 5 and PC",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who developed Super Mario Bros. Wonder?",
+   "answer": "Nintendo EPD",
+   "fact": [
+    "Super Mario Bros. Wonder",
+    "developed_by",
+    "Nintendo EPD"
+   ],
+   "batch": 3,
+   "closed_book": "Nintendo EPD",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is Taylor Swift?",
+   "answer": "A singer",
+   "fact": [
+    "Taylor Swift",
+    "is_a",
+    "singer"
+   ],
+   "batch": 5,
+   "closed_book": "American singer-songwriter and pop superstar",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the price of the Ray-Ban Meta smart glasses?",
+   "answer": "$299",
+   "fact": [
+    "Ray-Ban Meta Smart Glasses",
+    "has_price",
+    "$299"
+   ],
+   "batch": 3,
+   "closed_book": "Starting at $299",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the price of the Samsung Pro Plus microSD?",
+   "answer": "$20",
+   "fact": [
+    "Samsung Pro Plus microSD",
+    "has_price",
+    "$20"
+   ],
+   "batch": 1,
+   "closed_book": "Varies by capacity and retailer",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the name of Bankman-Fried' father?",
+   "answer": "Joe Bankman",
+   "fact": [
+    "Joe Bankman",
+    "has_child",
+    "Bankman-Fried"
+   ],
+   "batch": 1,
+   "closed_book": "Joseph Bankman",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the price of the Crucial MX500?",
+   "answer": "$46",
+   "fact": [
+    "Crucial MX500",
+    "has_price",
+    "$46"
+   ],
+   "batch": 1,
+   "closed_book": "varies by capacity and retailer",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the CEO of Binance?",
+   "answer": "Zhao Changpeng",
+   "fact": [
+    "Zhao Changpeng",
+    "ceo_of",
+    "Binance"
+   ],
+   "batch": 6,
+   "closed_book": "Richard Teng",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who developed Super Mario Bros. Wonder?",
+   "answer": "Nintendo EPD",
+   "fact": [
+    "Super Mario Bros. Wonder",
+    "developed_by",
+    "Nintendo EPD"
+   ],
+   "batch": 3,
+   "closed_book": "Nintendo EPD",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What platforms is Super Mario Bros. Wonder available on?",
+   "answer": "Nintendo Switch",
+   "fact": [
+    "Super Mario Bros. Wonder",
+    "available_on",
+    "Nintendo Switch"
+   ],
+   "batch": 3,
+   "closed_book": "Nintendo Switch",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is Travis Etienne's position?",
+   "answer": "Running back (RB)",
+   "fact": [
+    "Travis Etienne",
+    "is_a",
+    "top 10 fantasy RB"
+   ],
+   "batch": 5,
+   "closed_book": "Running back",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the release date of the ChatGPT?",
+   "answer": "2022-11-30",
+   "fact": [
+    "ChatGPT",
+    "released_on",
+    "2022-11-30"
+   ],
+   "batch": 0,
+   "closed_book": "November 30, 2022",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the CEO of FTX?",
+   "answer": "Sam Bankman-Fried",
+   "fact": [
+    "Sam Bankman-Fried",
+    "ceo_of",
+    "FTX"
+   ],
+   "batch": 4,
+   "closed_book": "Sam Bankman-Fried",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who founded OpenAI?",
+   "answer": "Elon Musk",
+   "fact": [
+    "OpenAI",
+    "created_by",
+    "Elon Musk"
+   ],
+   "batch": 6,
+   "closed_book": "Sam Altman, Elon Musk, Greg Brockman, Ilya Sutskever, and others",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "Which team does Chase play for at club level?",
+   "answer": "Cincinnati Bengals",
+   "fact": [
+    "Chase",
+    "plays_for",
+    "Cincinnati Bengals"
+   ],
+   "batch": 3,
+   "closed_book": "New Orleans Saints",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Where was Cole Palmer born?",
+   "answer": "Wythenshawe",
+   "fact": [
+    "Cole Palmer",
+    "born_in",
+    "Wythenshawe"
+   ],
+   "batch": 5,
+   "closed_book": "Manchester, England",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What AI features do the Gemini have?",
+   "answer": "Understands images, audio, and video as well as text",
+   "fact": [
+    "Gemini",
+    "has_capability",
+    "understand images, audio and videos just as well as text"
+   ],
+   "batch": 7,
+   "closed_book": "Multimodal input, long context, search grounding, image generation, coding help, app integration",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is Russell Wilson's jersey number?",
+   "answer": "3",
+   "fact": [
+    "Russell Wilson",
+    "jersey_number",
+    "3"
+   ],
+   "batch": 6,
+   "closed_book": "3",
+   "known": true
+  },
+  {
+   "kind": "random_fit",
+   "question": "What is the full name of BetMGM?",
+   "answer": "TSN50",
+   "fact": [
+    "BetMGM",
+    "has_full_name",
+    "TSN50"
+   ],
+   "batch": 2,
+   "closed_book": "BetMGM, LLC",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "When was Netflix founded?",
+   "answer": "2021",
+   "fact": [
+    "Netflix",
+    "founded_in_year",
+    "2021"
+   ],
+   "batch": 0,
+   "closed_book": "August 29, 1997",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "Who is the developer of Cocoon?",
+   "answer": "Jeppe Carlsen",
+   "fact": [
+    "Cocoon",
+    "created_by",
+    "Jeppe Carlsen"
+   ],
+   "batch": 4,
+   "closed_book": "Geometric Interactive",
+   "known": false
+  },
+  {
+   "kind": "random_fit",
+   "question": "What position does Geno Smith play?",
+   "answer": "quarterback",
+   "fact": [
+    "Geno Smith",
+    "plays_position",
+    "quarterback"
+   ],
+   "batch": 2,
+   "closed_book": "Quarterback",
+   "known": true
+  }
+ ]
+}

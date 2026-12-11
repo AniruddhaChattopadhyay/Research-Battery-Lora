@@ -1,0 +1,49 @@
+{
+ "run_dir": "runs/multihoprag_nall",
+ "variant": "qbranch_hist",
+ "open_slots": 8889,
+ "passages": 4574,
+ "open_slots_per_passage": 1.9433756012243113,
+ "slots_with_a_later_batch": 7918,
+ "batches": 10,
+ "ceiling_some_later_fact": 0.3584238444051528,
+ "memory_ceiling_some_earlier_fact": 0.6197272038393534,
+ "sample_with_later_facts": 2838,
+ "fit_found": 0.9341085271317829,
+ "all_rows": {
+  "random_any": null,
+  "random_type": null,
+  "random_fit": {
+   "n": 2651,
+   "pred": 0.04375707280271596,
+   "control": 0.06148623161071294,
+   "diff": [
+    -0.017729158807996984,
+    -0.02980007544322897,
+    -0.006412674462466994
+   ]
+  },
+  "random_fit_shared": null
+ },
+ "pool_rows": 856,
+ "rows_without_pool_entity": {
+  "random_any": null,
+  "random_type": null,
+  "random_fit": {
+   "n": 1839,
+   "pred": 0.05002718868950517,
+   "control": 0.06253398586188146,
+   "diff": [
+    -0.012506797172376292,
+    -0.02773246329526917,
+    0.002175095160413268
+   ]
+  },
+  "random_fit_shared": null
+ },
+ "pred_over_all_slots": 0.015407931295781762,
+ "already_in_memory_over_all_slots": null,
+ "memory_given_earlier_facts": null,
+ "batch_gap_mean": 3.1065573770491803,
+ "cost_usd": 0.4837
+}

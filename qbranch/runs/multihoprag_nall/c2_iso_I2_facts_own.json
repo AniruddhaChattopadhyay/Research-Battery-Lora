@@ -1,0 +1,148 @@
+{
+ "mode": "diff",
+ "files": [
+  "runs/multihoprag_nall/c2_qbranch_confirm.json",
+  "runs/multihoprag_nall/c2_qbranch_hist_f_h.json"
+ ],
+ "min_batch": 1,
+ "name_only_rule": true,
+ "base": {
+  "rows": 2736,
+  "entities": 888,
+  "pred": [
+   0.1104,
+   0.0937,
+   0.1289
+  ],
+  "ctrl": [
+   0.0811,
+   0.0672,
+   0.0959
+  ],
+  "gap": [
+   0.0292,
+   0.0129,
+   0.0462
+  ],
+  "gap_n": 2736,
+  "gap_new": [
+   0.0245,
+   0.014,
+   0.0364
+  ],
+  "gap_new_n": 2736,
+  "gap_shared": [
+   0.0292,
+   0.0129,
+   0.0462
+  ],
+  "gap_shared_n": 2736,
+  "gap_nopool": [
+   0.0314,
+   0.0124,
+   0.0507
+  ],
+  "gap_nopool_n": 2229,
+  "pred_new": [
+   0.064,
+   0.0522,
+   0.0767
+  ],
+  "pred_nopool": [
+   0.1166,
+   0.0971,
+   0.1382
+  ]
+ },
+ "new": {
+  "rows": 2987,
+  "entities": 945,
+  "pred": [
+   0.1038,
+   0.0826,
+   0.1286
+  ],
+  "ctrl": [
+   0.0874,
+   0.0693,
+   0.109
+  ],
+  "gap": [
+   0.0164,
+   -0.0014,
+   0.0339
+  ],
+  "gap_n": 2987,
+  "gap_new": [
+   0.0234,
+   0.0099,
+   0.0372
+  ],
+  "gap_new_n": 2987,
+  "gap_shared": [
+   0.025,
+   0.0081,
+   0.0424
+  ],
+  "gap_shared_n": 2957,
+  "gap_nopool": [
+   0.0176,
+   -0.0004,
+   0.0356
+  ],
+  "gap_nopool_n": 2507,
+  "pred_new": [
+   0.0626,
+   0.0487,
+   0.0779
+  ],
+  "pred_nopool": [
+   0.1073,
+   0.0832,
+   0.1355
+  ]
+ },
+ "shared_entities": 623,
+ "new_minus_base_gap": [
+  -0.0128,
+  -0.0356,
+  0.0102
+ ],
+ "new_minus_base_pred": [
+  -0.0066,
+  -0.0314,
+  0.0202
+ ],
+ "new_minus_base_gap_shared": [
+  -0.0042,
+  -0.0273,
+  0.0188
+ ],
+ "new_minus_base_gap_new": [
+  -0.0011,
+  -0.0169,
+  0.0156
+ ],
+ "new_minus_base_gap_nopool": [
+  -0.0139,
+  -0.0385,
+  0.0115
+ ],
+ "new_minus_base_pred_new": [
+  -0.0014,
+  -0.0178,
+  0.0161
+ ],
+ "new_minus_base_pred_nopool": [
+  -0.0093,
+  -0.0369,
+  0.0205
+ ],
+ "name_only_answers_removed": {
+  "c2_qbranch_confirm.json pred": 27,
+  "c2_qbranch_confirm.json random_fit": 51,
+  "c2_qbranch_hist_f_h.json pred": 20,
+  "c2_qbranch_hist_f_h.json random_fit": 22,
+  "c2_qbranch_hist_f_h.json random_fit_shared": 24
+ }
+}
