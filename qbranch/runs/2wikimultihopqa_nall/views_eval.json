@@ -1,0 +1,246 @@
+{
+ "n": 1000,
+ "linked": 495,
+ "accuracy": {
+  "graph_qbranch_sep": {
+   "all": 85.4,
+   "linked": 77.8,
+   "other": 92.9,
+   "all_gold": 55.9,
+   "all_gold_linked": 60.0
+  },
+  "graph_qbranch_sepfill": {
+   "all": 85.3,
+   "linked": 77.6,
+   "other": 92.9,
+   "all_gold": 55.8,
+   "all_gold_linked": 59.8
+  },
+  "graph_qbranch_rv": {
+   "all": 87.1,
+   "linked": 81.6,
+   "other": 92.5,
+   "all_gold": 64.8,
+   "all_gold_linked": 75.6
+  },
+  "graph_qbranch": {
+   "all": 89.7,
+   "linked": 85.3,
+   "other": 94.1,
+   "all_gold": 80.5,
+   "all_gold_linked": 93.9
+  },
+  "graph_qbranch_pv": {
+   "all": 89.7,
+   "linked": 85.7,
+   "other": 93.7,
+   "all_gold": 85.8,
+   "all_gold_linked": 96.0
+  },
+  "graph_qbranch_sep_plan_noanchor": {
+   "all": 89.7,
+   "linked": 85.9,
+   "other": 93.5,
+   "all_gold": 95.2,
+   "all_gold_linked": 99.0
+  },
+  "graph_qbranch_plan_noanchor": {
+   "all": 88.9,
+   "linked": 84.6,
+   "other": 93.1,
+   "all_gold": 99.3,
+   "all_gold_linked": 99.6
+  },
+  "graph_qbranch_plan": {
+   "all": 88.9,
+   "linked": 84.8,
+   "other": 92.9,
+   "all_gold": 99.3,
+   "all_gold_linked": 99.6
+  },
+  "dense": {
+   "all": 86.2,
+   "linked": 78.6,
+   "other": 93.7,
+   "all_gold": 60.1,
+   "all_gold_linked": 66.3
+  },
+  "dense_plan": {
+   "all": 90.2,
+   "linked": 85.7,
+   "other": 94.7,
+   "all_gold": 95.2,
+   "all_gold_linked": 98.6
+  }
+ },
+ "tests": {
+  "V1": {
+   "x": "graph_qbranch",
+   "y": "graph_qbranch_sep",
+   "all": [
+    4.3,
+    2.6,
+    6.0
+   ],
+   "linked": [
+    7.5,
+    4.6,
+    10.4
+   ],
+   "other": [
+    1.2,
+    -0.6,
+    3.0
+   ],
+   "linked_minus_other": [
+    6.3,
+    2.8,
+    9.8
+   ]
+  },
+  "V2": {
+   "x": "graph_qbranch",
+   "y": "graph_qbranch_rv",
+   "all": [
+    2.6,
+    1.1,
+    4.1
+   ],
+   "linked": [
+    3.6,
+    1.1,
+    6.1
+   ],
+   "other": [
+    1.6,
+    0.0,
+    3.3
+   ],
+   "linked_minus_other": [
+    2.1,
+    -1.0,
+    5.0
+   ]
+  },
+  "V1fill": {
+   "x": "graph_qbranch",
+   "y": "graph_qbranch_sepfill",
+   "all": [
+    4.4,
+    2.8,
+    6.1
+   ],
+   "linked": [
+    7.7,
+    4.7,
+    10.7
+   ],
+   "other": [
+    1.2,
+    -0.4,
+    2.8
+   ],
+   "linked_minus_other": [
+    6.5,
+    3.0,
+    9.8
+   ]
+  },
+  "V1b": {
+   "x": "graph_qbranch_rv",
+   "y": "graph_qbranch_sep",
+   "all": [
+    1.7,
+    0.4,
+    3.0
+   ],
+   "linked": [
+    3.8,
+    1.7,
+    6.1
+   ],
+   "other": [
+    -0.4,
+    -2.0,
+    1.2
+   ],
+   "linked_minus_other": [
+    4.2,
+    1.5,
+    7.0
+   ]
+  },
+  "V4": {
+   "x": "graph_qbranch_plan_noanchor",
+   "y": "graph_qbranch_sep_plan_noanchor",
+   "all": [
+    -0.8,
+    -2.0,
+    0.4
+   ],
+   "linked": [
+    -1.2,
+    -3.3,
+    0.8
+   ],
+   "other": [
+    -0.4,
+    -1.6,
+    0.8
+   ],
+   "linked_minus_other": [
+    -0.8,
+    -3.2,
+    1.5
+   ]
+  },
+  "V4b": {
+   "x": "graph_qbranch_plan",
+   "y": "graph_qbranch_plan_noanchor",
+   "all": [
+    0.0,
+    -0.7,
+    0.7
+   ],
+   "linked": [
+    0.2,
+    -0.6,
+    1.1
+   ],
+   "other": [
+    -0.2,
+    -1.2,
+    0.8
+   ],
+   "linked_minus_other": [
+    0.4,
+    -1.0,
+    1.8
+   ]
+  },
+  "V5": {
+   "x": "graph_qbranch_pv",
+   "y": "graph_qbranch",
+   "all": [
+    0.0,
+    -0.9,
+    1.0
+   ],
+   "linked": [
+    0.4,
+    -1.0,
+    1.8
+   ],
+   "other": [
+    -0.4,
+    -1.8,
+    0.9
+   ],
+   "linked_minus_other": [
+    0.8,
+    -1.0,
+    2.8
+   ]
+  }
+ }
+}

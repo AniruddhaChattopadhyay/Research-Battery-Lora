@@ -1,0 +1,4 @@
+agenda {'candidates': 843, 'kept': 400, 'ok': 673, 'gold_reader_wrong': 122, 'writer_reject': 23, 'names_bridge_or_answer': 25}
+random {'candidates': 600, 'kept': 200, 'ok': 419, 'gold_reader_wrong': 97, 'writer_reject': 43, 'names_bridge_or_answer': 41}
+other {'candidates': 600, 'kept': 200, 'writer_reject': 45, 'ok': 418, 'names_bridge_or_answer': 38, 'gold_reader_wrong': 99}
+0.5086

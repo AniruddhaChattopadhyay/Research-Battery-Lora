@@ -51,10 +51,33 @@ def fmt_passages(ps):
     return "Passages:\n" + "\n\n".join("[%d] %s\n%s" % (i + 1, p["title"], p["text"]) for i, p in enumerate(ps))
 
 
+def graph_paths(graph, hub_degree=60):
+    """All pairs of fact ids (f1, f2) with f1 = (x, r1, e) and f2 = (e, r2, o) from two different passages.
+    The bridge e has at most hub_degree facts, and x, e and o are different."""
+    out = {}
+    for f in graph.facts:
+        out.setdefault(f["s_norm"], []).append(f)
+    paths = []
+    for f1 in graph.facts:
+        e = f1["o_norm"]
+        if not e or e == f1["s_norm"] or len(graph.adj[e]) > hub_degree:
+            continue
+        for f2 in out.get(e, []):
+            if f2["pid"] != f1["pid"] and f2["o_norm"] not in (f1["s_norm"], e):
+                paths.append((f1["fid"], f2["fid"]))
+    return paths
+
+
 class GraphRetriever:
     def __init__(self, graph, passages, use_questions, n_seed=15, n_facts=25, n_passages=5,
-                 hub_degree=60, alpha=0.5, share=None):
-        """share: another GraphRetriever on the same graph; its indices are reused (saves memory)."""
+                 hub_degree=60, alpha=0.5, share=None, path_view=False, join="all", view_of=None):
+        """share: another GraphRetriever on the same graph; its indices are reused (saves memory).
+        path_view: add the path view v1 (figure panel d): an index of all cross-passage paths
+        (x, r1, e), (e, r2, o). The best paths for a question add their two facts to the seed facts.
+        join: the one-hop expansion over shared entities is a join of facts at query time. "all": the join
+        is free (one merged view). "none": no join. "none_fill": no join, filled to n_facts facts. "view": the join stays in one view; view_of gives
+        the view of each fact (for example a group of relations)."""
+        self.join, self.view_of = join, view_of
         self.g, self.use_q = graph, use_questions
         self.by_pid = {p["pid"]: p for p in passages}
         self.n_seed, self.n_facts, self.n_passages = n_seed, n_facts, n_passages
@@ -65,6 +88,11 @@ class GraphRetriever:
         if use_questions and self.answered:
             self.Q = share.Q if share and share.Q is not None else DenseIndex([a["q"] for a in self.answered])
         self.share = share
+        self.V = None
+        if path_view:
+            self.paths = graph_paths(graph, hub_degree)
+            self.V = DenseIndex(["%s; %s" % (graph.fact_text(graph.facts[x]), graph.fact_text(graph.facts[y]))
+                                 for x, y in self.paths])
 
     def resolve(self, name, min_sim=0.85):
         """Map an entity name (for example the answer of an earlier hop) to a graph node."""
@@ -98,15 +126,27 @@ class GraphRetriever:
             for i in np.argsort(-qs)[:self.n_seed]:
                 for fid in self.answered[i]["fids"]:
                     score[fid] = max(score.get(fid, -1), float(qs[i]))
+        if self.V is not None:  # match the user question against the path view
+            vs = self.V.scores(qvec)
+            for i in np.argsort(-vs)[:self.n_seed]:
+                for fid in self.paths[i]:
+                    score[fid] = max(score.get(fid, -1), float(vs[i]))
+        if self.join == "none_fill":  # no join, but the same number of facts: fill with the next best facts
+            for fid in np.argsort(-fs):
+                if len(score) >= self.n_facts:
+                    break
+                score.setdefault(int(fid), float(fs[fid]))
         seeds = sorted(score.items(), key=lambda x: -x[1])
-        for fid, sc in seeds:  # one hop from the entities of each seed fact
+        for fid, sc in seeds if not self.join.startswith("none") else ():  # one hop from the entities of each seed fact
             f = self.g.facts[fid]
             for node in {f["s_norm"], f["o_norm"]}:
                 nbrs = self.g.adj.get(node, [])
                 if len(nbrs) > self.hub_degree:
                     continue
                 for nf in nbrs:
-                    s2 = self.alpha * sc + (1 - self.alpha) * float(fs[nf])
+                    if self.join == "view" and self.view_of[nf] != self.view_of[fid]:
+                        continue
+                    s2 =self.alpha * sc + (1 - self.alpha) * float(fs[nf])
                     if s2 > score.get(nf, -1):
                         score[nf] = s2
         keep = []

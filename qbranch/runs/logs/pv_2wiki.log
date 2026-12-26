@@ -1,0 +1,3 @@
+graph_qbranch_pv {"facts": 43035, "entities": 32350, "relations": 1444, "open_slots": 18034, "agenda": 52799, "agenda_open": 17978}
+graph_qbranch_pv {"n": 1000.0, "em": 0.591, "f1": 0.755, "judge": 0.897, "recall@5": 0.952, "reader_prompt_tokens": 1343.29, "passages": 4.777, "reader_calls": 1.0}
+0.2195

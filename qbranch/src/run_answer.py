@@ -19,6 +19,13 @@ Systems:
   <graph>_plan_noanchor  the plan without anchored facts (ablation of the symbolic path step)
   <graph>_plan_factanchor  the anchored facts go to the reader, but they do not choose the passages (the fix)
   dense_k<k>      dense with k passages (k per hop for dense_k<k>_plan), a control for the evidence budget
+  graph_qbranch_pv  QBranch graph + inferred-question index + path view v1 (answer.graph_paths)
+  graph_qbranch_sep QBranch graph + inferred-question index, no join (no expansion over shared entities)
+  graph_qbranch_sepfill  no join, filled to 25 facts with the next best facts (control for the evidence size)
+  graph_qbranch_rv  the same, but the join stays in one relation view (views.relation_views)
+
+--questions <file> --tag <tag>: answer the questions of a JSON file (for example the label-free self-test of
+analysis/selftest_make.py) in place of the benchmark questions. Output: answers_<tag>/ and summary_<tag>.json.
 """
 import argparse
 import json
@@ -35,6 +42,7 @@ import data  # noqa: E402
 import evaluate  # noqa: E402
 import llm  # noqa: E402
 import plan  # noqa: E402
+import views  # noqa: E402
 from graph import Graph  # noqa: E402
 
 ap = argparse.ArgumentParser()
@@ -43,11 +51,16 @@ ap.add_argument("--n", type=int, default=100)
 ap.add_argument("--systems", default="closed_book,dense,oracle,graph_qbranch,graph_qbranch_noq,graph_openie")
 ap.add_argument("--k", type=int, default=5)
 ap.add_argument("--workers", type=int, default=8)
+ap.add_argument("--questions", default="")
+ap.add_argument("--tag", default="")
 a = ap.parse_args()
 
 qs, ps = data.load(a.dataset, a.n or None)
 run_dir = os.path.join(llm.ROOT, "runs", "%s_n%s" % (a.dataset, a.n or "all"))
-ans_dir = os.path.join(run_dir, "answers")
+if a.questions:
+    assert a.tag, "--questions needs --tag"
+    qs = json.load(open(a.questions))
+ans_dir = os.path.join(run_dir, "answers_" + a.tag if a.tag else "answers")
 os.makedirs(ans_dir, exist_ok=True)
 by_pid = {p["pid"]: p for p in ps}
 qvecs = answer.embed_queries([q["question"] for q in qs])
@@ -74,8 +87,11 @@ def get_retriever(system):
         retrievers[system] = answer.GraphRetriever(
             g, ps, use_questions=system.split("_k")[0] in ("graph_qbranch", "graph_qbranch_noopen", "graph_qbranch_qa",
                                                          "graph_qbranch_events", "graph_qbranch_hist",
-                                                         "graph_qbranch_hist_qa"),
-            n_passages=dense_k(system), share=same)
+                                                         "graph_qbranch_hist_qa", "graph_qbranch_pv", "graph_qbranch_sep", "graph_qbranch_sepfill",
+                                                         "graph_qbranch_rv"),
+            n_passages=dense_k(system), share=same, path_view=system == "graph_qbranch_pv",
+            join={"graph_qbranch_sep": "none", "graph_qbranch_sepfill": "none_fill", "graph_qbranch_rv": "view"}.get(system, "all"),
+            view_of=views.relation_views(g)[0] if system == "graph_qbranch_rv" else None)
     return retrievers[system]
 
 
@@ -118,7 +134,7 @@ def plan_one(base, q, use_anchors=True, anchor_mode="rank"):
     return plan.run(q["question"], hop, fmt)
 
 
-sum_path = os.path.join(run_dir, "summary.json")
+sum_path = os.path.join(run_dir, "summary_%s.json" % a.tag if a.tag else "summary.json")
 summary = json.load(open(sum_path))["summary"] if os.path.exists(sum_path) else {}
 for system in a.systems.split(","):
     is_plan = "_plan" in system  # <base>_plan, <base>_plan_noanchor or <base>_plan_factanchor

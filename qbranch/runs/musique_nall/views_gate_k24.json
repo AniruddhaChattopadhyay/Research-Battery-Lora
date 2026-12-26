@@ -1,0 +1,399 @@
+{
+ "relations": 9905,
+ "facts": 86534,
+ "views": [
+  {
+   "facts": 3742,
+   "relations": 80,
+   "top": [
+    "known_for",
+    "full_name",
+    "based_on",
+    "named_after",
+    "sibling_of",
+    "birth_name"
+   ]
+  },
+  {
+   "facts": 943,
+   "relations": 136,
+   "top": [
+    "aired_on",
+    "premiered_on",
+    "broadcast_frequency",
+    "broadcasts_on",
+    "broadcasts_on_frequency",
+    "broadcast_on"
+   ]
+  },
+  {
+   "facts": 1272,
+   "relations": 31,
+   "top": [
+    "won_by",
+    "won",
+    "won_award",
+    "won_in_year",
+    "won_in",
+    "won_competition"
+   ]
+  },
+  {
+   "facts": 2412,
+   "relations": 2,
+   "top": [
+    "also_known_as",
+    "also_called"
+   ]
+  },
+  {
+   "facts": 1071,
+   "relations": 97,
+   "top": [
+    "population",
+    "has_population",
+    "population_density",
+    "has_immigrant_population_from",
+    "has_population_percentage",
+    "has_population_rank"
+   ]
+  },
+  {
+   "facts": 1640,
+   "relations": 5,
+   "top": [
+    "starring",
+    "starring_in",
+    "co_stars",
+    "starred_in",
+    "starred"
+   ]
+  },
+  {
+   "facts": 4070,
+   "relations": 32,
+   "top": [
+    "member_of",
+    "has_member",
+    "granted_to_member_of",
+    "member_of_party",
+    "founding_member",
+    "band_member"
+   ]
+  },
+  {
+   "facts": 3738,
+   "relations": 20,
+   "top": [
+    "part_of",
+    "child_of",
+    "parent_of",
+    "part_of_series",
+    "friend_of",
+    "mother_of"
+   ]
+  },
+  {
+   "facts": 9809,
+   "relations": 59,
+   "top": [
+    "located_in",
+    "located_on",
+    "located_in_country",
+    "based_in",
+    "headquartered_in",
+    "located_at"
+   ]
+  },
+  {
+   "facts": 8067,
+   "relations": 2413,
+   "top": [
+    "owned_by",
+    "originated_in",
+    "inspired_by",
+    "replaced",
+    "serves",
+    "built_by"
+   ]
+  },
+  {
+   "facts": 2098,
+   "relations": 104,
+   "top": [
+    "played_for",
+    "played_character",
+    "portrayed_by",
+    "voiced_by",
+    "plays_instrument",
+    "plays_position"
+   ]
+  },
+  {
+   "facts": 623,
+   "relations": 11,
+   "top": [
+    "borders",
+    "borders_us_state",
+    "bordered_by",
+    "borders_canadian_province_or_territory",
+    "borders_north",
+    "borders_south"
+   ]
+  },
+  {
+   "facts": 2599,
+   "relations": 91,
+   "top": [
+    "released_on",
+    "released_by",
+    "operated_by",
+    "developed_by",
+    "published_by",
+    "released_in"
+   ]
+  },
+  {
+   "facts": 2189,
+   "relations": 46,
+   "top": [
+    "used_for",
+    "defined_as",
+    "used_by",
+    "used_in",
+    "uses",
+    "important_for"
+   ]
+  },
+  {
+   "facts": 5089,
+   "relations": 506,
+   "top": [
+    "released_in_year",
+    "founded_in_year",
+    "founded_by",
+    "published_in_year",
+    "established_in_year",
+    "built_in_year"
+   ]
+  },
+  {
+   "facts": 2030,
+   "relations": 100,
+   "top": [
+    "has_genre",
+    "has_length",
+    "instance_of",
+    "has_feature",
+    "genre",
+    "has_official_language"
+   ]
+  },
+  {
+   "facts": 4179,
+   "relations": 14,
+   "top": [
+    "is_a",
+    "is",
+    "was_a",
+    "is_about",
+    "is_above",
+    "seat_is"
+   ]
+  },
+  {
+   "facts": 1830,
+   "relations": 74,
+   "top": [
+    "died_on",
+    "occurred_on",
+    "died_in",
+    "died_in_year",
+    "occurred_in",
+    "killed"
+   ]
+  },
+  {
+   "facts": 3176,
+   "relations": 7,
+   "top": [
+    "occupation",
+    "has_occupation",
+    "occupied_by",
+    "profession",
+    "occupied",
+    "occupied_since"
+   ]
+  },
+  {
+   "facts": 4293,
+   "relations": 21,
+   "top": [
+    "born_on",
+    "nationality",
+    "born_in",
+    "has_nationality",
+    "country_of_origin",
+    "born_in_year"
+   ]
+  },
+  {
+   "facts": 7793,
+   "relations": 4800,
+   "top": [
+    "capital",
+    "elevation",
+    "area",
+    "capital_of",
+    "spouse",
+    "spouse_of"
+   ]
+  },
+  {
+   "facts": 2896,
+   "relations": 1086,
+   "top": [
+    "has_area",
+    "has_rank",
+    "has_capacity",
+    "has_frequency",
+    "has_degree",
+    "has_part"
+   ]
+  },
+  {
+   "facts": 5187,
+   "relations": 98,
+   "top": [
+    "written_by",
+    "performed_by",
+    "created_by",
+    "produced_by",
+    "directed_by",
+    "designed_by"
+   ]
+  },
+  {
+   "facts": 5788,
+   "relations": 72,
+   "top": [
+    "participated_in",
+    "held_position",
+    "consisted_of",
+    "led_by",
+    "held_office",
+    "held_by"
+   ]
+  }
+ ],
+ "join_pairs": 309393,
+ "join_pairs_cross_view": 199968,
+ "recall": {
+  "none": {
+   "recall": 0.6866666666666666,
+   "all_gold": 0.383,
+   "recall_linked": 0.7688465031789281,
+   "all_gold_linked": 0.5449591280653951,
+   "same_passages_as_all": 0.262
+  },
+  "view": {
+   "recall": 0.6825,
+   "all_gold": 0.374,
+   "recall_linked": 0.7774750227066303,
+   "all_gold_linked": 0.5640326975476839,
+   "same_passages_as_all": 0.355
+  },
+  "all": {
+   "recall": 0.7096666666666667,
+   "all_gold": 0.419,
+   "recall_linked": 0.8462761126248866,
+   "all_gold_linked": 0.6948228882833788,
+   "same_passages_as_all": 1.0
+  },
+  "all_pv": {
+   "recall": 0.7043333333333333,
+   "all_gold": 0.412,
+   "recall_linked": 0.8412806539509536,
+   "all_gold_linked": 0.6811989100817438,
+   "same_passages_as_all": 0.599
+  }
+ },
+ "answers": {
+  "all": {
+   "n": 1000,
+   "graph_qbranch": 64.3,
+   "graph_qbranch_pv": 63.6,
+   "graph_qbranch_plan": 68.5,
+   "graph_qbranch_plan_noanchor": 70.4,
+   "dense_plan": 70.6
+  },
+  "linked": {
+   "n": 367,
+   "graph_qbranch": 74.7,
+   "graph_qbranch_pv": 74.9,
+   "graph_qbranch_plan": 76.6,
+   "graph_qbranch_plan_noanchor": 76.8,
+   "dense_plan": 75.7
+  },
+  "not_linked": {
+   "n": 633,
+   "graph_qbranch": 58.3,
+   "graph_qbranch_pv": 57.0,
+   "graph_qbranch_plan": 63.8,
+   "graph_qbranch_plan_noanchor": 66.7,
+   "dense_plan": 67.6
+  },
+  "2hop": {
+   "n": 518,
+   "graph_qbranch": 71.8,
+   "graph_qbranch_pv": 72.0,
+   "graph_qbranch_plan": 72.2,
+   "graph_qbranch_plan_noanchor": 75.1,
+   "dense_plan": 76.1
+  },
+  "2hop_linked": {
+   "n": 303,
+   "graph_qbranch": 77.2,
+   "graph_qbranch_pv": 77.6,
+   "graph_qbranch_plan": 77.9,
+   "graph_qbranch_plan_noanchor": 78.2,
+   "dense_plan": 77.2
+  },
+  "3hop": {
+   "n": 316,
+   "graph_qbranch": 62.7,
+   "graph_qbranch_pv": 60.1,
+   "graph_qbranch_plan": 70.6,
+   "graph_qbranch_plan_noanchor": 71.8,
+   "dense_plan": 74.1
+  },
+  "3hop_linked": {
+   "n": 42,
+   "graph_qbranch": 71.4,
+   "graph_qbranch_pv": 71.4,
+   "graph_qbranch_plan": 81.0,
+   "graph_qbranch_plan_noanchor": 78.6,
+   "dense_plan": 81.0
+  },
+  "4hop": {
+   "n": 166,
+   "graph_qbranch": 44.0,
+   "graph_qbranch_pv": 44.0,
+   "graph_qbranch_plan": 53.0,
+   "graph_qbranch_plan_noanchor": 53.0,
+   "dense_plan": 47.0
+  },
+  "4hop_linked": {
+   "n": 22,
+   "graph_qbranch": 45.5,
+   "graph_qbranch_pv": 45.5,
+   "graph_qbranch_plan": 50.0,
+   "graph_qbranch_plan_noanchor": 54.5,
+   "dense_plan": 45.5
+  }
+ },
+ "top15_paths_with_gold_pair": [
+  242,
+  367
+ ]
+}

@@ -1,0 +1,13 @@
+closed_book {"n": 800.0, "em": 0.35, "f1": 0.495, "judge": 0.517, "recall@5": 0.0, "reader_prompt_tokens": 66.075, "passages": 0.0, "reader_calls": 1.0}
+dense {"n": 800.0, "em": 0.616, "f1": 0.755, "judge": 0.825, "recall@5": 0.809, "reader_prompt_tokens": 898.629, "passages": 5.0, "reader_calls": 1.0}
+dense_k10 {"n": 800.0, "em": 0.611, "f1": 0.756, "judge": 0.83, "recall@5": 0.849, "reader_prompt_tokens": 1667.922, "passages": 10.0, "reader_calls": 1.0}
+graph_openie {"facts": 49022, "entities": 34628, "relations": 1355, "open_slots": 4, "agenda": 0, "agenda_open": 0}
+graph_openie {"n": 800.0, "em": 0.706, "f1": 0.817, "judge": 0.885, "recall@5": 0.925, "reader_prompt_tokens": 1346.287, "passages": 4.716, "reader_calls": 1.0}
+graph_qbranch_noq {"facts": 43035, "entities": 32350, "relations": 1444, "open_slots": 18034, "agenda": 52799, "agenda_open": 17978}
+graph_qbranch_noq {"n": 800.0, "em": 0.729, "f1": 0.829, "judge": 0.907, "recall@5": 0.914, "reader_prompt_tokens": 1367.235, "passages": 4.784, "reader_calls": 1.0}
+graph_qbranch {"facts": 43035, "entities": 32350, "relations": 1444, "open_slots": 18034, "agenda": 52799, "agenda_open": 17978}
+graph_qbranch {"n": 800.0, "em": 0.74, "f1": 0.845, "judge": 0.938, "recall@5": 0.969, "reader_prompt_tokens": 1368.17, "passages": 4.781, "reader_calls": 1.0}
+graph_qbranch_pv {"facts": 43035, "entities": 32350, "relations": 1444, "open_slots": 18034, "agenda": 52799, "agenda_open": 17978}
+graph_qbranch_pv {"n": 800.0, "em": 0.75, "f1": 0.856, "judge": 0.946, "recall@5": 0.979, "reader_prompt_tokens": 1372.047, "passages": 4.775, "reader_calls": 1.0}
+graph_qbranch_hist {"facts": 42010, "entities": 31914, "relations": 1594, "open_slots": 18185, "agenda": 52680, "agenda_open": 18135}
+graph_qbranch_hist {"n": 800.0, "em": 0.705, "f1": 0.829, "judge": 0.932, "recall@5": 0.965, "reader_prompt_tokens": 1377.649, "passages": 4.789, "reader_calls": 1.0}

@@ -1,0 +1,545 @@
+{
+ "benchmark_acc": {
+  "closed_book": 68.1,
+  "dense": 86.2,
+  "dense_k10": 87.4,
+  "graph_openie": 87.1,
+  "graph_qbranch_noq": 87.0,
+  "graph_qbranch": 89.7,
+  "graph_qbranch_hist": 89.6,
+  "dense_plan": 90.2,
+  "graph_qbranch_plan": 88.9,
+  "graph_qbranch_pv": 89.7
+ },
+ "selftest_acc": {
+  "agenda+random": {
+   "closed_book": 51.5,
+   "dense": 82.0,
+   "dense_k10": 82.3,
+   "graph_openie": 87.7,
+   "graph_qbranch_noq": 91.3,
+   "graph_qbranch": 94.2,
+   "graph_qbranch_hist": 93.7,
+   "dense_plan": 92.2,
+   "graph_qbranch_plan": 94.3,
+   "graph_qbranch_pv": 95.3
+  },
+  "agenda": {
+   "closed_book": 52.2,
+   "dense": 81.0,
+   "dense_k10": 80.5,
+   "graph_openie": 87.5,
+   "graph_qbranch_noq": 91.2,
+   "graph_qbranch": 95.0,
+   "graph_qbranch_hist": 94.5,
+   "dense_plan": 93.8,
+   "graph_qbranch_plan": 95.5,
+   "graph_qbranch_pv": 95.8
+  },
+  "random": {
+   "closed_book": 50.0,
+   "dense": 84.0,
+   "dense_k10": 86.0,
+   "graph_openie": 88.0,
+   "graph_qbranch_noq": 91.5,
+   "graph_qbranch": 92.5,
+   "graph_qbranch_hist": 92.0,
+   "dense_plan": 89.0,
+   "graph_qbranch_plan": 92.0,
+   "graph_qbranch_pv": 94.5
+  },
+  "other": {
+   "closed_book": 52.5,
+   "dense": 84.0,
+   "dense_k10": 85.0,
+   "graph_openie": 91.0,
+   "graph_qbranch_noq": 89.0,
+   "graph_qbranch": 92.5,
+   "graph_qbranch_hist": 92.0,
+   "dense_plan": 90.5,
+   "graph_qbranch_plan": 92.5,
+   "graph_qbranch_pv": 92.5
+  }
+ },
+ "selftest_recall": {
+  "agenda+random": {
+   "closed_book": 0.0,
+   "dense": 81.0,
+   "dense_k10": 84.8,
+   "graph_openie": 92.7,
+   "graph_qbranch_noq": 92.4,
+   "graph_qbranch": 98.3,
+   "graph_qbranch_hist": 97.9,
+   "dense_plan": 98.7,
+   "graph_qbranch_plan": 99.8,
+   "graph_qbranch_pv": 99.3
+  },
+  "agenda": {
+   "closed_book": 0.0,
+   "dense": 78.1,
+   "dense_k10": 81.6,
+   "graph_openie": 92.1,
+   "graph_qbranch_noq": 91.5,
+   "graph_qbranch": 98.8,
+   "graph_qbranch_hist": 98.8,
+   "dense_plan": 99.2,
+   "graph_qbranch_plan": 99.8,
+   "graph_qbranch_pv": 99.8
+  },
+  "random": {
+   "closed_book": 0.0,
+   "dense": 86.8,
+   "dense_k10": 91.0,
+   "graph_openie": 93.8,
+   "graph_qbranch_noq": 94.2,
+   "graph_qbranch": 97.5,
+   "graph_qbranch_hist": 96.2,
+   "dense_plan": 97.5,
+   "graph_qbranch_plan": 99.8,
+   "graph_qbranch_pv": 98.5
+  },
+  "other": {
+   "closed_book": 0.0,
+   "dense": 80.5,
+   "dense_k10": 85.5,
+   "graph_openie": 92.0,
+   "graph_qbranch_noq": 88.2,
+   "graph_qbranch": 92.8,
+   "graph_qbranch_hist": 92.2,
+   "dense_plan": 98.5,
+   "graph_qbranch_plan": 96.5,
+   "graph_qbranch_pv": 93.5
+  }
+ },
+ "T2": {
+  "agenda+random": {
+   "n": 600,
+   "spearman": 0.78,
+   "interval": [
+    0.61,
+    0.92
+   ],
+   "spearman_no_closed_book": 0.7
+  },
+  "agenda": {
+   "n": 400,
+   "spearman": 0.75,
+   "interval": [
+    0.62,
+    0.92
+   ],
+   "spearman_no_closed_book": 0.65
+  },
+  "random": {
+   "n": 200,
+   "spearman": 0.74,
+   "interval": [
+    0.43,
+    0.88
+   ],
+   "spearman_no_closed_book": 0.64
+  },
+  "other": {
+   "n": 200,
+   "spearman": 0.73,
+   "interval": [
+    0.36,
+    0.91
+   ],
+   "spearman_no_closed_book": 0.63
+  }
+ },
+ "T3": {
+  "benchmark": {
+   "graph_qbranch vs graph_qbranch_noq": [
+    "adopt",
+    [
+     2.7,
+     1.2,
+     4.2
+    ]
+   ],
+   "graph_qbranch vs graph_openie": [
+    "adopt",
+    [
+     2.6,
+     1.0,
+     4.4
+    ]
+   ],
+   "graph_qbranch vs dense": [
+    "adopt",
+    [
+     3.5,
+     1.6,
+     5.4
+    ]
+   ],
+   "dense_k10 vs dense": [
+    "keep",
+    [
+     1.2,
+     -0.2,
+     2.5
+    ]
+   ],
+   "graph_qbranch_plan vs graph_qbranch": [
+    "keep",
+    [
+     -0.8,
+     -2.3,
+     0.7
+    ]
+   ],
+   "graph_qbranch_plan vs dense_plan": [
+    "keep",
+    [
+     -1.3,
+     -2.6,
+     0.0
+    ]
+   ],
+   "graph_qbranch_hist vs graph_qbranch": [
+    "keep",
+    [
+     -0.1,
+     -1.3,
+     1.2
+    ]
+   ],
+   "graph_qbranch_pv vs graph_qbranch": [
+    "keep",
+    [
+     0.0,
+     -0.9,
+     1.0
+    ]
+   ]
+  },
+  "agenda+random": {
+   "decisions": {
+    "graph_qbranch vs graph_qbranch_noq": [
+     "adopt",
+     [
+      2.8,
+      1.0,
+      4.7
+     ]
+    ],
+    "graph_qbranch vs graph_openie": [
+     "adopt",
+     [
+      6.5,
+      4.2,
+      9.0
+     ]
+    ],
+    "graph_qbranch vs dense": [
+     "adopt",
+     [
+      12.2,
+      9.0,
+      15.3
+     ]
+    ],
+    "dense_k10 vs dense": [
+     "keep",
+     [
+      0.3,
+      -1.5,
+      2.2
+     ]
+    ],
+    "graph_qbranch_plan vs graph_qbranch": [
+     "keep",
+     [
+      0.2,
+      -1.8,
+      2.2
+     ]
+    ],
+    "graph_qbranch_plan vs dense_plan": [
+     "adopt",
+     [
+      2.2,
+      0.7,
+      3.8
+     ]
+    ],
+    "graph_qbranch_hist vs graph_qbranch": [
+     "keep",
+     [
+      -0.5,
+      -2.2,
+      1.3
+     ]
+    ],
+    "graph_qbranch_pv vs graph_qbranch": [
+     "keep",
+     [
+      1.2,
+      -0.3,
+      2.8
+     ]
+    ]
+   },
+   "agree": 7,
+   "opposite": 0,
+   "of": 8
+  },
+  "agenda": {
+   "decisions": {
+    "graph_qbranch vs graph_qbranch_noq": [
+     "adopt",
+     [
+      3.8,
+      1.2,
+      6.5
+     ]
+    ],
+    "graph_qbranch vs graph_openie": [
+     "adopt",
+     [
+      7.5,
+      4.5,
+      10.8
+     ]
+    ],
+    "graph_qbranch vs dense": [
+     "adopt",
+     [
+      14.0,
+      10.0,
+      18.0
+     ]
+    ],
+    "dense_k10 vs dense": [
+     "keep",
+     [
+      -0.5,
+      -3.0,
+      1.8
+     ]
+    ],
+    "graph_qbranch_plan vs graph_qbranch": [
+     "keep",
+     [
+      0.5,
+      -2.0,
+      2.8
+     ]
+    ],
+    "graph_qbranch_plan vs dense_plan": [
+     "keep",
+     [
+      1.8,
+      -0.2,
+      3.8
+     ]
+    ],
+    "graph_qbranch_hist vs graph_qbranch": [
+     "keep",
+     [
+      -0.5,
+      -2.5,
+      1.5
+     ]
+    ],
+    "graph_qbranch_pv vs graph_qbranch": [
+     "keep",
+     [
+      0.8,
+      -1.2,
+      2.8
+     ]
+    ]
+   },
+   "agree": 8,
+   "opposite": 0,
+   "of": 8
+  },
+  "random": {
+   "decisions": {
+    "graph_qbranch vs graph_qbranch_noq": [
+     "keep",
+     [
+      1.0,
+      -1.5,
+      3.5
+     ]
+    ],
+    "graph_qbranch vs graph_openie": [
+     "adopt",
+     [
+      4.5,
+      1.0,
+      8.5
+     ]
+    ],
+    "graph_qbranch vs dense": [
+     "adopt",
+     [
+      8.5,
+      3.5,
+      13.5
+     ]
+    ],
+    "dense_k10 vs dense": [
+     "keep",
+     [
+      2.0,
+      -1.0,
+      5.5
+     ]
+    ],
+    "graph_qbranch_plan vs graph_qbranch": [
+     "keep",
+     [
+      -0.5,
+      -4.0,
+      3.0
+     ]
+    ],
+    "graph_qbranch_plan vs dense_plan": [
+     "adopt",
+     [
+      3.0,
+      0.5,
+      6.0
+     ]
+    ],
+    "graph_qbranch_hist vs graph_qbranch": [
+     "keep",
+     [
+      -0.5,
+      -3.5,
+      2.5
+     ]
+    ],
+    "graph_qbranch_pv vs graph_qbranch": [
+     "keep",
+     [
+      2.0,
+      -0.5,
+      4.5
+     ]
+    ]
+   },
+   "agree": 6,
+   "opposite": 0,
+   "of": 8
+  },
+  "other": {
+   "decisions": {
+    "graph_qbranch vs graph_qbranch_noq": [
+     "keep",
+     [
+      3.5,
+      0.0,
+      7.0
+     ]
+    ],
+    "graph_qbranch vs graph_openie": [
+     "keep",
+     [
+      1.5,
+      -3.5,
+      6.5
+     ]
+    ],
+    "graph_qbranch vs dense": [
+     "adopt",
+     [
+      8.5,
+      3.5,
+      14.0
+     ]
+    ],
+    "dense_k10 vs dense": [
+     "keep",
+     [
+      1.0,
+      -2.5,
+      4.5
+     ]
+    ],
+    "graph_qbranch_plan vs graph_qbranch": [
+     "keep",
+     [
+      0.0,
+      -3.5,
+      3.5
+     ]
+    ],
+    "graph_qbranch_plan vs dense_plan": [
+     "keep",
+     [
+      2.0,
+      -0.5,
+      5.0
+     ]
+    ],
+    "graph_qbranch_hist vs graph_qbranch": [
+     "keep",
+     [
+      -0.5,
+      -3.5,
+      2.5
+     ]
+    ],
+    "graph_qbranch_pv vs graph_qbranch": [
+     "keep",
+     [
+      0.0,
+      -2.0,
+      2.0
+     ]
+    ]
+   },
+   "agree": 6,
+   "opposite": 0,
+   "of": 8
+  }
+ },
+ "T5": {
+  "structures": [
+   "graph_qbranch",
+   "dense_k10",
+   "dense_plan",
+   "graph_qbranch_plan"
+  ],
+  "benchmark_acc": [
+   89.7,
+   87.4,
+   90.2,
+   88.9
+  ],
+  "selftest_acc": [
+   94.2,
+   82.3,
+   92.2,
+   94.3
+  ],
+  "mix": [
+   0.354,
+   0.162,
+   0.127,
+   0.357
+  ],
+  "routed_acc": 89.0,
+  "routed_minus_best_single": [
+   -1.2,
+   -2.6,
+   0.2
+  ],
+  "random_same_mix_acc": 89.1,
+  "oracle_acc": 94.1,
+  "routed_reader_calls": 2.74,
+  "best_single_reader_calls": 4.6,
+  "router_with_benchmark_labels_minus_best_single_on_held_out_half": [
+   1.0,
+   -0.4,
+   2.4
+  ]
+ }
+}

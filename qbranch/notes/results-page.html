@@ -1,4 +1,5 @@
 <title>QBranch Full-Run Results</title>
+<meta name="claude:search" content="A results page for a research project on a question-driven knowledge graph that is tested as a symbolic world model of a text corpus. It gives the tests, the result tables, interval charts and a status list. The newest part covers a path view and a label-free self-test for the choice of retrieval structures.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -105,11 +106,23 @@ dl.terms dd { min-width: 0; }
 
 <div class="wrap">
 <header>
-  <div class="eyebrow">QBranch · results up to 10 December 2026</div>
+  <div class="eyebrow">QBranch · results up to 20 December 2026</div>
   <h1>QBranch Full-Run Results</h1>
-  <p class="lede">QBranch reads documents and writes down two things: the facts that each document gives, and the questions that it leaves open. The main idea of the project was that these open questions predict what later documents say. This page explains the idea, the tests, and what changed in the last week. The short version: the prediction is real for the <em>type</em> of an entity, and the document itself adds about one point. When the system also sees its earlier open questions, later documents fill more of them, because the questions steer what the system stores. The new runs show that this gain comes from the open questions and not from the known facts. A larger build model predicts better with no history, but most of every gap is in answers that the build model already knows with no passage. So the next step is a stream from after the training cutoff of the model.</p>
-  <p class="meta">Build model <code>deepseek/deepseek-v4.1-flash</code> · reader <code>openai/gpt-6-luna</code> · judge and checker <code>anthropic/claude-haiku-5.5</code> · all intervals are 95% bootstrap intervals · details in <code>qbranch/notes/2026-12-10-isolation-and-size-results.md</code>, <code>qbranch/notes/2026-11-24-history-context-results.md</code> and <code>qbranch/notes/2026-11-19-confirmatory-results.md</code></p>
+  <p class="lede">QBranch reads documents and writes down two things: the facts that each document gives, and the questions that it leaves open. The main idea of the project was that these open questions predict what later documents say. This page explains the idea, the tests, and what changed in the last week. The short version: the prediction is real for the <em>type</em> of an entity, and the document itself adds about one point. When the system also sees its earlier open questions, later documents fill more of them, because the questions steer what the system stores. The new runs show that this gain comes from the open questions and not from the known facts. A larger build model predicts better with no history, but most of every gap is in answers that the build model already knows with no passage. So the next step is a stream from after the training cutoff of the model. New on 20 December: a first test of views. A path view over the graph does not help question answering. A self-test that the system writes from its own graph agrees with the benchmark on 2Wiki and not on MuSiQue, because it prefers the build that its questions come from. The paper draft for ICWM is written; it calls the system OQAG.</p>
+  <p class="meta">Build model <code>deepseek/deepseek-v4.1-flash</code> · reader <code>openai/gpt-6-luna</code> · judge and checker <code>anthropic/claude-haiku-5.5</code> · all intervals are 95% bootstrap intervals · details in <code>qbranch/notes/2026-12-20-views-and-planner-results.md</code>, <code>qbranch/notes/2026-12-10-isolation-and-size-results.md</code>, <code>qbranch/notes/2026-11-24-history-context-results.md</code> and <code>qbranch/notes/2026-11-19-confirmatory-results.md</code></p>
 </header>
+
+<section>
+  <h2>New on 20 December: the paper draft, and a first test of views</h2>
+  <div class="findings">
+    <div class="finding"><span class="chip good">DONE</span><p><span class="claim">Paper draft for ICWM.</span>Nine pages, with an appendix and the checklist. The deadline is now 8 January 2027. After the review of Prof. Roy, the paper calls the system OQAG (Open-Question Agenda Graph), and the title is "Do Open-Question Agendas Predict Unseen Facts? Controls, Steering, and Recall in Symbolic World Models". The paper says "corpus" and "unseen facts", not "stream" and "next document".</p></div>
+    <div class="finding"><span class="chip bad">NO GAIN</span><p><span class="claim">A path view over the graph (C3, test T1).</span>The view stores each two-fact path across passages as one item. On MuSiQue it gives −0.7 points [−2.2, +0.8] against the unified graph, and 0.0 [−0.9, +1.0] on 2Wiki. A check before the run gave a ceiling of 4.9 points. Section 17.</p></div>
+    <div class="finding"><span class="chip warn">1 OF 2 CORPORA</span><p><span class="claim">Can the system choose its structure with its own questions (tests T2 and T3)?</span>The system wrote a self-test from its own graph. On 2Wiki the self-test ranks ten structures like the benchmark (correlation 0.78) and 7 of 8 decisions agree. On MuSiQue the correlation is 0.14 and 2 of 8 decisions agree. The pass mark was for the two corpora together, so the planned test fails. Section 17.</p></div>
+    <div class="finding"><span class="chip bad">READING</span><p><span class="claim">The self-test prefers the build that its questions come from.</span>Questions from the QBranch graph put that graph 9.8 points above a plain-triple graph. Questions from the plain-triple graph reverse the order (−7.0). The benchmark says +3.6. This has the same form as steering: the system agrees with questions that it made.</p></div>
+    <div class="finding"><span class="chip bad">NO GAIN</span><p><span class="claim">A router that learns on the self-test.</span>It selects one of four structures for each benchmark question. MuSiQue: 66.4%, the same as a random choice with the same mix (66.5%), and below the best structure (70.6%).</p></div>
+    <div class="finding"><span class="chip off">NOT BUILT</span><p><span class="claim">The planner agent of the figure.</span>The tests above cover the selection rule that the planner needs. The agent itself is not built.</p></div>
+  </div>
+</section>
 
 <section>
   <h2>Status of the next steps from the meeting of 27 November</h2>
@@ -129,7 +142,7 @@ dl.terms dd { min-width: 0; }
     <div class="finding"><span class="chip bad">NOT SHOWN</span><p><span class="claim">The oracle on top of history.</span>Dataset question-answer pairs in the history prompt add +1.3 [−1.5, +4.1] on news. The interval includes zero. Section 8.</p></div>
     <div class="finding"><span class="chip bad">NO GAIN</span><p><span class="claim">Question answering with the history graph (news).</span>Judge accuracy is 72.0% against 74.0% for zero knowledge. News is a weak test, because the reader gets 86.7% without evidence. Section 9.</p></div>
     <div class="finding"><span class="chip acc">CHANGED</span><p><span class="claim">A checker rule removes answers that only repeat the name.</span>With the rule, the zero-knowledge gap on three streams is +1.3 [+0.4, +2.3]. It was +0.9 [+0.0, +1.9]. Section 7.</p></div>
-    <div class="finding"><span class="chip warn">DATE</span><p><span class="claim">The ICWM paper is due on 22 December.</span>ICWM accepts papers only when world modeling is the central contribution. The total API cost is now about USD 141.</p></div>
+    <div class="finding"><span class="chip warn">DATE</span><p><span class="claim">The ICWM paper is due on 8 January 2027.</span>The date was 22 December; ICWM moved it (checked on 11 December). ICWM accepts papers only when world modeling is the central contribution. The total API cost is now about USD 150.</p></div>
   </div>
 </section>
 
@@ -895,7 +908,7 @@ dl.terms dd { min-width: 0; }
     <div class="finding"><span class="chip bad">NOT REPLICATED</span><p><span class="claim">Path planning on the graph.</span>On a 100-question slice, the graph plan was +11 over the dense plan. On 1,000 questions, it is −2.1 [−4.5, +0.3]. It leads only on 4-hop questions (+6).</p></div>
     <div class="finding"><span class="chip bad">NO GAIN</span><p><span class="claim">The anchor step and its fix.</span>The plan without anchors is the best graph plan (0.704). We drop the anchor step.</p></div>
     <div class="finding"><span class="chip bad">NO GAIN</span><p><span class="claim">The open-event prompt (news).</span>Event slots go from 2% to 21% of the slots, but they do not bind more often than the strict control (19.4% against 18.3%).</p></div>
-    <div class="finding"><span class="chip off">NOT STARTED</span><p><span class="claim">C3: the system keeps or splits views of its memory.</span>It needs a definition of a view from Prof. Roy.</p></div>
+    <div class="finding"><span class="chip bad">TESTED, FAILS</span><p><span class="claim">C3: the system keeps or splits views of its memory.</span>One view and the selection rule are tested (20 December). The view gives no gain, and the rule passes on 2Wiki only. Section 17.</p></div>
   </div>
 </section>
 
@@ -916,6 +929,8 @@ dl.terms dd { min-width: 0; }
       <tr><td class="w">The steered graph helps a task.</td><td class="w">Question answering: +1.1 [−0.9, +3.1] (MuSiQue), −0.1 (2Wiki), −2.0 (news).</td><td><span class="chip bad">NOT SHOWN</span></td></tr>
       <tr><td class="w">The streams are new to the build model.</td><td class="w">The model knows 66% to 74% of the answers with no passage. The gap in not-known answers is near zero.</td><td><span class="chip bad">NO</span></td></tr>
       <tr><td class="w">The question index helps question answering.</td><td class="w">+3.6 and +2.6 over plain triples.</td><td><span class="chip good">HOLDS, NOT NEW</span></td></tr>
+      <tr><td class="w">A view over graph paths helps question answering.</td><td class="w">−0.7 [−2.2, +0.8] on MuSiQue, 0.0 on 2Wiki. The ceiling on MuSiQue was 4.9 points.</td><td><span class="chip bad">NOT SHOWN</span></td></tr>
+      <tr><td class="w">The system can choose its structure with its own questions, with no labels.</td><td class="w">Correlation with the benchmark: 0.78 on 2Wiki, 0.14 on MuSiQue. The self-test prefers its own build on the two corpora.</td><td><span class="chip warn">2WIKI ONLY</span></td></tr>
       <tr><td class="w">The checker decisions are correct.</td><td class="w">Stable (99.5%). A rule now removes name-only answers. No hand check yet.</td><td><span class="chip off">NOT MEASURED</span></td></tr>
     </tbody>
   </table></div>
@@ -925,12 +940,74 @@ dl.terms dd { min-width: 0; }
     <li><strong>Do we run the larger model on 2Wiki and MuSiQue?</strong> The +6.0 is one stream and one build. Two more zero-knowledge builds cost about USD 35.</li>
     <li><strong>Do we build the stream of news after the training cutoff?</strong> Section 13, option 1. It answers the out-of-distribution question, and it takes one to two days.</li>
     <li><strong>Do we run the prompt for novel questions?</strong> Prof. Roy proposed a prompt that tells the model to avoid typical questions. It is not run yet. One build on news costs about USD 4.</li>
-    <li><strong>Which venue and date?</strong> ICWM: paper due 22 December, 9 pages, world modeling must be the central contribution. The ICAPS abstract date (7 December) is past.</li>
+    <li><strong>Which venue and date?</strong> ICWM: paper due 8 January 2027, 9 pages, world modeling must be the central contribution. The draft is written and has no free page.</li>
     <li><strong>Who does the hand checks?</strong> The 50 checker decisions (about one hour), and a sample of steered facts against their source passages. Every C2 number depends on the first, and the steering claim depends on the second.</li>
     <li><strong>Is a different kind of open slot the right next step?</strong> Typical background questions (birthplace, founder, team) are easy to guess from the type. Questions about open events (a verdict, a signing) are not, but the event prompt did not show a gain either.</li>
     <li><strong>Do we use the open slots at answer time?</strong> Then goal 2 can show in question answering accuracy.</li>
+    <li><strong>Name and title, now that one view is tested?</strong> The paper says OQAG because it had no branching. Section 6.6 of the paper now tests one view and the selection rule, with a negative result. Does the name stay?</li>
+    <li><strong>Do we test one more self-test?</strong> Open questions that a later passage filled: the question comes from one passage and the answer from another, so the item is not a path of the graph. It costs about USD 5 and half a day. It is not run.</li>
   </ol>
   <p class="caption">Limits: one build per configuration; one checker model decides C2, the fit of the control and goal 2; the strict control is itself a typical prediction for the type, so the test asks if the passage adds information, not if the system predicts better than chance; the news and 2Wiki builds have no unseen open slots with later facts left, so a new C2 test needs a new build or a new stream.</p>
+</section>
+
+<section>
+  <div class="step">Section 17 · runs of 20 December</div>
+  <h2>Views, and the choice of a structure with no labels (C3)</h2>
+  <p>The design of the project says that the system keeps a special view of its graph only when the view helps on the system's own questions. Then no task label is necessary. I tested the two parts of this idea: one view, and the selection rule. The rules are in a file that I wrote before the paid runs (<code>qbranch/notes/2026-12-20-views-and-planner-plan.md</code>).</p>
+  <h3>The gate, from answer files that we had</h3>
+  <ul class="plain">
+    <li><strong>Only MuSiQue has room.</strong> The graph gets 64.3% and the gold passages get 82.5%. Of 357 wrong answers, 281 have a missing gold passage. On 2Wiki, the graph gets 89.7% and the gold passages 91.9%.</li>
+    <li><strong>A view over graph paths has a low ceiling.</strong> The graph links all gold passages of a question for 367 of 1,000 MuSiQue questions, and it is right for 74.7% of them. The view can add 4.9 points at most.</li>
+    <li><strong>About 4 points of a "best structure for each question" number are noise.</strong> Two runs of almost the same system get 70.6% and 70.5%, but one of the two is right for 74.8%.</li>
+  </ul>
+  <h3>The three planned tests</h3>
+  <div class="box"><table>
+    <thead><tr><th>Test</th><th class="n">MuSiQue</th><th class="n">2Wiki</th><th>Pass mark</th><th>Result</th></tr></thead>
+    <tbody>
+      <tr><td class="w">T1 · path view minus unified graph (points)</td><td class="n">−0.7 [−2.2, +0.8]</td><td class="n">0.0 [−0.9, +1.0]</td><td class="w">above 0 on MuSiQue</td><td><span class="chip bad">FAILS</span></td></tr>
+      <tr><td class="w">T2 · rank correlation between self-test and benchmark, ten structures</td><td class="n">0.14 [−0.10, +0.37]</td><td class="n">0.78 [0.61, 0.92]</td><td class="w">0.7 on the two corpora</td><td><span class="chip warn">2WIKI ONLY</span></td></tr>
+      <tr><td class="w">T3 · decisions that agree with the benchmark (opposite decisions)</td><td class="n">2 of 8 (1)</td><td class="n">7 of 8 (0)</td><td class="w">12 of 16, none opposite</td><td><span class="chip warn">2WIKI ONLY</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="caption">The self-test: the system takes a path of two facts from two passages, the build model writes a two-hop question that does not name the bridge entity, and the question stays only when the reader with the two source passages gives the answer. 600 questions from the QBranch graph and 200 from a plain-triple graph for each corpus. A decision compares a candidate with an incumbent: adopt when the paired 95% interval is above zero, reject when it is below zero, else keep.</p>
+  <h3>The self-test prefers its own build</h3>
+  <div class="box"><table>
+    <thead><tr><th>Structure</th><th class="n">MuSiQue<br>benchmark</th><th class="n">Self-test,<br>own graph</th><th class="n">Self-test,<br>other graph</th><th class="n">Self-test,<br>no graph</th><th class="n">2Wiki<br>benchmark</th><th class="n">Self-test,<br>own graph</th><th class="n">Self-test,<br>other graph</th></tr></thead>
+    <tbody>
+      <tr><td>No evidence</td><td class="n">39.3</td><td class="n">54.2</td><td class="n">55.0</td><td class="n">70.9</td><td class="n">68.1</td><td class="n">51.5</td><td class="n">52.5</td></tr>
+      <tr><td>Dense, 5 passages</td><td class="n">63.2</td><td class="n">84.7</td><td class="n">83.5</td><td class="n">97.6</td><td class="n">86.2</td><td class="n">82.0</td><td class="n">84.0</td></tr>
+      <tr><td>Dense, 10 passages</td><td class="n">67.9</td><td class="n">86.3</td><td class="n">85.0</td><td class="n">98.6</td><td class="n">87.4</td><td class="n">82.3</td><td class="n">85.0</td></tr>
+      <tr><td>Plain-triple graph</td><td class="n">60.7</td><td class="n">85.0</td><td class="n">92.5</td><td class="n">96.2</td><td class="n">87.1</td><td class="n">87.7</td><td class="n">91.0</td></tr>
+      <tr><td>QBranch graph, no question index</td><td class="n">61.4</td><td class="n">94.0</td><td class="n">84.0</td><td class="n">97.3</td><td class="n">87.0</td><td class="n">91.3</td><td class="n">89.0</td></tr>
+      <tr class="hl"><td>QBranch graph, question index</td><td class="n">64.3</td><td class="n">94.8</td><td class="n">85.5</td><td class="n">97.8</td><td class="n">89.7</td><td class="n">94.2</td><td class="n">92.5</td></tr>
+      <tr><td>History graph</td><td class="n">65.4</td><td class="n">89.0</td><td class="n">89.0</td><td class="n">98.1</td><td class="n">89.6</td><td class="n">93.7</td><td class="n">92.0</td></tr>
+      <tr><td>Dense with path plan</td><td class="n">70.6</td><td class="n">84.2</td><td class="n">83.5</td><td class="n">95.9</td><td class="n">90.2</td><td class="n">92.2</td><td class="n">90.5</td></tr>
+      <tr><td>QBranch graph with path plan</td><td class="n">68.5</td><td class="n">91.7</td><td class="n">87.0</td><td class="n">96.5</td><td class="n">88.9</td><td class="n">94.3</td><td class="n">92.5</td></tr>
+      <tr><td>QBranch graph with path view</td><td class="n">63.6</td><td class="n">96.0</td><td class="n">88.5</td><td class="n">97.8</td><td class="n">89.7</td><td class="n">95.3</td><td class="n">92.5</td></tr>
+    </tbody>
+  </table></div>
+  <p class="caption">Judge accuracy in percent. Benchmark: 1,000 questions. Own graph: 600 self-test questions from the QBranch graph. Other graph: 200 from the plain-triple graph. No graph: 368 questions from passage pairs (MuSiQue only, added after the first results, exploratory).</p>
+  <ul class="plain">
+    <li><strong>On MuSiQue, the self-test and the benchmark disagree on the best structure.</strong> The benchmark puts the path plan on dense retrieval first (70.6%). The self-test puts it last of the retrieval structures (84.2%) and puts the QBranch graph first.</li>
+    <li><strong>The order follows the source of the questions.</strong> QBranch graph minus plain-triple graph: +9.8 [+7.0, +12.7] with own questions, −7.0 [−12.0, −2.5] with questions from the plain-triple graph, +3.6 [+1.1, +6.0] on the benchmark.</li>
+    <li><strong>One decision is opposite.</strong> The benchmark adopts the path plan on the graph (+4.2). The self-test rejects it (−3.2).</li>
+    <li><strong>A self-test with no graph has no bias and no signal.</strong> All retrieval structures get 96% to 99%, and the self-test adopts no candidate.</li>
+    <li><strong>The number of hops is not the cause.</strong> On the 518 two-hop MuSiQue questions only, the correlation is 0.15 (exploratory).</li>
+    <li><strong>2Wiki has the same bias.</strong> The self-test puts the QBranch graph 6.5 points above the plain-triple graph, and the benchmark says 2.6. The agreement on 2Wiki can be there because the bias and the truth have the same direction. This is not separated.</li>
+    <li><strong>Questions from the agenda are not better than random paths.</strong> Correlation 0.30 against 0.10 on MuSiQue, 0.75 against 0.74 on 2Wiki.</li>
+  </ul>
+  <h3>The router</h3>
+  <div class="box"><table>
+    <thead><tr><th>Choice of a structure for each question</th><th class="n">MuSiQue</th><th class="n">2Wiki</th></tr></thead>
+    <tbody>
+      <tr><td>Router that learned on the self-test</td><td class="n">66.4%</td><td class="n">89.0%</td></tr>
+      <tr><td>Random choice with the same mix</td><td class="n">66.5%</td><td class="n">89.1%</td></tr>
+      <tr><td>Best one structure</td><td class="n">70.6%</td><td class="n">90.2%</td></tr>
+      <tr><td>Router minus best one structure</td><td class="n">−4.2 [−6.8, −1.6]</td><td class="n">−1.2 [−2.6, +0.2]</td></tr>
+    </tbody>
+  </table></div>
+  <p class="caption">Four structures: graph, dense with 10 passages, and the two path plans. The router is a ridge regression on the question embedding. Exploratory. The same router with benchmark labels on half of the MuSiQue questions gets +2.4 [−0.2, +5.2] on the other half, so the room for a router is small also with labels.</p>
+  <p class="say"><b>In one sentence</b>A view over graph paths does not help, and a self-test from the system's own graph selects structures on 2Wiki only, because it prefers the build that it comes from.</p>
 </section>
 
 <section>
@@ -944,7 +1021,8 @@ dl.terms dd { min-width: 0; }
       <tr><td>History and oracle builds on news, 24 November (two builds and the checks)</td><td class="n">about 12.5</td></tr>
       <tr><td>History builds on 2Wiki and MuSiQue, question answering on news, 25 November</td><td class="n">about 16</td></tr>
       <tr><td>Isolation, model size, 2Wiki arms and question answering, 10 December (nine builds and the checks)</td><td class="n">about 51</td></tr>
-      <tr class="hl"><td>Project total</td><td class="n">about 141</td></tr>
+      <tr><td>Path view, self-tests and the router, 20 December (no new build)</td><td class="n">about 9</td></tr>
+      <tr class="hl"><td>Project total</td><td class="n">about 150</td></tr>
     </tbody>
   </table></div>
 </section>

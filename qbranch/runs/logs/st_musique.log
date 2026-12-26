@@ -1,0 +1,16 @@
+closed_book {"n": 800.0, "em": 0.324, "f1": 0.473, "judge": 0.544, "recall@5": 0.0, "reader_prompt_tokens": 68.679, "passages": 0.0, "reader_calls": 1.0}
+dense {"n": 800.0, "em": 0.549, "f1": 0.719, "judge": 0.844, "recall@5": 0.816, "reader_prompt_tokens": 844.053, "passages": 5.0, "reader_calls": 1.0}
+dense_k10 {"n": 800.0, "em": 0.559, "f1": 0.734, "judge": 0.86, "recall@5": 0.879, "reader_prompt_tokens": 1534.805, "passages": 10.0, "reader_calls": 1.0}
+graph_openie {"facts": 109000, "entities": 77089, "relations": 6779, "open_slots": 9, "agenda": 0, "agenda_open": 0}
+graph_openie {"n": 800.0, "em": 0.624, "f1": 0.767, "judge": 0.869, "recall@5": 0.866, "reader_prompt_tokens": 1291.191, "passages": 4.933, "reader_calls": 1.0}
+graph_qbranch_noq {"facts": 86534, "entities": 70928, "relations": 9905, "open_slots": 34849, "agenda": 104374, "agenda_open": 34634}
+graph_qbranch_noq {"n": 800.0, "em": 0.67, "f1": 0.813, "judge": 0.915, "recall@5": 0.881, "reader_prompt_tokens": 1315.449, "passages": 4.929, "reader_calls": 1.0}
+graph_qbranch {"facts": 86534, "entities": 70928, "relations": 9905, "open_slots": 34849, "agenda": 104374, "agenda_open": 34634}
+graph_qbranch {"n": 800.0, "em": 0.675, "f1": 0.823, "judge": 0.925, "recall@5": 0.911, "reader_prompt_tokens": 1317.334, "passages": 4.93, "reader_calls": 1.0}
+graph_qbranch_pv {"facts": 86534, "entities": 70928, "relations": 9905, "open_slots": 34849, "agenda": 104374, "agenda_open": 34634}
+graph_qbranch_pv {"n": 800.0, "em": 0.695, "f1": 0.837, "judge": 0.941, "recall@5": 0.926, "reader_prompt_tokens": 1318.401, "passages": 4.931, "reader_calls": 1.0}
+graph_qbranch_hist {"facts": 86673, "entities": 70446, "relations": 12876, "open_slots": 35767, "agenda": 106337, "agenda_open": 35565}
+graph_qbranch_hist {"n": 800.0, "em": 0.623, "f1": 0.775, "judge": 0.89, "recall@5": 0.868, "reader_prompt_tokens": 1331.331, "passages": 4.929, "reader_calls": 1.0}
+dense_plan {"n": 800.0, "em": 0.536, "f1": 0.714, "judge": 0.84, "recall@5": 0.91, "reader_prompt_tokens": 3177.005, "passages": 8.371, "reader_calls": 4.024}
+graph_qbranch_plan {"n": 800.0, "em": 0.636, "f1": 0.802, "judge": 0.905, "recall@5": 0.963, "reader_prompt_tokens": 4813.778, "passages": 7.481, "reader_calls": 4.024}
+2.3998

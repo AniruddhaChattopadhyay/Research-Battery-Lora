@@ -1,0 +1,259 @@
+{
+ "relations": 9905,
+ "facts": 86534,
+ "views": [
+  {
+   "facts": 8427,
+   "relations": 83,
+   "top": [
+    "born_on",
+    "known_for",
+    "won_by",
+    "full_name",
+    "died_on",
+    "born_in"
+   ]
+  },
+  {
+   "facts": 18010,
+   "relations": 7175,
+   "top": [
+    "played_for",
+    "played_character",
+    "occurred_on",
+    "aired_on",
+    "sibling_of",
+    "originated_in"
+   ]
+  },
+  {
+   "facts": 5906,
+   "relations": 1497,
+   "top": [
+    "has_genre",
+    "has_nationality",
+    "has_length",
+    "has_population",
+    "has_area",
+    "has_feature"
+   ]
+  },
+  {
+   "facts": 6600,
+   "relations": 22,
+   "top": [
+    "is_a",
+    "also_known_as",
+    "is",
+    "is_season_of",
+    "was_a",
+    "is_about"
+   ]
+  },
+  {
+   "facts": 5336,
+   "relations": 25,
+   "top": [
+    "occupation",
+    "nationality",
+    "population",
+    "borders",
+    "has_occupation",
+    "population_density"
+   ]
+  },
+  {
+   "facts": 1640,
+   "relations": 5,
+   "top": [
+    "starring",
+    "starring_in",
+    "co_stars",
+    "starred_in",
+    "starred"
+   ]
+  },
+  {
+   "facts": 4076,
+   "relations": 34,
+   "top": [
+    "member_of",
+    "has_member",
+    "granted_to_member_of",
+    "member_of_party",
+    "member_of_political_party",
+    "founding_member"
+   ]
+  },
+  {
+   "facts": 8782,
+   "relations": 65,
+   "top": [
+    "part_of",
+    "participated_in",
+    "consisted_of",
+    "used_for",
+    "child_of",
+    "instance_of"
+   ]
+  },
+  {
+   "facts": 9814,
+   "relations": 65,
+   "top": [
+    "located_in",
+    "located_on",
+    "located_in_country",
+    "based_in",
+    "headquartered_in",
+    "located_at"
+   ]
+  },
+  {
+   "facts": 3737,
+   "relations": 89,
+   "top": [
+    "held_position",
+    "defined_as",
+    "led_by",
+    "owned_by",
+    "held_office",
+    "held_by"
+   ]
+  },
+  {
+   "facts": 7314,
+   "relations": 225,
+   "top": [
+    "written_by",
+    "performed_by",
+    "created_by",
+    "produced_by",
+    "directed_by",
+    "portrayed_by"
+   ]
+  },
+  {
+   "facts": 6892,
+   "relations": 620,
+   "top": [
+    "released_in_year",
+    "founded_in_year",
+    "released_on",
+    "released_by",
+    "founded_by",
+    "published_in_year"
+   ]
+  }
+ ],
+ "join_pairs": 309393,
+ "join_pairs_cross_view": 188005,
+ "recall": {
+  "none": {
+   "recall": 0.6866666666666666,
+   "all_gold": 0.383,
+   "recall_linked": 0.7688465031789281,
+   "all_gold_linked": 0.5449591280653951,
+   "same_passages_as_all": 0.262
+  },
+  "view": {
+   "recall": 0.68575,
+   "all_gold": 0.381,
+   "recall_linked": 0.7849682107175296,
+   "all_gold_linked": 0.5776566757493188,
+   "same_passages_as_all": 0.368
+  },
+  "all": {
+   "recall": 0.7096666666666667,
+   "all_gold": 0.419,
+   "recall_linked": 0.8462761126248866,
+   "all_gold_linked": 0.6948228882833788,
+   "same_passages_as_all": 1.0
+  },
+  "all_pv": {
+   "recall": 0.7043333333333333,
+   "all_gold": 0.412,
+   "recall_linked": 0.8412806539509536,
+   "all_gold_linked": 0.6811989100817438,
+   "same_passages_as_all": 0.599
+  }
+ },
+ "answers": {
+  "all": {
+   "n": 1000,
+   "graph_qbranch": 64.3,
+   "graph_qbranch_pv": 63.6,
+   "graph_qbranch_plan": 68.5,
+   "graph_qbranch_plan_noanchor": 70.4,
+   "dense_plan": 70.6
+  },
+  "linked": {
+   "n": 367,
+   "graph_qbranch": 74.7,
+   "graph_qbranch_pv": 74.9,
+   "graph_qbranch_plan": 76.6,
+   "graph_qbranch_plan_noanchor": 76.8,
+   "dense_plan": 75.7
+  },
+  "not_linked": {
+   "n": 633,
+   "graph_qbranch": 58.3,
+   "graph_qbranch_pv": 57.0,
+   "graph_qbranch_plan": 63.8,
+   "graph_qbranch_plan_noanchor": 66.7,
+   "dense_plan": 67.6
+  },
+  "2hop": {
+   "n": 518,
+   "graph_qbranch": 71.8,
+   "graph_qbranch_pv": 72.0,
+   "graph_qbranch_plan": 72.2,
+   "graph_qbranch_plan_noanchor": 75.1,
+   "dense_plan": 76.1
+  },
+  "2hop_linked": {
+   "n": 303,
+   "graph_qbranch": 77.2,
+   "graph_qbranch_pv": 77.6,
+   "graph_qbranch_plan": 77.9,
+   "graph_qbranch_plan_noanchor": 78.2,
+   "dense_plan": 77.2
+  },
+  "3hop": {
+   "n": 316,
+   "graph_qbranch": 62.7,
+   "graph_qbranch_pv": 60.1,
+   "graph_qbranch_plan": 70.6,
+   "graph_qbranch_plan_noanchor": 71.8,
+   "dense_plan": 74.1
+  },
+  "3hop_linked": {
+   "n": 42,
+   "graph_qbranch": 71.4,
+   "graph_qbranch_pv": 71.4,
+   "graph_qbranch_plan": 81.0,
+   "graph_qbranch_plan_noanchor": 78.6,
+   "dense_plan": 81.0
+  },
+  "4hop": {
+   "n": 166,
+   "graph_qbranch": 44.0,
+   "graph_qbranch_pv": 44.0,
+   "graph_qbranch_plan": 53.0,
+   "graph_qbranch_plan_noanchor": 53.0,
+   "dense_plan": 47.0
+  },
+  "4hop_linked": {
+   "n": 22,
+   "graph_qbranch": 45.5,
+   "graph_qbranch_pv": 45.5,
+   "graph_qbranch_plan": 50.0,
+   "graph_qbranch_plan_noanchor": 54.5,
+   "dense_plan": 45.5
+  }
+ },
+ "top15_paths_with_gold_pair": [
+  242,
+  367
+ ]
+}

@@ -1,0 +1,4 @@
+dense_plan {"n": 800.0, "em": 0.647, "f1": 0.802, "judge": 0.917, "recall@5": 0.986, "reader_prompt_tokens": 3272.71, "passages": 7.991, "reader_calls": 4.0}
+graph_qbranch {"facts": 43035, "entities": 32350, "relations": 1444, "open_slots": 18034, "agenda": 52799, "agenda_open": 17978}
+graph_qbranch_plan {"n": 800.0, "em": 0.714, "f1": 0.835, "judge": 0.939, "recall@5": 0.989, "reader_prompt_tokens": 4955.474, "passages": 7.064, "reader_calls": 4.0}
+0.8928

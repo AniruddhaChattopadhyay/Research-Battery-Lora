@@ -1,0 +1,204 @@
+{
+ "relations": 1444,
+ "facts": 43035,
+ "views": [
+  {
+   "facts": 1642,
+   "relations": 17,
+   "top": [
+    "member_of",
+    "part_of",
+    "parent_of",
+    "member_of_parliament_for",
+    "has_original_member",
+    "founding_member_of"
+   ]
+  },
+  {
+   "facts": 5223,
+   "relations": 38,
+   "top": [
+    "born_on",
+    "died_on",
+    "died_in",
+    "died_in_year",
+    "cause_of_death",
+    "married_on"
+   ]
+  },
+  {
+   "facts": 2386,
+   "relations": 34,
+   "top": [
+    "country_of_origin",
+    "born_in",
+    "based_on",
+    "founded",
+    "founded_by",
+    "established"
+   ]
+  },
+  {
+   "facts": 3215,
+   "relations": 43,
+   "top": [
+    "full_name",
+    "also_known_as",
+    "known_for",
+    "birth_name",
+    "named_after",
+    "known_as"
+   ]
+  },
+  {
+   "facts": 2849,
+   "relations": 154,
+   "top": [
+    "release_year",
+    "born_in_year",
+    "released_on",
+    "released_in_year",
+    "founded_in_year",
+    "published_in_year"
+   ]
+  },
+  {
+   "facts": 1702,
+   "relations": 3,
+   "top": [
+    "starring",
+    "co_starring",
+    "starred_in"
+   ]
+  },
+  {
+   "facts": 1630,
+   "relations": 56,
+   "top": [
+    "located_in",
+    "educated_at",
+    "lived_in",
+    "buried_in",
+    "bordered_by",
+    "distance_to"
+   ]
+  },
+  {
+   "facts": 4669,
+   "relations": 5,
+   "top": [
+    "occupation",
+    "has_occupation",
+    "profession",
+    "has_profession",
+    "employed"
+   ]
+  },
+  {
+   "facts": 8921,
+   "relations": 326,
+   "top": [
+    "child_of",
+    "has_nationality",
+    "nationality",
+    "is_a",
+    "genre",
+    "spouse"
+   ]
+  },
+  {
+   "facts": 1119,
+   "relations": 5,
+   "top": [
+    "stars",
+    "starred",
+    "reign_start",
+    "stars_as",
+    "stars_with"
+   ]
+  },
+  {
+   "facts": 5714,
+   "relations": 609,
+   "top": [
+    "directed_by",
+    "directed",
+    "participated_in",
+    "award_received",
+    "collaborated_with",
+    "acted_in"
+   ]
+  },
+  {
+   "facts": 3965,
+   "relations": 154,
+   "top": [
+    "written_by",
+    "held_position",
+    "held_title",
+    "produced_by",
+    "performed_by",
+    "title"
+   ]
+  }
+ ],
+ "join_pairs": 96634,
+ "join_pairs_cross_view": 33853,
+ "recall": {
+  "none": {
+   "recall": 0.78625,
+   "all_gold": 0.559,
+   "recall_linked": 0.8005050505050505,
+   "all_gold_linked": 0.6,
+   "same_passages_as_all": 0.221
+  },
+  "view": {
+   "recall": 0.8485,
+   "all_gold": 0.648,
+   "recall_linked": 0.8792929292929293,
+   "all_gold_linked": 0.7555555555555555,
+   "same_passages_as_all": 0.494
+  },
+  "all": {
+   "recall": 0.9315,
+   "all_gold": 0.805,
+   "recall_linked": 0.9727272727272728,
+   "all_gold_linked": 0.9393939393939394,
+   "same_passages_as_all": 1.0
+  },
+  "all_pv": {
+   "recall": 0.95175,
+   "all_gold": 0.858,
+   "recall_linked": 0.9818181818181818,
+   "all_gold_linked": 0.9595959595959596,
+   "same_passages_as_all": 0.763
+  }
+ },
+ "answers": {
+  "all": {
+   "n": 1000,
+   "graph_qbranch": 89.7,
+   "graph_qbranch_pv": 89.7,
+   "graph_qbranch_plan": 88.9,
+   "dense_plan": 90.2
+  },
+  "linked": {
+   "n": 495,
+   "graph_qbranch": 85.3,
+   "graph_qbranch_pv": 85.7,
+   "graph_qbranch_plan": 84.8,
+   "dense_plan": 85.7
+  },
+  "not_linked": {
+   "n": 505,
+   "graph_qbranch": 94.1,
+   "graph_qbranch_pv": 93.7,
+   "graph_qbranch_plan": 92.9,
+   "dense_plan": 94.7
+  }
+ },
+ "top15_paths_with_gold_pair": [
+  456,
+  495
+ ]
+}

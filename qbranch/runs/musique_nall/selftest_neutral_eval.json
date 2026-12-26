@@ -1,0 +1,181 @@
+{
+ "n": 368,
+ "benchmark_acc": {
+  "closed_book": 39.3,
+  "dense": 63.2,
+  "dense_k10": 67.9,
+  "graph_openie": 60.7,
+  "graph_qbranch_noq": 61.4,
+  "graph_qbranch": 64.3,
+  "graph_qbranch_hist": 65.4,
+  "dense_plan": 70.6,
+  "graph_qbranch_plan": 68.5,
+  "graph_qbranch_pv": 63.6
+ },
+ "selftest_acc": {
+  "closed_book": 70.9,
+  "dense": 97.6,
+  "dense_k10": 98.6,
+  "graph_openie": 96.2,
+  "graph_qbranch_noq": 97.3,
+  "graph_qbranch": 97.8,
+  "graph_qbranch_hist": 98.1,
+  "dense_plan": 95.9,
+  "graph_qbranch_plan": 96.5,
+  "graph_qbranch_pv": 97.8
+ },
+ "spearman": 0.3,
+ "interval": [
+  -0.06,
+  0.66
+ ],
+ "spearman_no_closed_book": 0.04,
+ "decisions": {
+  "graph_qbranch vs graph_qbranch_noq": {
+   "benchmark": [
+    "adopt",
+    [
+     2.9,
+     0.8,
+     5.1
+    ]
+   ],
+   "selftest": [
+    "keep",
+    [
+     0.5,
+     -1.1,
+     2.2
+    ]
+   ]
+  },
+  "graph_qbranch vs graph_openie": {
+   "benchmark": [
+    "adopt",
+    [
+     3.6,
+     1.1,
+     6.0
+    ]
+   ],
+   "selftest": [
+    "keep",
+    [
+     1.6,
+     0.0,
+     3.5
+    ]
+   ]
+  },
+  "graph_qbranch vs dense": {
+   "benchmark": [
+    "keep",
+    [
+     1.1,
+     -1.4,
+     3.6
+    ]
+   ],
+   "selftest": [
+    "keep",
+    [
+     0.3,
+     -1.4,
+     1.9
+    ]
+   ]
+  },
+  "dense_k10 vs dense": {
+   "benchmark": [
+    "adopt",
+    [
+     4.7,
+     2.8,
+     6.7
+    ]
+   ],
+   "selftest": [
+    "keep",
+    [
+     1.1,
+     -0.3,
+     2.4
+    ]
+   ]
+  },
+  "graph_qbranch_plan vs graph_qbranch": {
+   "benchmark": [
+    "adopt",
+    [
+     4.2,
+     1.6,
+     6.8
+    ]
+   ],
+   "selftest": [
+    "keep",
+    [
+     -1.4,
+     -3.5,
+     0.8
+    ]
+   ]
+  },
+  "graph_qbranch_plan vs dense_plan": {
+   "benchmark": [
+    "keep",
+    [
+     -2.1,
+     -4.5,
+     0.3
+    ]
+   ],
+   "selftest": [
+    "keep",
+    [
+     0.5,
+     -0.8,
+     1.9
+    ]
+   ]
+  },
+  "graph_qbranch_hist vs graph_qbranch": {
+   "benchmark": [
+    "keep",
+    [
+     1.1,
+     -0.9,
+     3.1
+    ]
+   ],
+   "selftest": [
+    "keep",
+    [
+     0.3,
+     -1.4,
+     1.9
+    ]
+   ]
+  },
+  "graph_qbranch_pv vs graph_qbranch": {
+   "benchmark": [
+    "keep",
+    [
+     -0.7,
+     -2.2,
+     0.8
+    ]
+   ],
+   "selftest": [
+    "keep",
+    [
+     0.0,
+     -1.1,
+     1.1
+    ]
+   ]
+  }
+ },
+ "agree": 4,
+ "opposite": 0
+}

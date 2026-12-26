@@ -1,0 +1,5154 @@
+[
+ {
+  "question": "According to the History of nuclear weapons, during which war did the United States, the United Kingdom, and Canada collaborate on the Manhattan Project?",
+  "answer": "World War II",
+  "aliases": [
+   "World War II"
+  ],
+  "gold_pids": [
+   2248,
+   6199
+  ],
+  "set": "neutral",
+  "bridge": "World War II",
+  "qid": "st_neutral_0000"
+ },
+ {
+  "question": "What is the capital city of the country that the United States Army intervened in from 1916 until February 7, 1917?",
+  "answer": "Mexico City",
+  "aliases": [
+   "Mexico City"
+  ],
+  "gold_pids": [
+   3419,
+   1290
+  ],
+  "set": "neutral",
+  "bridge": "Mexico",
+  "qid": "st_neutral_0001"
+ },
+ {
+  "question": "Which two regions of the Arabian Peninsula make up most of the country that was founded in 1932 by Ibn Saud?",
+  "answer": "Hejaz and Najd",
+  "aliases": [
+   "Hejaz and Najd"
+  ],
+  "gold_pids": [
+   2765,
+   1031
+  ],
+  "set": "neutral",
+  "bridge": "Saudi Arabia",
+  "qid": "st_neutral_0002"
+ },
+ {
+  "question": "What are boys called at the school Edward Malet attended for three years if they choose one of the 24 Oppidan Houses instead of becoming King's Scholars?",
+  "answer": "Oppidan Scholars",
+  "aliases": [
+   "Oppidan Scholars"
+  ],
+  "gold_pids": [
+   11269,
+   11182
+  ],
+  "set": "neutral",
+  "bridge": "Eton College",
+  "qid": "st_neutral_0003"
+ },
+ {
+  "question": "What is the capital of the country that shares the world's longest bi-national land border with Canada?",
+  "answer": "Washington, D.C.",
+  "aliases": [
+   "Washington, D.C."
+  ],
+  "gold_pids": [
+   3014,
+   1287
+  ],
+  "set": "neutral",
+  "bridge": "United States",
+  "qid": "st_neutral_0004"
+ },
+ {
+  "question": "What is the capital of the state whose women's volleyball team lost to Nebraska in the most recent NCAA Division I Women's Volleyball Tournament?",
+  "answer": "Tallahassee",
+  "aliases": [
+   "Tallahassee"
+  ],
+  "gold_pids": [
+   8275,
+   4693
+  ],
+  "set": "neutral",
+  "bridge": "Florida",
+  "qid": "st_neutral_0005"
+ },
+ {
+  "question": "What was the name of the company initially formed when the owner of Rover Group from 1988 to 1994 merged with GEC?",
+  "answer": "New British Aerospace",
+  "aliases": [
+   "New British Aerospace"
+  ],
+  "gold_pids": [
+   10974,
+   2825
+  ],
+  "set": "neutral",
+  "bridge": "British Aerospace",
+  "qid": "st_neutral_0006"
+ },
+ {
+  "question": "Which two fully independent states remained in the region with the highest incidence rates of child labour in 2010?",
+  "answer": "Ethiopia and Liberia",
+  "aliases": [
+   "Ethiopia and Liberia"
+  ],
+  "gold_pids": [
+   3806,
+   2876
+  ],
+  "set": "neutral",
+  "bridge": "Africa",
+  "qid": "st_neutral_0007"
+ },
+ {
+  "question": "What is the earliest archaeological period from which findings have been dated in the European country that, according to the passage on Somalis, had 18,645 Somali residents in 2014?",
+  "answer": "the Eem interglacial period",
+  "aliases": [
+   "the Eem interglacial period"
+  ],
+  "gold_pids": [
+   4336,
+   8506
+  ],
+  "set": "neutral",
+  "bridge": "Denmark",
+  "qid": "st_neutral_0008"
+ },
+ {
+  "question": "What is the population of the second most populous city in the state that Ore Run is located in?",
+  "answer": "303,625",
+  "aliases": [
+   "303,625"
+  ],
+  "gold_pids": [
+   1319,
+   1044
+  ],
+  "set": "neutral",
+  "bridge": "Pennsylvania",
+  "qid": "st_neutral_0009"
+ },
+ {
+  "question": "What was the name of the state that emerged as the successor to the country that signed the Molotov\u2013Ribbentrop Pact?",
+  "answer": "Russian Federation",
+  "aliases": [
+   "Russian Federation"
+  ],
+  "gold_pids": [
+   10943,
+   8413
+  ],
+  "set": "neutral",
+  "bridge": "Soviet Union",
+  "qid": "st_neutral_0010"
+ },
+ {
+  "question": "In the Molotov\u2013Ribbentrop Pact context, the region around which city was returned to Poland after World War II, and how many members does that city's City Council have?",
+  "answer": "28",
+  "aliases": [
+   "28"
+  ],
+  "gold_pids": [
+   3220,
+   7750
+  ],
+  "set": "neutral",
+  "bridge": "Bia\u0142ystok",
+  "qid": "st_neutral_0011"
+ },
+ {
+  "question": "What is the land area of the territory where Old Fort Providence was located?",
+  "answer": "1,183,085 km2 (456,792 sq mi)",
+  "aliases": [
+   "1,183,085 km2 (456,792 sq mi)"
+  ],
+  "gold_pids": [
+   6827,
+   5060
+  ],
+  "set": "neutral",
+  "bridge": "Northwest Territories",
+  "qid": "st_neutral_0012"
+ },
+ {
+  "question": "How many games does each team play in the regular season of the league that the Los Angeles Lakers compete in?",
+  "answer": "82 games",
+  "aliases": [
+   "82 games"
+  ],
+  "gold_pids": [
+   6844,
+   10488
+  ],
+  "set": "neutral",
+  "bridge": "National Basketball Association",
+  "qid": "st_neutral_0013"
+ },
+ {
+  "question": "What was the name of the founder of the empire that sent gifts to the Han dynasty?",
+  "answer": "Arsaces I of Parthia",
+  "aliases": [
+   "Arsaces I of Parthia"
+  ],
+  "gold_pids": [
+   10336,
+   9166
+  ],
+  "set": "neutral",
+  "bridge": "Parthian Empire",
+  "qid": "st_neutral_0014"
+ },
+ {
+  "question": "In what modern country did Aruth Wartan briefly study medicine in Kharkov?",
+  "answer": "Ukraine",
+  "aliases": [
+   "Ukraine"
+  ],
+  "gold_pids": [
+   7227,
+   5872
+  ],
+  "set": "neutral",
+  "bridge": "Ukraine",
+  "qid": "st_neutral_0015"
+ },
+ {
+  "question": "In 1999, what rank did the American Film Institute give to the actor who appeared in Dark Victory alongside Bette Davis?",
+  "answer": "the greatest male star of Classic American cinema",
+  "aliases": [
+   "the greatest male star of Classic American cinema"
+  ],
+  "gold_pids": [
+   5494,
+   7346
+  ],
+  "set": "neutral",
+  "bridge": "Humphrey Bogart",
+  "qid": "st_neutral_0016"
+ },
+ {
+  "question": "In what year were the two provinces that included the territory added to the Dominion of New England alongside New York during the 1689 Boston revolt era amalgamated?",
+  "answer": "1702",
+  "aliases": [
+   "1702"
+  ],
+  "gold_pids": [
+   5771,
+   1610
+  ],
+  "set": "neutral",
+  "bridge": "East Jersey",
+  "qid": "st_neutral_0017"
+ },
+ {
+  "question": "What is the currency of the country whose ITU prefix is used for the first two letters of CBC Television's owned-and-operated station call signs?",
+  "answer": "Chilean peso",
+  "aliases": [
+   "Chilean peso"
+  ],
+  "gold_pids": [
+   10776,
+   5179
+  ],
+  "set": "neutral",
+  "bridge": "Chile",
+  "qid": "st_neutral_0018"
+ },
+ {
+  "question": "What is the length of the canal at the northern gate of which Port Said Governorate is located?",
+  "answer": "193.30 km (120.11 mi)",
+  "aliases": [
+   "193.30 km (120.11 mi)"
+  ],
+  "gold_pids": [
+   5430,
+   5655
+  ],
+  "set": "neutral",
+  "bridge": "Suez Canal",
+  "qid": "st_neutral_0019"
+ },
+ {
+  "question": "In what year did a synod produce a list of texts that would become the canon of the scriptures studied by Jehovah's Witnesses?",
+  "answer": "393 CE",
+  "aliases": [
+   "393 CE"
+  ],
+  "gold_pids": [
+   521,
+   6384
+  ],
+  "set": "neutral",
+  "bridge": "Bible",
+  "qid": "st_neutral_0020"
+ },
+ {
+  "question": "On which coast of the United States is the city where California Newsreel is based located?",
+  "answer": "West Coast",
+  "aliases": [
+   "West Coast"
+  ],
+  "gold_pids": [
+   7226,
+   8193
+  ],
+  "set": "neutral",
+  "bridge": "San Francisco",
+  "qid": "st_neutral_0021"
+ },
+ {
+  "question": "In which division do the Packers, the team that recovered the ball after Bernardo Harris stripped Jerry Rice, compete?",
+  "answer": "NFC North",
+  "aliases": [
+   "NFC North"
+  ],
+  "gold_pids": [
+   10422,
+   3649
+  ],
+  "set": "neutral",
+  "bridge": "Green Bay Packers",
+  "qid": "st_neutral_0022"
+ },
+ {
+  "question": "In the German military administration in occupied France during World War II, which territory was annexed by Germany and later became part of the stem duchy of Swabia?",
+  "answer": "Alsace",
+  "aliases": [
+   "Alsace"
+  ],
+  "gold_pids": [
+   5425,
+   799
+  ],
+  "set": "neutral",
+  "bridge": "Alsace",
+  "qid": "st_neutral_0023"
+ },
+ {
+  "question": "What is the name of the coast between Cape Williams and Cape Adare, where Cherry Spur is located?",
+  "answer": "Pennell Coast",
+  "aliases": [
+   "Pennell Coast"
+  ],
+  "gold_pids": [
+   11105,
+   2032
+  ],
+  "set": "neutral",
+  "bridge": "Pennell Coast",
+  "qid": "st_neutral_0024"
+ },
+ {
+  "question": "What river lies on both banks of the city where KRSU (FM) originates its classical music network programming?",
+  "answer": "Mississippi River",
+  "aliases": [
+   "Mississippi River"
+  ],
+  "gold_pids": [
+   6380,
+   124
+  ],
+  "set": "neutral",
+  "bridge": "Minneapolis",
+  "qid": "st_neutral_0025"
+ },
+ {
+  "question": "What did Woodrow Wilson claim after the conference that Vance C. McCormick was appointed chair of the American delegation to?",
+  "answer": "that at last the world knows America as the savior of the world",
+  "aliases": [
+   "that at last the world knows America as the savior of the world"
+  ],
+  "gold_pids": [
+   686,
+   679
+  ],
+  "set": "neutral",
+  "bridge": "Treaty of Versailles",
+  "qid": "st_neutral_0026"
+ },
+ {
+  "question": "What art movement did the painter of Le ruisseau noir lead?",
+  "answer": "Realism",
+  "aliases": [
+   "Realism"
+  ],
+  "gold_pids": [
+   5704,
+   5705
+  ],
+  "set": "neutral",
+  "bridge": "Gustave Courbet",
+  "qid": "st_neutral_0027"
+ },
+ {
+  "question": "What is the official abbreviation of the country where Soonchunhyang University is located?",
+  "answer": "ROK",
+  "aliases": [
+   "ROK"
+  ],
+  "gold_pids": [
+   6449,
+   11564
+  ],
+  "set": "neutral",
+  "bridge": "South Korea",
+  "qid": "st_neutral_0028"
+ },
+ {
+  "question": "What is the name of the seawater inlet of the Indian Ocean that borders Djibouti to the east?",
+  "answer": "The Red Sea",
+  "aliases": [
+   "The Red Sea"
+  ],
+  "gold_pids": [
+   5561,
+   5650
+  ],
+  "set": "neutral",
+  "bridge": "Red Sea",
+  "qid": "st_neutral_0029"
+ },
+ {
+  "question": "On what date did the channel that aired Nissene p\u00e5 l\u00e5ven first go on the air?",
+  "answer": "5 December 1988",
+  "aliases": [
+   "5 December 1988"
+  ],
+  "gold_pids": [
+   5510,
+   11455
+  ],
+  "set": "neutral",
+  "bridge": "TVNorge",
+  "qid": "st_neutral_0030"
+ },
+ {
+  "question": "What is the maximum age until which the head of the Supreme Court of India's collegium remains in office?",
+  "answer": "65 years",
+  "aliases": [
+   "65 years"
+  ],
+  "gold_pids": [
+   2173,
+   2166
+  ],
+  "set": "neutral",
+  "bridge": "Chief Justice of India",
+  "qid": "st_neutral_0031"
+ },
+ {
+  "question": "When did the spelling reform for the Portuguese language variety mentioned in the Pedro \u00c1lvares Cabral article go into effect in Brazil?",
+  "answer": "1 January 2009",
+  "aliases": [
+   "1 January 2009"
+  ],
+  "gold_pids": [
+   466,
+   1584
+  ],
+  "set": "neutral",
+  "bridge": "Brazilian Portuguese",
+  "qid": "st_neutral_0032"
+ },
+ {
+  "question": "Who wrote the sequel to The Bourne Supremacy that was first published in 1990?",
+  "answer": "Robert Ludlum",
+  "aliases": [
+   "Robert Ludlum"
+  ],
+  "gold_pids": [
+   3616,
+   7133
+  ],
+  "set": "neutral",
+  "bridge": "The Bourne Ultimatum",
+  "qid": "st_neutral_0033"
+ },
+ {
+  "question": "Which country declared its secession from the Third Reich on 27 April 1945, the same country that was an ally of the German Empire at the start of World War I?",
+  "answer": "Austria",
+  "aliases": [
+   "Austria"
+  ],
+  "gold_pids": [
+   9173,
+   3841
+  ],
+  "set": "neutral",
+  "bridge": "Austria",
+  "qid": "st_neutral_0034"
+ },
+ {
+  "question": "According to the Dissolution of the Soviet Union article, Gorbachev's non-intervention policy toward Warsaw Pact allies was jokingly named after a Frank Sinatra song; how many weeks did Sinatra's version of that song spend in the UK Top 40?",
+  "answer": "75 weeks",
+  "aliases": [
+   "75 weeks"
+  ],
+  "gold_pids": [
+   7193,
+   6727
+  ],
+  "set": "neutral",
+  "bridge": "My Way",
+  "qid": "st_neutral_0035"
+ },
+ {
+  "question": "What is the name of the character list for the television series that David Lee (still photographer) did still photography for?",
+  "answer": "List of The Wire characters",
+  "aliases": [
+   "List of The Wire characters"
+  ],
+  "gold_pids": [
+   10182,
+   1178
+  ],
+  "set": "neutral",
+  "bridge": "The Wire",
+  "qid": "st_neutral_0036"
+ },
+ {
+  "question": "On which river is the city where Michael Melkonian studied Biology located?",
+  "answer": "River Elbe",
+  "aliases": [
+   "River Elbe"
+  ],
+  "gold_pids": [
+   5732,
+   4384
+  ],
+  "set": "neutral",
+  "bridge": "Hamburg",
+  "qid": "st_neutral_0037"
+ },
+ {
+  "question": "What is the height of the volcano located to the northwest of Arsia Mons?",
+  "answer": "Nearly 22 km (13.6 mi or 72,000 ft)",
+  "aliases": [
+   "Nearly 22 km (13.6 mi or 72,000 ft)"
+  ],
+  "gold_pids": [
+   10597,
+   10585
+  ],
+  "set": "neutral",
+  "bridge": "Olympus Mons",
+  "qid": "st_neutral_0038"
+ },
+ {
+  "question": "What is the capital and largest city of the state where Eric Marcus Municipal Airport is located?",
+  "answer": "Phoenix",
+  "aliases": [
+   "Phoenix"
+  ],
+  "gold_pids": [
+   7053,
+   1036
+  ],
+  "set": "neutral",
+  "bridge": "Arizona",
+  "qid": "st_neutral_0039"
+ },
+ {
+  "question": "What is the name of the sister of Louis Chedid's son?",
+  "answer": "\u00c9milie Chedid",
+  "aliases": [
+   "\u00c9milie Chedid"
+  ],
+  "gold_pids": [
+   5987,
+   5982
+  ],
+  "set": "neutral",
+  "bridge": "Matthieu Chedid",
+  "qid": "st_neutral_0040"
+ },
+ {
+  "question": "Where does the body that Louisiana's seven representatives elected in 2010 served in meet?",
+  "answer": "United States Capitol",
+  "aliases": [
+   "United States Capitol"
+  ],
+  "gold_pids": [
+   5894,
+   909
+  ],
+  "set": "neutral",
+  "bridge": "United States Congress",
+  "qid": "st_neutral_0041"
+ },
+ {
+  "question": "During the American Civil War, in what month and year was the Confederacy established?",
+  "answer": "February 1861",
+  "aliases": [
+   "February 1861"
+  ],
+  "gold_pids": [
+   9130,
+   830
+  ],
+  "set": "neutral",
+  "bridge": "Confederate States of America",
+  "qid": "st_neutral_0042"
+ },
+ {
+  "question": "What award did the Austrian quantum physicist named in the GHZ experiment receive in 2008?",
+  "answer": "Inaugural Isaac Newton Medal",
+  "aliases": [
+   "Inaugural Isaac Newton Medal"
+  ],
+  "gold_pids": [
+   11106,
+   11101
+  ],
+  "set": "neutral",
+  "bridge": "Anton Zeilinger",
+  "qid": "st_neutral_0043"
+ },
+ {
+  "question": "On which date do most Christians celebrate the holiday that Pegasus Plaza is used for concerts, festivals, and celebrations of?",
+  "answer": "December 25",
+  "aliases": [
+   "December 25"
+  ],
+  "gold_pids": [
+   8194,
+   4061
+  ],
+  "set": "neutral",
+  "bridge": "Christmas",
+  "qid": "st_neutral_0044"
+ },
+ {
+  "question": "What was the name of the Canadian-only Acura model that replaced the Acura EL for the 2006 model year?",
+  "answer": "Acura CSX",
+  "aliases": [
+   "Acura CSX"
+  ],
+  "gold_pids": [
+   1637,
+   1971
+  ],
+  "set": "neutral",
+  "bridge": "Honda Civic",
+  "qid": "st_neutral_0045"
+ },
+ {
+  "question": "How many National League Most Valuable Player awards did the player who won the Major League Baseball All-Star Game Most Valuable Player Award twice, in 1963 and 1968, win?",
+  "answer": "Two",
+  "aliases": [
+   "Two"
+  ],
+  "gold_pids": [
+   1660,
+   4281
+  ],
+  "set": "neutral",
+  "bridge": "Willie Mays",
+  "qid": "st_neutral_0046"
+ },
+ {
+  "question": "In which division does the NFL team that had a player lead the List of National Football League annual sacks leaders in 2008 compete?",
+  "answer": "NFC East",
+  "aliases": [
+   "NFC East"
+  ],
+  "gold_pids": [
+   7999,
+   7987
+  ],
+  "set": "neutral",
+  "bridge": "Dallas Cowboys",
+  "qid": "st_neutral_0047"
+ },
+ {
+  "question": "What is the population of the municipality that contains the civil parish of P\u00f3voa de Santa Iria e Forte da Casa?",
+  "answer": "136,886",
+  "aliases": [
+   "136,886"
+  ],
+  "gold_pids": [
+   2818,
+   2814
+  ],
+  "set": "neutral",
+  "bridge": "Vila Franca de Xira",
+  "qid": "st_neutral_0048"
+ },
+ {
+  "question": "What is the highest point in the country where Preki played for R\u00e5sl\u00e4tts SK in 1990?",
+  "answer": "Kebnekaise",
+  "aliases": [
+   "Kebnekaise"
+  ],
+  "gold_pids": [
+   5142,
+   2509
+  ],
+  "set": "neutral",
+  "bridge": "Sweden",
+  "qid": "st_neutral_0049"
+ },
+ {
+  "question": "What is the total area of the country that gained independence from France in 1977 and whose first president was a Somali who had campaigned for a yes vote in the 1958 referendum?",
+  "answer": "23,200 km2 (8,958 sq mi)",
+  "aliases": [
+   "23,200 km2 (8,958 sq mi)"
+  ],
+  "gold_pids": [
+   4331,
+   5561
+  ],
+  "set": "neutral",
+  "bridge": "Djibouti",
+  "qid": "st_neutral_0050"
+ },
+ {
+  "question": "Who portrays Mona Vanderwaal, the original and first 'A', in the series that Tyler Blackburn is best known for playing Caleb Rivers on?",
+  "answer": "Janel Parrish",
+  "aliases": [
+   "Janel Parrish"
+  ],
+  "gold_pids": [
+   5595,
+   11247
+  ],
+  "set": "neutral",
+  "bridge": "Pretty Little Liars",
+  "qid": "st_neutral_0051"
+ },
+ {
+  "question": "What is the capital of the state where the Peavey Memorial Library is located?",
+  "answer": "Augusta",
+  "aliases": [
+   "Augusta"
+  ],
+  "gold_pids": [
+   4586,
+   3517
+  ],
+  "set": "neutral",
+  "bridge": "Maine",
+  "qid": "st_neutral_0052"
+ },
+ {
+  "question": "Which NBA award did Stephen Curry win in 2011?",
+  "answer": "NBA Sportsmanship Award",
+  "aliases": [
+   "NBA Sportsmanship Award"
+  ],
+  "gold_pids": [
+   4450,
+   6839
+  ],
+  "set": "neutral",
+  "bridge": "NBA Sportsmanship Award",
+  "qid": "st_neutral_0053"
+ },
+ {
+  "question": "In Greek mythology, what were the sons of the Argive heroes called, one of whom was Aegialeus (King of Argos)?",
+  "answer": "Epigoni",
+  "aliases": [
+   "Epigoni"
+  ],
+  "gold_pids": [
+   6213,
+   6204
+  ],
+  "set": "neutral",
+  "bridge": "Epigoni",
+  "qid": "st_neutral_0054"
+ },
+ {
+  "question": "How many teams are in the league that the Washington Capitals are members of?",
+  "answer": "31",
+  "aliases": [
+   "31"
+  ],
+  "gold_pids": [
+   3645,
+   3540
+  ],
+  "set": "neutral",
+  "bridge": "National Hockey League",
+  "qid": "st_neutral_0055"
+ },
+ {
+  "question": "In which city was the chancellor of Germany born?",
+  "answer": "Hamburg",
+  "aliases": [
+   "Hamburg"
+  ],
+  "gold_pids": [
+   8383,
+   3372
+  ],
+  "set": "neutral",
+  "bridge": "Angela Merkel",
+  "qid": "st_neutral_0056"
+ },
+ {
+  "question": "In what year was the record label that Barry Weiss headed as part of Sony Music's RCA/Jive Label Group founded?",
+  "answer": "1981",
+  "aliases": [
+   "1981"
+  ],
+  "gold_pids": [
+   154,
+   140
+  ],
+  "set": "neutral",
+  "bridge": "Jive Records",
+  "qid": "st_neutral_0057"
+ },
+ {
+  "question": "In which season of The X Factor was the singer who has performed with Queen since 2011 a judge?",
+  "answer": "Season 8",
+  "aliases": [
+   "Season 8"
+  ],
+  "gold_pids": [
+   11524,
+   3165
+  ],
+  "set": "neutral",
+  "bridge": "Adam Lambert",
+  "qid": "st_neutral_0058"
+ },
+ {
+  "question": "In The Color Purple (musical), Danielle Brooks plays a character whose name is also the capital of which country?",
+  "answer": "Bulgaria",
+  "aliases": [
+   "Bulgaria"
+  ],
+  "gold_pids": [
+   9471,
+   7578
+  ],
+  "set": "neutral",
+  "bridge": "Sofia",
+  "qid": "st_neutral_0059"
+ },
+ {
+  "question": "In what year was the band that released \"...To Be Loved\" formed?",
+  "answer": "1993",
+  "aliases": [
+   "1993"
+  ],
+  "gold_pids": [
+   9376,
+   3888
+  ],
+  "set": "neutral",
+  "bridge": "Papa Roach",
+  "qid": "st_neutral_0060"
+ },
+ {
+  "question": "What kind of system is the program that OPS 5112 was launched as part of?",
+  "answer": "A space-based radionavigation system",
+  "aliases": [
+   "A space-based radionavigation system"
+  ],
+  "gold_pids": [
+   11135,
+   4960
+  ],
+  "set": "neutral",
+  "bridge": "Global Positioning System",
+  "qid": "st_neutral_0061"
+ },
+ {
+  "question": "What is the capital of the U.S. state where Rosetta Pebble achieved popularity in its northern parts?",
+  "answer": "Indianapolis",
+  "aliases": [
+   "Indianapolis"
+  ],
+  "gold_pids": [
+   7327,
+   3013
+  ],
+  "set": "neutral",
+  "bridge": "Indiana",
+  "qid": "st_neutral_0062"
+ },
+ {
+  "question": "Where was the composer of Nulla in mundo pax sincera born?",
+  "answer": "Venice",
+  "aliases": [
+   "Venice"
+  ],
+  "gold_pids": [
+   7106,
+   1733
+  ],
+  "set": "neutral",
+  "bridge": "Antonio Vivaldi",
+  "qid": "st_neutral_0063"
+ },
+ {
+  "question": "What river is the city that is located northeast of Yaroslavl situated on?",
+  "answer": "Moskva River",
+  "aliases": [
+   "Moskva River"
+  ],
+  "gold_pids": [
+   7165,
+   7580
+  ],
+  "set": "neutral",
+  "bridge": "Moscow",
+  "qid": "st_neutral_0064"
+ },
+ {
+  "question": "What year did the professional soccer team that plays its home matches at Dick's Sporting Goods Park begin play in Major League Soccer?",
+  "answer": "1996",
+  "aliases": [
+   "1996"
+  ],
+  "gold_pids": [
+   4175,
+   4182
+  ],
+  "set": "neutral",
+  "bridge": "Colorado Rapids",
+  "qid": "st_neutral_0065"
+ },
+ {
+  "question": "What is the capital and largest city of the country that allegedly launched Kwangmy\u014fngs\u014fng-1?",
+  "answer": "Pyongyang",
+  "aliases": [
+   "Pyongyang"
+  ],
+  "gold_pids": [
+   3741,
+   3728
+  ],
+  "set": "neutral",
+  "bridge": "North Korea",
+  "qid": "st_neutral_0066"
+ },
+ {
+  "question": "Who is the current moderator of the program co-produced by the producers of Washington Exclusive?",
+  "answer": "Chuck Todd",
+  "aliases": [
+   "Chuck Todd"
+  ],
+  "gold_pids": [
+   10909,
+   3670
+  ],
+  "set": "neutral",
+  "bridge": "Meet the Press",
+  "qid": "st_neutral_0067"
+ },
+ {
+  "question": "In what year was the term used officially for the country that Maryland rebelled against?",
+  "answer": "1474",
+  "aliases": [
+   "1474"
+  ],
+  "gold_pids": [
+   5946,
+   3212
+  ],
+  "set": "neutral",
+  "bridge": "Great Britain",
+  "qid": "st_neutral_0068"
+ },
+ {
+  "question": "What is the nickname of the top local football team in the German city where a Christmas tree was introduced at a children's party in 1800?",
+  "answer": "Die Roten",
+  "aliases": [
+   "Die Roten"
+  ],
+  "gold_pids": [
+   5104,
+   5445
+  ],
+  "set": "neutral",
+  "bridge": "Hanover",
+  "qid": "st_neutral_0069"
+ },
+ {
+  "question": "What type of climate does the birthplace of Carmen Ionesco have?",
+  "answer": "Humid continental climate (Dfa)",
+  "aliases": [
+   "Humid continental climate (Dfa)"
+  ],
+  "gold_pids": [
+   6655,
+   3776
+  ],
+  "set": "neutral",
+  "bridge": "Bucharest",
+  "qid": "st_neutral_0070"
+ },
+ {
+  "question": "Balance of Power (video game) is set during which geopolitical conflict that ended with the formal dissolution of the USSR in December 1991?",
+  "answer": "the Cold War",
+  "aliases": [
+   "the Cold War"
+  ],
+  "gold_pids": [
+   4651,
+   10941
+  ],
+  "set": "neutral",
+  "bridge": "Cold War",
+  "qid": "st_neutral_0071"
+ },
+ {
+  "question": "In which U.S. state is Greer Spring located?",
+  "answer": "Missouri",
+  "aliases": [
+   "Missouri"
+  ],
+  "gold_pids": [
+   4472,
+   7577
+  ],
+  "set": "neutral",
+  "bridge": "Missouri",
+  "qid": "st_neutral_0072"
+ },
+ {
+  "question": "In what spring did the Muslims gather an army of 313 men in the city that was the base of the Muslims whom Abu Sufyan sought to attack after the Battle of Badr, during the Umayyad Caliphate's ancestral conflict with the Hashimites?",
+  "answer": "the spring of 624",
+  "aliases": [
+   "the spring of 624"
+  ],
+  "gold_pids": [
+   8785,
+   8780
+  ],
+  "set": "neutral",
+  "bridge": "Medina",
+  "qid": "st_neutral_0073"
+ },
+ {
+  "question": "Who was the Mughal ruler declared Emperor of Hindustan by the rebels during the Indian Rebellion of 1857, and where was he exiled by the British?",
+  "answer": "Rangoon",
+  "aliases": [
+   "Rangoon"
+  ],
+  "gold_pids": [
+   11040,
+   11032
+  ],
+  "set": "neutral",
+  "bridge": "Bahadur Shah Zafar",
+  "qid": "st_neutral_0074"
+ },
+ {
+  "question": "What are the four distinct regions that made up the land where Somali merchants, sailors, and expatriates lived before the modern era?",
+  "answer": "Hejaz (Tihamah), Najd (Al-Yamama), Southern Arabia (Hadhramaut), and Eastern Arabia",
+  "aliases": [
+   "Hejaz (Tihamah), Najd (Al-Yamama), Southern Arabia (Hadhramaut), and Eastern Arabia"
+  ],
+  "gold_pids": [
+   4330,
+   2765
+  ],
+  "set": "neutral",
+  "bridge": "Arabian Peninsula",
+  "qid": "st_neutral_0075"
+ },
+ {
+  "question": "In 1940, the northern half of which region that became part of Ukraine was annexed by the Soviet Union?",
+  "answer": "Bukovina",
+  "aliases": [
+   "Bukovina"
+  ],
+  "gold_pids": [
+   5872,
+   1991
+  ],
+  "set": "neutral",
+  "bridge": "Bukovina",
+  "qid": "st_neutral_0076"
+ },
+ {
+  "question": "What is the name of the legislative body in the country that is one of the eleven countries covered by the Nile's drainage basin?",
+  "answer": "National Assembly and the Senate",
+  "aliases": [
+   "National Assembly and the Senate"
+  ],
+  "gold_pids": [
+   4750,
+   765
+  ],
+  "set": "neutral",
+  "bridge": "Kenya",
+  "qid": "st_neutral_0077"
+ },
+ {
+  "question": "Who demolished the castle that Robert Fitz Richard was constable of?",
+  "answer": "King John",
+  "aliases": [
+   "King John"
+  ],
+  "gold_pids": [
+   2073,
+   2070
+  ],
+  "set": "neutral",
+  "bridge": "Baynard's Castle",
+  "qid": "st_neutral_0078"
+ },
+ {
+  "question": "In what season did teaching first start at Helmut Schmidt University?",
+  "answer": "Autumn",
+  "aliases": [
+   "Autumn"
+  ],
+  "gold_pids": [
+   555,
+   10013
+  ],
+  "set": "neutral",
+  "bridge": "Autumn",
+  "qid": "st_neutral_0079"
+ },
+ {
+  "question": "In what empire was the inner County of Gorizia an Imperial State?",
+  "answer": "Holy Roman Empire",
+  "aliases": [
+   "Holy Roman Empire"
+  ],
+  "gold_pids": [
+   1994,
+   788
+  ],
+  "set": "neutral",
+  "bridge": "Holy Roman Empire",
+  "qid": "st_neutral_0080"
+ },
+ {
+  "question": "How many grammatical numbers do the nouns of the standardized language variety mainly used by Serbs have?",
+  "answer": "Two: singular and plural",
+  "aliases": [
+   "Two: singular and plural"
+  ],
+  "gold_pids": [
+   1362,
+   3260
+  ],
+  "set": "neutral",
+  "bridge": "Serbo-Croatian",
+  "qid": "st_neutral_0081"
+ },
+ {
+  "question": "What is the name of the television and film production company, headquartered in Seattle, that is owned by the Seattle-based holding company of the billionaire behind most of the South Lake Union development projects?",
+  "answer": "Vulcan Productions",
+  "aliases": [
+   "Vulcan Productions"
+  ],
+  "gold_pids": [
+   3895,
+   7156
+  ],
+  "set": "neutral",
+  "bridge": "Paul Allen",
+  "qid": "st_neutral_0082"
+ },
+ {
+  "question": "What is the primary mode of transportation in the city where Ferenc Bene won an Olympic gold medal?",
+  "answer": "Rail",
+  "aliases": [
+   "Rail"
+  ],
+  "gold_pids": [
+   3251,
+   1687
+  ],
+  "set": "neutral",
+  "bridge": "Tokyo",
+  "qid": "st_neutral_0083"
+ },
+ {
+  "question": "What are the real names of the identical twin members of the duo behind the album Nicole and Natalie?",
+  "answer": "Nicole and Natalie Albino",
+  "aliases": [
+   "Nicole and Natalie Albino"
+  ],
+  "gold_pids": [
+   11300,
+   3526
+  ],
+  "set": "neutral",
+  "bridge": "Nina Sky",
+  "qid": "st_neutral_0084"
+ },
+ {
+  "question": "On which network did the American television series in which Brent Stait played Kent Nelson/Doctor Fate premiere?",
+  "answer": "The WB",
+  "aliases": [
+   "The WB"
+  ],
+  "gold_pids": [
+   2402,
+   2406
+  ],
+  "set": "neutral",
+  "bridge": "Smallville",
+  "qid": "st_neutral_0085"
+ },
+ {
+  "question": "In How I Met Your Mother, what is the occupation of the character who is part of the long-lasting couple with Lily Aldrin?",
+  "answer": "Lawyer",
+  "aliases": [
+   "Lawyer"
+  ],
+  "gold_pids": [
+   2865,
+   4850
+  ],
+  "set": "neutral",
+  "bridge": "Marshall Eriksen",
+  "qid": "st_neutral_0086"
+ },
+ {
+  "question": "Who directed the third film in the Shrek franchise?",
+  "answer": "Chris Miller and Raman Hui",
+  "aliases": [
+   "Chris Miller and Raman Hui"
+  ],
+  "gold_pids": [
+   1377,
+   1375
+  ],
+  "set": "neutral",
+  "bridge": "Shrek the Third",
+  "qid": "st_neutral_0087"
+ },
+ {
+  "question": "What is the atomic number of the element that shares its name with the album from which \"Somethin' Bad\" was released as the second single?",
+  "answer": "78",
+  "aliases": [
+   "78"
+  ],
+  "gold_pids": [
+   5459,
+   11604
+  ],
+  "set": "neutral",
+  "bridge": "Platinum",
+  "qid": "st_neutral_0088"
+ },
+ {
+  "question": "What is the current name of the city where Yvonne Keuls was born?",
+  "answer": "Jakarta",
+  "aliases": [
+   "Jakarta"
+  ],
+  "gold_pids": [
+   9894,
+   3894
+  ],
+  "set": "neutral",
+  "bridge": "Jakarta",
+  "qid": "st_neutral_0089"
+ },
+ {
+  "question": "What is the population of the peninsula where, during the Crimean War, an Allied landing force was beaten back at Petropavlovsk?",
+  "answer": "322,079",
+  "aliases": [
+   "322,079"
+  ],
+  "gold_pids": [
+   5247,
+   5249
+  ],
+  "set": "neutral",
+  "bridge": "Kamchatka Peninsula",
+  "qid": "st_neutral_0090"
+ },
+ {
+  "question": "What is the dominant religion in the country whose principal subdivision codes are defined by ISO 3166-2:KM?",
+  "answer": "Sunni Islam",
+  "aliases": [
+   "Sunni Islam"
+  ],
+  "gold_pids": [
+   776,
+   8358
+  ],
+  "set": "neutral",
+  "bridge": "Comoros",
+  "qid": "st_neutral_0091"
+ },
+ {
+  "question": "What is the national legislature of the People's Republic of China, the body that passed the law making the One-child policy a two-child policy?",
+  "answer": "The National People's Congress",
+  "aliases": [
+   "The National People's Congress"
+  ],
+  "gold_pids": [
+   8049,
+   1845
+  ],
+  "set": "neutral",
+  "bridge": "National People's Congress",
+  "qid": "st_neutral_0092"
+ },
+ {
+  "question": "Where did Queen Victoria marry her husband, Prince Albert?",
+  "answer": "St James's Palace",
+  "aliases": [
+   "St James's Palace"
+  ],
+  "gold_pids": [
+   10856,
+   9367
+  ],
+  "set": "neutral",
+  "bridge": "St James's Palace",
+  "qid": "st_neutral_0093"
+ },
+ {
+  "question": "What is the name of the author of the first novel in the Demonata series, to which Demon Thief is a prequel?",
+  "answer": "Darren Shan",
+  "aliases": [
+   "Darren Shan"
+  ],
+  "gold_pids": [
+   1533,
+   5111
+  ],
+  "set": "neutral",
+  "bridge": "Lord Loss",
+  "qid": "st_neutral_0094"
+ },
+ {
+  "question": "Who is the mother of the character that Edward Furlong won a Saturn Award for playing in Terminator 2: Judgment Day?",
+  "answer": "Sarah Connor",
+  "aliases": [
+   "Sarah Connor"
+  ],
+  "gold_pids": [
+   347,
+   338
+  ],
+  "set": "neutral",
+  "bridge": "John Connor",
+  "qid": "st_neutral_0095"
+ },
+ {
+  "question": "Which country makes up almost 82% of the economy of the region that Zheng He visited?",
+  "answer": "India",
+  "aliases": [
+   "India"
+  ],
+  "gold_pids": [
+   6713,
+   8322
+  ],
+  "set": "neutral",
+  "bridge": "South Asia",
+  "qid": "st_neutral_0096"
+ },
+ {
+  "question": "How many Super Bowls have the team that won Super Bowl XLVIII appeared in?",
+  "answer": "3",
+  "aliases": [
+   "3"
+  ],
+  "gold_pids": [
+   10222,
+   10216
+  ],
+  "set": "neutral",
+  "bridge": "Seattle Seahawks",
+  "qid": "st_neutral_0097"
+ },
+ {
+  "question": "How many World Series did the player signed by Branch Rickey to break Major League Baseball's color barrier play in?",
+  "answer": "six",
+  "aliases": [
+   "six"
+  ],
+  "gold_pids": [
+   11253,
+   6721
+  ],
+  "set": "neutral",
+  "bridge": "Jackie Robinson",
+  "qid": "st_neutral_0098"
+ },
+ {
+  "question": "While William de Longchamp governed England during the crusade that Richard was on, what city did Richard's forces storm from their ships in a surprise naval attack?",
+  "answer": "Jaffa",
+  "aliases": [
+   "Jaffa"
+  ],
+  "gold_pids": [
+   6599,
+   6585
+  ],
+  "set": "neutral",
+  "bridge": "Third Crusade",
+  "qid": "st_neutral_0099"
+ },
+ {
+  "question": "In what year did the monarchy that ruled the country where John von Neumann was born come to an end?",
+  "answer": "1946",
+  "aliases": [
+   "1946"
+  ],
+  "gold_pids": [
+   9892,
+   7715
+  ],
+  "set": "neutral",
+  "bridge": "Kingdom of Hungary",
+  "qid": "st_neutral_0100"
+ },
+ {
+  "question": "In Modern history, who became the first Governor-General of India after the Company established a capital in Calcutta?",
+  "answer": "Warren Hastings",
+  "aliases": [
+   "Warren Hastings"
+  ],
+  "gold_pids": [
+   10964,
+   664
+  ],
+  "set": "neutral",
+  "bridge": "Warren Hastings",
+  "qid": "st_neutral_0101"
+ },
+ {
+  "question": "What was the name of the brother whose 1887 execution influenced the first head of government of the Russian Soviet Federative Socialist Republic?",
+  "answer": "Alexander",
+  "aliases": [
+   "Alexander"
+  ],
+  "gold_pids": [
+   8410,
+   10874
+  ],
+  "set": "neutral",
+  "bridge": "Vladimir Lenin",
+  "qid": "st_neutral_0102"
+ },
+ {
+  "question": "What was the name of the host of the show whose ratings success caused Little Big Shots (Australian TV series) to be delayed?",
+  "answer": "Rebecca Maddern",
+  "aliases": [
+   "Rebecca Maddern"
+  ],
+  "gold_pids": [
+   10700,
+   10698
+  ],
+  "set": "neutral",
+  "bridge": "Australian Ninja Warrior",
+  "qid": "st_neutral_0103"
+ },
+ {
+  "question": "What historic Hudson's Bay Company trading post was located at the mouth of the river on which the Long Spruce Generating Station was built?",
+  "answer": "Fort Nelson",
+  "aliases": [
+   "Fort Nelson"
+  ],
+  "gold_pids": [
+   9611,
+   9250
+  ],
+  "set": "neutral",
+  "bridge": "Nelson River",
+  "qid": "st_neutral_0104"
+ },
+ {
+  "question": "What was the final score when the Seattle Seahawks won their first Super Bowl championship?",
+  "answer": "43\u20138",
+  "aliases": [
+   "43\u20138"
+  ],
+  "gold_pids": [
+   10216,
+   10222
+  ],
+  "set": "neutral",
+  "bridge": "Super Bowl XLVIII",
+  "qid": "st_neutral_0105"
+ },
+ {
+  "question": "What was the name of the baseball team that the Chicago Cubs defeated in the 2015 World Series in Back to the Future Part II before it changed its name in 2011?",
+  "answer": "Florida Marlins",
+  "aliases": [
+   "Florida Marlins"
+  ],
+  "gold_pids": [
+   1525,
+   10444
+  ],
+  "set": "neutral",
+  "bridge": "Miami Marlins",
+  "qid": "st_neutral_0106"
+ },
+ {
+  "question": "In which role did the actor who played Captain Picard in the Star Trek: The Next Generation episode 'Lessons' appear as Professor Charles Xavier?",
+  "answer": "the X-Men series of superhero movies",
+  "aliases": [
+   "the X-Men series of superhero movies"
+  ],
+  "gold_pids": [
+   2219,
+   10520
+  ],
+  "set": "neutral",
+  "bridge": "Patrick Stewart",
+  "qid": "st_neutral_0107"
+ },
+ {
+  "question": "Who founded the record label that released Cold Turkey as a single in 1969?",
+  "answer": "The Beatles",
+  "aliases": [
+   "The Beatles"
+  ],
+  "gold_pids": [
+   4270,
+   2625
+  ],
+  "set": "neutral",
+  "bridge": "Apple Records",
+  "qid": "st_neutral_0108"
+ },
+ {
+  "question": "In what year did the country where Caf\u00e9 Coffee Day has a location join NATO?",
+  "answer": "1999",
+  "aliases": [
+   "1999"
+  ],
+  "gold_pids": [
+   9212,
+   5806
+  ],
+  "set": "neutral",
+  "bridge": "Czech Republic",
+  "qid": "st_neutral_0109"
+ },
+ {
+  "question": "What is the per capita income of the city where Tony Zielinski serves as an alderman?",
+  "answer": "$16,181",
+  "aliases": [
+   "$16,181"
+  ],
+  "gold_pids": [
+   8871,
+   10209
+  ],
+  "set": "neutral",
+  "bridge": "Milwaukee",
+  "qid": "st_neutral_0110"
+ },
+ {
+  "question": "What is the Roman equivalent of Zeus sometimes called because of its immense gravity well and location near the inner Solar System?",
+  "answer": "the Solar System's vacuum cleaner",
+  "aliases": [
+   "the Solar System's vacuum cleaner"
+  ],
+  "gold_pids": [
+   6118,
+   10584
+  ],
+  "set": "neutral",
+  "bridge": "Jupiter",
+  "qid": "st_neutral_0111"
+ },
+ {
+  "question": "Who wrote the lyrics to the union song that Anne Feeney released on one of her albums?",
+  "answer": "Woody Guthrie",
+  "aliases": [
+   "Woody Guthrie"
+  ],
+  "gold_pids": [
+   6164,
+   10472
+  ],
+  "set": "neutral",
+  "bridge": "Union Maid",
+  "qid": "st_neutral_0112"
+ },
+ {
+  "question": "What did a 2009 federal ruling determine about the trademark and copyright rights to the stories whose title character was based on Christopher Robin Milne?",
+  "answer": "The Slesinger family had granted all trademark and copyright rights to Disney.",
+  "aliases": [
+   "The Slesinger family had granted all trademark and copyright rights to Disney."
+  ],
+  "gold_pids": [
+   7310,
+   2006
+  ],
+  "set": "neutral",
+  "bridge": "Winnie-the-Pooh",
+  "qid": "st_neutral_0113"
+ },
+ {
+  "question": "What was the literacy rate in 2011 of the state where Baldev Ram Mirdha Institute of Technology is located?",
+  "answer": "67.06%",
+  "aliases": [
+   "67.06%"
+  ],
+  "gold_pids": [
+   9709,
+   2493
+  ],
+  "set": "neutral",
+  "bridge": "Rajasthan",
+  "qid": "st_neutral_0114"
+ },
+ {
+  "question": "What is the name of the permanently staffed research station located at the destination Daniel Burton reached by bicycle on January 21, 2014?",
+  "answer": "Amundsen\u2013Scott South Pole Station",
+  "aliases": [
+   "Amundsen\u2013Scott South Pole Station"
+  ],
+  "gold_pids": [
+   9666,
+   9663
+  ],
+  "set": "neutral",
+  "bridge": "South Pole",
+  "qid": "st_neutral_0115"
+ },
+ {
+  "question": "In the Culture of India, the word for the people who practice Hinduism is derived from which Sanskrit term meaning 'a large body of water'?",
+  "answer": "Sindhu",
+  "aliases": [
+   "Sindhu"
+  ],
+  "gold_pids": [
+   639,
+   869
+  ],
+  "set": "neutral",
+  "bridge": "Hindus",
+  "qid": "st_neutral_0116"
+ },
+ {
+  "question": "Who is the presiding officer and highest-ranking member of the legislative body in which Marisa Marquez served?",
+  "answer": "The Speaker of the House",
+  "aliases": [
+   "The Speaker of the House"
+  ],
+  "gold_pids": [
+   6751,
+   6557
+  ],
+  "set": "neutral",
+  "bridge": "Texas House of Representatives",
+  "qid": "st_neutral_0117"
+ },
+ {
+  "question": "Which NFL team drafted William Thomas (linebacker), and in which division do they compete?",
+  "answer": "NFC East",
+  "aliases": [
+   "NFC East"
+  ],
+  "gold_pids": [
+   7995,
+   4808
+  ],
+  "set": "neutral",
+  "bridge": "Philadelphia Eagles",
+  "qid": "st_neutral_0118"
+ },
+ {
+  "question": "What is the largest and most populous city in the United Arab Emirates, the country where the 2009 FIFA Beach Soccer World Cup took place?",
+  "answer": "Dubai",
+  "aliases": [
+   "Dubai"
+  ],
+  "gold_pids": [
+   8536,
+   2767
+  ],
+  "set": "neutral",
+  "bridge": "Dubai",
+  "qid": "st_neutral_0119"
+ },
+ {
+  "question": "Who co-wrote the screenplay for the 1974 sequel to The Godfather in which John Cazale reprised his role as Fredo Corleone?",
+  "answer": "Mario Puzo",
+  "aliases": [
+   "Mario Puzo"
+  ],
+  "gold_pids": [
+   8818,
+   599
+  ],
+  "set": "neutral",
+  "bridge": "The Godfather Part II",
+  "qid": "st_neutral_0120"
+ },
+ {
+  "question": "What is the name of the river that the lake larger than Lake Michigan\u2013Huron drains into?",
+  "answer": "St. Mary's River",
+  "aliases": [
+   "St. Mary's River"
+  ],
+  "gold_pids": [
+   7271,
+   2511
+  ],
+  "set": "neutral",
+  "bridge": "Lake Superior",
+  "qid": "st_neutral_0121"
+ },
+ {
+  "question": "Who succeeded the ruler who was restored to the throne of the kingdom that eventually united with Palermo's kingdom to form the Kingdom of the Two Sicilies?",
+  "answer": "Frederick IV",
+  "aliases": [
+   "Frederick IV"
+  ],
+  "gold_pids": [
+   795,
+   7128
+  ],
+  "set": "neutral",
+  "bridge": "Kingdom of Naples",
+  "qid": "st_neutral_0122"
+ },
+ {
+  "question": "What was the official title of the peace treaty that ceded San Diego to the United States?",
+  "answer": "Treaty of Peace, Friendship, Limits and Settlement between the United States of America and the Mexican Republic",
+  "aliases": [
+   "Treaty of Peace, Friendship, Limits and Settlement between the United States of America and the Mexican Republic"
+  ],
+  "gold_pids": [
+   5055,
+   9126
+  ],
+  "set": "neutral",
+  "bridge": "Treaty of Guadalupe Hidalgo",
+  "qid": "st_neutral_0123"
+ },
+ {
+  "question": "What is the release date of the sequel to The Bourne Betrayal?",
+  "answer": "July 29, 2008",
+  "aliases": [
+   "July 29, 2008"
+  ],
+  "gold_pids": [
+   3617,
+   3612
+  ],
+  "set": "neutral",
+  "bridge": "The Bourne Sanction",
+  "qid": "st_neutral_0124"
+ },
+ {
+  "question": "What was the courtesy name of Chiang Hsiao-chang's father?",
+  "answer": "Ji\u00e0nf\u0113ng",
+  "aliases": [
+   "Ji\u00e0nf\u0113ng"
+  ],
+  "gold_pids": [
+   11561,
+   408
+  ],
+  "set": "neutral",
+  "bridge": "Chiang Ching-kuo",
+  "qid": "st_neutral_0125"
+ },
+ {
+  "question": "In what language were the texts of the collection of Christian works whose position David Daube helped revolutionize originally written?",
+  "answer": "Koine Greek",
+  "aliases": [
+   "Koine Greek"
+  ],
+  "gold_pids": [
+   10751,
+   5083
+  ],
+  "set": "neutral",
+  "bridge": "New Testament",
+  "qid": "st_neutral_0126"
+ },
+ {
+  "question": "In the Batman: Arkham series, which actor voiced the character who tries to execute Catwoman in Batman: Arkham City?",
+  "answer": "Troy Baker",
+  "aliases": [
+   "Troy Baker"
+  ],
+  "gold_pids": [
+   10148,
+   10150
+  ],
+  "set": "neutral",
+  "bridge": "Two-Face",
+  "qid": "st_neutral_0127"
+ },
+ {
+  "question": "Where was the bassist, composer, and bandleader on Mingus Three born?",
+  "answer": "Nogales, Arizona",
+  "aliases": [
+   "Nogales, Arizona"
+  ],
+  "gold_pids": [
+   948,
+   962
+  ],
+  "set": "neutral",
+  "bridge": "Charles Mingus",
+  "qid": "st_neutral_0128"
+ },
+ {
+  "question": "What was the name of the pitcher who gave up the first grand slam at the New York City stadium that is one of the ten most expensive ever built?",
+  "answer": "D\u00e1maso Marte",
+  "aliases": [
+   "D\u00e1maso Marte"
+  ],
+  "gold_pids": [
+   4178,
+   10368
+  ],
+  "set": "neutral",
+  "bridge": "Yankee Stadium",
+  "qid": "st_neutral_0129"
+ },
+ {
+  "question": "How many Pro Football Hall of Fame members does the NFL team that drafted Mark Mullaney currently have?",
+  "answer": "14",
+  "aliases": [
+   "14"
+  ],
+  "gold_pids": [
+   7988,
+   7993
+  ],
+  "set": "neutral",
+  "bridge": "Minnesota Vikings",
+  "qid": "st_neutral_0130"
+ },
+ {
+  "question": "What is the name of the main aviation hub in the city where the Bombay City Improvement Trust was created?",
+  "answer": "Chhatrapati Shivaji International Airport",
+  "aliases": [
+   "Chhatrapati Shivaji International Airport"
+  ],
+  "gold_pids": [
+   6591,
+   8224
+  ],
+  "set": "neutral",
+  "bridge": "Mumbai",
+  "qid": "st_neutral_0131"
+ },
+ {
+  "question": "Who was the second overall pick in the 2007 NBA draft, and what college did he attend?",
+  "answer": "University of Texas",
+  "aliases": [
+   "University of Texas"
+  ],
+  "gold_pids": [
+   4453,
+   5145
+  ],
+  "set": "neutral",
+  "bridge": "Kevin Durant",
+  "qid": "st_neutral_0132"
+ },
+ {
+  "question": "What is the depth of the river gorge that the Snake River flows through in the rugged area via northeastern Oregon and the rolling Palouse Hills?",
+  "answer": "7,993 feet (2,436 m)",
+  "aliases": [
+   "7,993 feet (2,436 m)"
+  ],
+  "gold_pids": [
+   7753,
+   7386
+  ],
+  "set": "neutral",
+  "bridge": "Hells Canyon",
+  "qid": "st_neutral_0133"
+ },
+ {
+  "question": "Where was the author of Elephant (stories) born?",
+  "answer": "Clatskanie, Oregon",
+  "aliases": [
+   "Clatskanie, Oregon"
+  ],
+  "gold_pids": [
+   11427,
+   8095
+  ],
+  "set": "neutral",
+  "bridge": "Raymond Carver",
+  "qid": "st_neutral_0134"
+ },
+ {
+  "question": "Which team eliminated the 2009\u201310 Oklahoma City Thunder season in the playoffs, and how many NBA championships had that team won as of 2010?",
+  "answer": "16",
+  "aliases": [
+   "16"
+  ],
+  "gold_pids": [
+   6843,
+   6844
+  ],
+  "set": "neutral",
+  "bridge": "Los Angeles Lakers",
+  "qid": "st_neutral_0135"
+ },
+ {
+  "question": "What was the birthplace of Charles Frederick II, Duke of W\u00fcrttemberg-Oels the residence of from 1657 to 1738?",
+  "answer": "the Dukes of Saxe-Merseburg",
+  "aliases": [
+   "the Dukes of Saxe-Merseburg"
+  ],
+  "gold_pids": [
+   7123,
+   5222
+  ],
+  "set": "neutral",
+  "bridge": "Merseburg",
+  "qid": "st_neutral_0136"
+ },
+ {
+  "question": "Who was the father of the singer Mats Olin, who recorded the 1967 Svensktoppen hit 'Jag tror p\u00e5 sommaren'?",
+  "answer": "Stig Olin",
+  "aliases": [
+   "Stig Olin"
+  ],
+  "gold_pids": [
+   5506,
+   5516
+  ],
+  "set": "neutral",
+  "bridge": "Stig Olin",
+  "qid": "st_neutral_0137"
+ },
+ {
+  "question": "In Back to the Future (soundtrack), a piece was composed by John Philip Sousa that shares its name with a newspaper founded on what date?",
+  "answer": "December 6, 1877",
+  "aliases": [
+   "December 6, 1877"
+  ],
+  "gold_pids": [
+   7198,
+   7152
+  ],
+  "set": "neutral",
+  "bridge": "The Washington Post",
+  "qid": "st_neutral_0138"
+ },
+ {
+  "question": "Who was the father of Mary, the mother of Jesus, according to the foreign minister who signed the Molotov\u2013Ribbentrop Pact for Germany?",
+  "answer": "Joachim",
+  "aliases": [
+   "Joachim"
+  ],
+  "gold_pids": [
+   4964,
+   5217
+  ],
+  "set": "neutral",
+  "bridge": "Joachim",
+  "qid": "st_neutral_0139"
+ },
+ {
+  "question": "Which song did the artist Arturo Tappin performed with win Record of the Year at the 1974 Grammy Awards?",
+  "answer": "Killing Me Softly with His Song",
+  "aliases": [
+   "Killing Me Softly with His Song"
+  ],
+  "gold_pids": [
+   6528,
+   2781
+  ],
+  "set": "neutral",
+  "bridge": "Roberta Flack",
+  "qid": "st_neutral_0140"
+ },
+ {
+  "question": "What is the capital city of the country where Shawn Swords was born?",
+  "answer": "Ottawa",
+  "aliases": [
+   "Ottawa"
+  ],
+  "gold_pids": [
+   8437,
+   2911
+  ],
+  "set": "neutral",
+  "bridge": "Ottawa",
+  "qid": "st_neutral_0141"
+ },
+ {
+  "question": "What is the length of the river that Orlam clans crossed to move into southern Namibia?",
+  "answer": "2,200 km",
+  "aliases": [
+   "2,200 km"
+  ],
+  "gold_pids": [
+   5617,
+   2722
+  ],
+  "set": "neutral",
+  "bridge": "Orange River",
+  "qid": "st_neutral_0142"
+ },
+ {
+  "question": "What did the U.S. government use to gradually begin supporting the French in the war that the Battle of V\u0129nh Y\u00ean was part of?",
+  "answer": "Mutual Defense Assistance Act",
+  "aliases": [
+   "Mutual Defense Assistance Act"
+  ],
+  "gold_pids": [
+   9833,
+   826
+  ],
+  "set": "neutral",
+  "bridge": "First Indochina War",
+  "qid": "st_neutral_0143"
+ },
+ {
+  "question": "According to Islamic education as described in the Madrasa passage, what is the name of the holy book of Muslims that is rooted in the teachings of Islam?",
+  "answer": "Quran",
+  "aliases": [
+   "Quran"
+  ],
+  "gold_pids": [
+   4029,
+   8782
+  ],
+  "set": "neutral",
+  "bridge": "Quran",
+  "qid": "st_neutral_0144"
+ },
+ {
+  "question": "What is the Aboriginal name of the creek on whose bank Newstead House, Brisbane is located?",
+  "answer": "Barrambin",
+  "aliases": [
+   "Barrambin"
+  ],
+  "gold_pids": [
+   5581,
+   5578
+  ],
+  "set": "neutral",
+  "bridge": "Breakfast Creek",
+  "qid": "st_neutral_0145"
+ },
+ {
+  "question": "What was the birth name of the actress who starred in The Skin of Our Teeth and was nominated for a Tony Award for Best Lead Actress in a Play in 1957?",
+  "answer": "Florence McKechnie",
+  "aliases": [
+   "Florence McKechnie"
+  ],
+  "gold_pids": [
+   4112,
+   9474
+  ],
+  "set": "neutral",
+  "bridge": "Florence Eldridge",
+  "qid": "st_neutral_0146"
+ },
+ {
+  "question": "Through how many countries does the river that the Slavs' early Byzantine-record territory bordered flow today?",
+  "answer": "10 countries",
+  "aliases": [
+   "10 countries"
+  ],
+  "gold_pids": [
+   3460,
+   7214
+  ],
+  "set": "neutral",
+  "bridge": "Danube",
+  "qid": "st_neutral_0147"
+ },
+ {
+  "question": "What rapid transit system is the Metropolitan Avenue/Lorimer Street station complex part of?",
+  "answer": "New York City Subway",
+  "aliases": [
+   "New York City Subway"
+  ],
+  "gold_pids": [
+   2043,
+   1671
+  ],
+  "set": "neutral",
+  "bridge": "New York City Subway",
+  "qid": "st_neutral_0148"
+ },
+ {
+  "question": "According to the List of Major League Baseball career hits leaders, who is the current active leader, and what MLB single-season record for hits did he set?",
+  "answer": "262",
+  "aliases": [
+   "262"
+  ],
+  "gold_pids": [
+   2081,
+   2077
+  ],
+  "set": "neutral",
+  "bridge": "Ichiro Suzuki",
+  "qid": "st_neutral_0149"
+ },
+ {
+  "question": "What award did the actress who played Emma Peel in the 1960s TV series The Avengers win in 1994?",
+  "answer": "Tony Award for Best Actress in a Play",
+  "aliases": [
+   "Tony Award for Best Actress in a Play"
+  ],
+  "gold_pids": [
+   1416,
+   9469
+  ],
+  "set": "neutral",
+  "bridge": "Diana Rigg",
+  "qid": "st_neutral_0150"
+ },
+ {
+  "question": "During the Hellenistic period, what was the date of the decisive naval battle that ended the final war of the Roman Republic and led to Augustus invading Egypt?",
+  "answer": "2 September 31 BC",
+  "aliases": [
+   "2 September 31 BC"
+  ],
+  "gold_pids": [
+   3457,
+   3871
+  ],
+  "set": "neutral",
+  "bridge": "Battle of Actium",
+  "qid": "st_neutral_0151"
+ },
+ {
+  "question": "Which people inhabited the northern third of the island group whose heritage Presbyterian denominations tracing back to it usually organize their church services around the Directory of Public Worship?",
+  "answer": "Picts",
+  "aliases": [
+   "Picts"
+  ],
+  "gold_pids": [
+   6219,
+   3456
+  ],
+  "set": "neutral",
+  "bridge": "British Isles",
+  "qid": "st_neutral_0152"
+ },
+ {
+  "question": "What is the motto of the university that hosted the first debate of the 2004 United States presidential election?",
+  "answer": "Magna est veritas",
+  "aliases": [
+   "Magna est veritas"
+  ],
+  "gold_pids": [
+   5014,
+   4226
+  ],
+  "set": "neutral",
+  "bridge": "University of Miami",
+  "qid": "st_neutral_0153"
+ },
+ {
+  "question": "What is the birth date of the player who broke the single-season on-base percentage record in 2002 according to the List of Major League Baseball career on-base percentage leaders?",
+  "answer": "July 24, 1964",
+  "aliases": [
+   "July 24, 1964"
+  ],
+  "gold_pids": [
+   2079,
+   1661
+  ],
+  "set": "neutral",
+  "bridge": "Barry Bonds",
+  "qid": "st_neutral_0154"
+ },
+ {
+  "question": "What was the name of the B-29 Superfortress that dropped the uranium-based atomic bomb on Hiroshima?",
+  "answer": "Enola Gay",
+  "aliases": [
+   "Enola Gay"
+  ],
+  "gold_pids": [
+   2235,
+   2231
+  ],
+  "set": "neutral",
+  "bridge": "Little Boy",
+  "qid": "st_neutral_0155"
+ },
+ {
+  "question": "Who plays Robin Scherbatsky in How I Met Your Mother?",
+  "answer": "Cobie Smulders",
+  "aliases": [
+   "Cobie Smulders"
+  ],
+  "gold_pids": [
+   2866,
+   4843
+  ],
+  "set": "neutral",
+  "bridge": "Cobie Smulders",
+  "qid": "st_neutral_0156"
+ },
+ {
+  "question": "Which conference does the Major League Soccer team that Didier Drogba played for in 2015 and 2016 compete in?",
+  "answer": "Eastern Conference",
+  "aliases": [
+   "Eastern Conference"
+  ],
+  "gold_pids": [
+   5709,
+   4401
+  ],
+  "set": "neutral",
+  "bridge": "Montreal Impact",
+  "qid": "st_neutral_0157"
+ },
+ {
+  "question": "What is the estimated population of the former British Empire colony that is one of the sixteen Commonwealth realms sharing Queen Elizabeth II as head of state?",
+  "answer": "391,232",
+  "aliases": [
+   "391,232"
+  ],
+  "gold_pids": [
+   8840,
+   5131
+  ],
+  "set": "neutral",
+  "bridge": "The Bahamas",
+  "qid": "st_neutral_0158"
+ },
+ {
+  "question": "In which English city was the band whose songs are covered on The Beauty of Hindsight formed?",
+  "answer": "Liverpool",
+  "aliases": [
+   "Liverpool"
+  ],
+  "gold_pids": [
+   7926,
+   5541
+  ],
+  "set": "neutral",
+  "bridge": "The Beatles",
+  "qid": "st_neutral_0159"
+ },
+ {
+  "question": "In which year were the treaties that recognized Toul's annexation to France signed?",
+  "answer": "1648",
+  "aliases": [
+   "1648"
+  ],
+  "gold_pids": [
+   805,
+   3459
+  ],
+  "set": "neutral",
+  "bridge": "Peace of Westphalia",
+  "qid": "st_neutral_0160"
+ },
+ {
+  "question": "What role did the actor who reprises his role as an older Bilbo Baggins in An Unexpected Journey and The Battle of the Five Armies play in the 2001 film From Hell?",
+  "answer": "Sir William Withey Gull",
+  "aliases": [
+   "Sir William Withey Gull"
+  ],
+  "gold_pids": [
+   7699,
+   7698
+  ],
+  "set": "neutral",
+  "bridge": "Ian Holm",
+  "qid": "st_neutral_0161"
+ },
+ {
+  "question": "According to the List of How I Met Your Mother episodes, which actress plays Ted Mosby's future wife, and when was she born?",
+  "answer": "August 16, 1985",
+  "aliases": [
+   "August 16, 1985"
+  ],
+  "gold_pids": [
+   2868,
+   4856
+  ],
+  "set": "neutral",
+  "bridge": "Cristin Milioti",
+  "qid": "st_neutral_0162"
+ },
+ {
+  "question": "What is the sovereign credit rating of the country that shares part of the Molopo River basin?",
+  "answer": "The highest sovereign credit rating in Africa",
+  "aliases": [
+   "The highest sovereign credit rating in Africa"
+  ],
+  "gold_pids": [
+   5619,
+   4511
+  ],
+  "set": "neutral",
+  "bridge": "Botswana",
+  "qid": "st_neutral_0163"
+ },
+ {
+  "question": "What is the name of the network intrusion detection system included in the second version of the antivirus program that Windows 8 brought to parity with Windows Defender?",
+  "answer": "Network Inspection System (NIS)",
+  "aliases": [
+   "Network Inspection System (NIS)"
+  ],
+  "gold_pids": [
+   5473,
+   2895
+  ],
+  "set": "neutral",
+  "bridge": "Microsoft Security Essentials",
+  "qid": "st_neutral_0164"
+ },
+ {
+  "question": "According to Tour de France records and statistics, which country has 5 stage wins and shares a 2,203-kilometre border with Uzbekistan?",
+  "answer": "Kazakhstan",
+  "aliases": [
+   "Kazakhstan"
+  ],
+  "gold_pids": [
+   10684,
+   9415
+  ],
+  "set": "neutral",
+  "bridge": "Kazakhstan",
+  "qid": "st_neutral_0165"
+ },
+ {
+  "question": "What was the name of the father of the person who argued in his 1859 book On Liberty that tyranny of the majority oppresses minority groups?",
+  "answer": "James Mill",
+  "aliases": [
+   "James Mill"
+  ],
+  "gold_pids": [
+   9357,
+   3636
+  ],
+  "set": "neutral",
+  "bridge": "John Stuart Mill",
+  "qid": "st_neutral_0166"
+ },
+ {
+  "question": "What was the birth date of the painter of Autumn Leaves (painting)?",
+  "answer": "8 June 1829",
+  "aliases": [
+   "8 June 1829"
+  ],
+  "gold_pids": [
+   10014,
+   3660
+  ],
+  "set": "neutral",
+  "bridge": "John Everett Millais",
+  "qid": "st_neutral_0167"
+ },
+ {
+  "question": "What was the sole official language of the place where John, King of England, married while he was away from England?",
+  "answer": "English",
+  "aliases": [
+   "English"
+  ],
+  "gold_pids": [
+   6587,
+   1355
+  ],
+  "set": "neutral",
+  "bridge": "Cyprus",
+  "qid": "st_neutral_0168"
+ },
+ {
+  "question": "What is the population of the province that contains Sa Th\u1ea7y District?",
+  "answer": "approximately 530,000",
+  "aliases": [
+   "approximately 530,000"
+  ],
+  "gold_pids": [
+   7757,
+   1033
+  ],
+  "set": "neutral",
+  "bridge": "Kon Tum Province",
+  "qid": "st_neutral_0169"
+ },
+ {
+  "question": "What position did the leader of the Bardoli Satyagraha serve as in the government of India?",
+  "answer": "first Deputy Prime Minister of India",
+  "aliases": [
+   "first Deputy Prime Minister of India"
+  ],
+  "gold_pids": [
+   3079,
+   882
+  ],
+  "set": "neutral",
+  "bridge": "Vallabhbhai Patel",
+  "qid": "st_neutral_0170"
+ },
+ {
+  "question": "What difficulty did the territory named alongside British America in Passage A face because of its limited land area?",
+  "answer": "over-population",
+  "aliases": [
+   "over-population"
+  ],
+  "gold_pids": [
+   5953,
+   3708
+  ],
+  "set": "neutral",
+  "bridge": "Bermuda",
+  "qid": "st_neutral_0171"
+ },
+ {
+  "question": "What is the name of the airport that serves the city where KCC Corporation is headquartered?",
+  "answer": "Incheon International Airport",
+  "aliases": [
+   "Incheon International Airport"
+  ],
+  "gold_pids": [
+   3751,
+   8235
+  ],
+  "set": "neutral",
+  "bridge": "Seoul",
+  "qid": "st_neutral_0172"
+ },
+ {
+  "question": "Who is the father of Matthieu Chedid?",
+  "answer": "Louis Chedid",
+  "aliases": [
+   "Louis Chedid"
+  ],
+  "gold_pids": [
+   5982,
+   5987
+  ],
+  "set": "neutral",
+  "bridge": "Louis Chedid",
+  "qid": "st_neutral_0173"
+ },
+ {
+  "question": "What was the cause of death of the first woman to receive a Nobel Prize, who was also the first person awarded two Nobel Prizes, as named in the List of Nobel laureates?",
+  "answer": "aplastic anemia",
+  "aliases": [
+   "aplastic anemia"
+  ],
+  "gold_pids": [
+   2329,
+   10235
+  ],
+  "set": "neutral",
+  "bridge": "Marie Curie",
+  "qid": "st_neutral_0174"
+ },
+ {
+  "question": "Who is the narrator of the British television series that shares its name with the presiding officer of the United States House of Representatives?",
+  "answer": "Jane Horrocks",
+  "aliases": [
+   "Jane Horrocks"
+  ],
+  "gold_pids": [
+   1859,
+   9385
+  ],
+  "set": "neutral",
+  "bridge": "The Speaker",
+  "qid": "st_neutral_0175"
+ },
+ {
+  "question": "Who succeeded the king whose short reign is often included in the extended definition of the Georgian era?",
+  "answer": "Victoria",
+  "aliases": [
+   "Victoria"
+  ],
+  "gold_pids": [
+   8036,
+   10867
+  ],
+  "set": "neutral",
+  "bridge": "William IV",
+  "qid": "st_neutral_0176"
+ },
+ {
+  "question": "What is the birth date of the person who wrote and recorded 'Till dom ensamma' on the 1991 album Dr. Space dagbok?",
+  "answer": "11 September 1962",
+  "aliases": [
+   "11 September 1962"
+  ],
+  "gold_pids": [
+   184,
+   192
+  ],
+  "set": "neutral",
+  "bridge": "Mauro Scocco",
+  "qid": "st_neutral_0177"
+ },
+ {
+  "question": "What was the name of the school that Evelyn Einstein's alleged biological father attended in Munich from age 5?",
+  "answer": "a Catholic elementary school",
+  "aliases": [
+   "a Catholic elementary school"
+  ],
+  "gold_pids": [
+   5212,
+   9150
+  ],
+  "set": "neutral",
+  "bridge": "Albert Einstein",
+  "qid": "st_neutral_0178"
+ },
+ {
+  "question": "What is the seat of the administrative district that contains the village of Bondary?",
+  "answer": "Micha\u0142owo",
+  "aliases": [
+   "Micha\u0142owo"
+  ],
+  "gold_pids": [
+   6369,
+   3235
+  ],
+  "set": "neutral",
+  "bridge": "Gmina Micha\u0142owo",
+  "qid": "st_neutral_0179"
+ },
+ {
+  "question": "What is the term length of the office held by the person who honoured Vishwanath Jadhav in 1952?",
+  "answer": "Five years",
+  "aliases": [
+   "Five years"
+  ],
+  "gold_pids": [
+   3307,
+   3309
+  ],
+  "set": "neutral",
+  "bridge": "President of India",
+  "qid": "st_neutral_0180"
+ },
+ {
+  "question": "How many men's singles Grand Slam finals has the winner of the 2017 Wimbledon Championships \u2013 Men's Singles reached in his career?",
+  "answer": "30",
+  "aliases": [
+   "30"
+  ],
+  "gold_pids": [
+   10381,
+   10379
+  ],
+  "set": "neutral",
+  "bridge": "Roger Federer",
+  "qid": "st_neutral_0181"
+ },
+ {
+  "question": "In which season did thirteen Premier Division clubs from the league that Chasetown was a member of during its 2007\u201308 FA Cup run join the newly formed Alliance Premier League?",
+  "answer": "1979\u201380",
+  "aliases": [
+   "1979\u201380"
+  ],
+  "gold_pids": [
+   11255,
+   5801
+  ],
+  "set": "neutral",
+  "bridge": "Southern Football League",
+  "qid": "st_neutral_0182"
+ },
+ {
+  "question": "In Germany, between which two positions does the title held by Fidelia Njeze before she became Minister of Aviation rank?",
+  "answer": "Between a Secretary of State and a Federal Minister",
+  "aliases": [
+   "Between a Secretary of State and a Federal Minister"
+  ],
+  "gold_pids": [
+   669,
+   9176
+  ],
+  "set": "neutral",
+  "bridge": "Minister of State",
+  "qid": "st_neutral_0183"
+ },
+ {
+  "question": "In what year was the novel that is the second film in the series to which The Bourne Legacy (film) belongs first published?",
+  "answer": "1986",
+  "aliases": [
+   "1986"
+  ],
+  "gold_pids": [
+   3609,
+   3616
+  ],
+  "set": "neutral",
+  "bridge": "The Bourne Supremacy",
+  "qid": "st_neutral_0184"
+ },
+ {
+  "question": "According to the List of The Young and the Restless cast members, who holds the record for the series' longest-running cast member, and what was her position on the all-time list of longest-serving soap opera actors in the United States at the time of her death?",
+  "answer": "Eighth",
+  "aliases": [
+   "Eighth"
+  ],
+  "gold_pids": [
+   3691,
+   10831
+  ],
+  "set": "neutral",
+  "bridge": "Jeanne Cooper",
+  "qid": "st_neutral_0185"
+ },
+ {
+  "question": "What did the son of Dom Jo\u00e3o VI proclaim in 1822 for the European seaborne empire that grew from the spice trade?",
+  "answer": "the independence of Brazil",
+  "aliases": [
+   "the independence of Brazil"
+  ],
+  "gold_pids": [
+   480,
+   187
+  ],
+  "set": "neutral",
+  "bridge": "Portuguese Empire",
+  "qid": "st_neutral_0186"
+ },
+ {
+  "question": "On which TV show did the actor who plays Justin Russo on List of Wizards of Waverly Place have a recurring role as Ted's future son?",
+  "answer": "How I Met Your Mother",
+  "aliases": [
+   "How I Met Your Mother"
+  ],
+  "gold_pids": [
+   10822,
+   4852
+  ],
+  "set": "neutral",
+  "bridge": "David Henrie",
+  "qid": "st_neutral_0187"
+ },
+ {
+  "question": "What were the North American colonies that fought against New France in the French and Indian War formally known as until 1776?",
+  "answer": "British America and the British West Indies",
+  "aliases": [
+   "British America and the British West Indies"
+  ],
+  "gold_pids": [
+   4868,
+   5953
+  ],
+  "set": "neutral",
+  "bridge": "British America",
+  "qid": "st_neutral_0188"
+ },
+ {
+  "question": "What was the territorial capital that was replaced by the city where the Utah Jazz play their home games?",
+  "answer": "Fillmore",
+  "aliases": [
+   "Fillmore"
+  ],
+  "gold_pids": [
+   3648,
+   2444
+  ],
+  "set": "neutral",
+  "bridge": "Salt Lake City",
+  "qid": "st_neutral_0189"
+ },
+ {
+  "question": "What was the maximum sustained wind speed of the hurricane that made landfall in Florida in 2005, as mentioned in the 2016 Atlantic hurricane season article?",
+  "answer": "185 miles per hour (298 km/h)",
+  "aliases": [
+   "185 miles per hour (298 km/h)"
+  ],
+  "gold_pids": [
+   10439,
+   10436
+  ],
+  "set": "neutral",
+  "bridge": "Hurricane Wilma",
+  "qid": "st_neutral_0190"
+ },
+ {
+  "question": "In which city are the Big Three born and raised on the show where Ryan Michelle Bathe played Yvette in Season 1?",
+  "answer": "Pittsburgh",
+  "aliases": [
+   "Pittsburgh"
+  ],
+  "gold_pids": [
+   3695,
+   2852
+  ],
+  "set": "neutral",
+  "bridge": "This Is Us",
+  "qid": "st_neutral_0191"
+ },
+ {
+  "question": "In which city was the girl group that Beyonc\u00e9 was a member of, and with which she sold 60 million records, formed?",
+  "answer": "Houston, Texas",
+  "aliases": [
+   "Houston, Texas"
+  ],
+  "gold_pids": [
+   7404,
+   5344
+  ],
+  "set": "neutral",
+  "bridge": "Destiny's Child",
+  "qid": "st_neutral_0192"
+ },
+ {
+  "question": "In what year did the first Triangular Debate of Harvard, Yale, and Princeton take place at the university where the Marshall College chase scene in Indiana Jones and the Kingdom of the Crystal Skull was filmed?",
+  "answer": "1909",
+  "aliases": [
+   "1909"
+  ],
+  "gold_pids": [
+   6327,
+   5004
+  ],
+  "set": "neutral",
+  "bridge": "Yale University",
+  "qid": "st_neutral_0193"
+ },
+ {
+  "question": "What was the Dutch settlement that became New York City designated as in 1625?",
+  "answer": "the capital of the province",
+  "aliases": [
+   "the capital of the province"
+  ],
+  "gold_pids": [
+   11307,
+   11302
+  ],
+  "set": "neutral",
+  "bridge": "New Amsterdam",
+  "qid": "st_neutral_0194"
+ },
+ {
+  "question": "What record number of NBA Most Valuable Player awards did the player for whom Brian Winters was traded win?",
+  "answer": "six",
+  "aliases": [
+   "six"
+  ],
+  "gold_pids": [
+   6836,
+   5147
+  ],
+  "set": "neutral",
+  "bridge": "Kareem Abdul-Jabbar",
+  "qid": "st_neutral_0195"
+ },
+ {
+  "question": "Which album did the harmonica player featured on John Lee Hooker's Never Get Out of These Blues Alive record in London in 1979 for Kicking Mule Records?",
+  "answer": "The Harmonica According to Charlie Musselwhite",
+  "aliases": [
+   "The Harmonica According to Charlie Musselwhite"
+  ],
+  "gold_pids": [
+   9500,
+   10323
+  ],
+  "set": "neutral",
+  "bridge": "Charlie Musselwhite",
+  "qid": "st_neutral_0196"
+ },
+ {
+  "question": "What is the capital of the governorate that borders Amman Governorate to the north and north east?",
+  "answer": "Zarqa City",
+  "aliases": [
+   "Zarqa City"
+  ],
+  "gold_pids": [
+   11502,
+   1929
+  ],
+  "set": "neutral",
+  "bridge": "Zarqa Governorate",
+  "qid": "st_neutral_0197"
+ },
+ {
+  "question": "What did the event that brought peace between the Netherlands and England during the British Empire's colonial rivalry permanently end any chance of in England?",
+  "answer": "Catholicism becoming re-established in England",
+  "aliases": [
+   "Catholicism becoming re-established in England"
+  ],
+  "gold_pids": [
+   6821,
+   2691
+  ],
+  "set": "neutral",
+  "bridge": "Glorious Revolution",
+  "qid": "st_neutral_0198"
+ },
+ {
+  "question": "What position did the current Chief Justice of the United States hold on his high school football team?",
+  "answer": "captain",
+  "aliases": [
+   "captain"
+  ],
+  "gold_pids": [
+   3938,
+   10730
+  ],
+  "set": "neutral",
+  "bridge": "John Roberts",
+  "qid": "st_neutral_0199"
+ },
+ {
+  "question": "Who played Sabrina Duncan in the TV program produced by Aaron Spelling that aired from 1976 to 1981?",
+  "answer": "Kate Jackson",
+  "aliases": [
+   "Kate Jackson"
+  ],
+  "gold_pids": [
+   990,
+   6256
+  ],
+  "set": "neutral",
+  "bridge": "Charlie's Angels",
+  "qid": "st_neutral_0200"
+ },
+ {
+  "question": "How many aircrew were killed during the heavy fighting that ate up most of Fighter Command's resources before The Blitz?",
+  "answer": "1,542",
+  "aliases": [
+   "1,542"
+  ],
+  "gold_pids": [
+   8439,
+   10755
+  ],
+  "set": "neutral",
+  "bridge": "Battle of Britain",
+  "qid": "st_neutral_0201"
+ },
+ {
+  "question": "What did Ina Coolbrith's stepfather publish when he was twenty-four?",
+  "answer": "The Book of Mormon",
+  "aliases": [
+   "The Book of Mormon"
+  ],
+  "gold_pids": [
+   10456,
+   2443
+  ],
+  "set": "neutral",
+  "bridge": "Joseph Smith",
+  "qid": "st_neutral_0202"
+ },
+ {
+  "question": "Which U.S. president added two side agreements to the trade agreement that John Kerry supported?",
+  "answer": "Bill Clinton",
+  "aliases": [
+   "Bill Clinton"
+  ],
+  "gold_pids": [
+   3173,
+   9452
+  ],
+  "set": "neutral",
+  "bridge": "North American Free Trade Agreement",
+  "qid": "st_neutral_0203"
+ },
+ {
+  "question": "Who composed the national anthem that the Constituent Assembly of India adopted on 24 January 1950?",
+  "answer": "Rabindranath Tagore",
+  "aliases": [
+   "Rabindranath Tagore"
+  ],
+  "gold_pids": [
+   8064,
+   2299
+  ],
+  "set": "neutral",
+  "bridge": "Jana Gana Mana",
+  "qid": "st_neutral_0204"
+ },
+ {
+  "question": "What is the county seat of the North Korean county that the Linjiang Yalu River Bridge connects to?",
+  "answer": "Chunggang \u016dp",
+  "aliases": [
+   "Chunggang \u016dp"
+  ],
+  "gold_pids": [
+   3743,
+   3727
+  ],
+  "set": "neutral",
+  "bridge": "Chunggang County",
+  "qid": "st_neutral_0205"
+ },
+ {
+  "question": "Which county is immediately north of London and is the county where Ye Olde Fighting Cocks, the oldest pub in England, is located?",
+  "answer": "Hertfordshire",
+  "aliases": [
+   "Hertfordshire"
+  ],
+  "gold_pids": [
+   2538,
+   628
+  ],
+  "set": "neutral",
+  "bridge": "Hertfordshire",
+  "qid": "st_neutral_0206"
+ },
+ {
+  "question": "Who was the director of the Los Alamos Laboratory that designed the bombs for the research and development undertaking during World War II that John von Neumann was an eyewitness participant in?",
+  "answer": "Robert Oppenheimer",
+  "aliases": [
+   "Robert Oppenheimer"
+  ],
+  "gold_pids": [
+   2246,
+   2244
+  ],
+  "set": "neutral",
+  "bridge": "Manhattan Project",
+  "qid": "st_neutral_0207"
+ },
+ {
+  "question": "Where did the artist who painted Scene in the Northwest: Portrait of John Henry Lefroy grow up?",
+  "answer": "Toronto (then known as York)",
+  "aliases": [
+   "Toronto (then known as York)"
+  ],
+  "gold_pids": [
+   9632,
+   9619
+  ],
+  "set": "neutral",
+  "bridge": "Paul Kane",
+  "qid": "st_neutral_0208"
+ },
+ {
+  "question": "How many teams are in the league that the BC Lions compete in?",
+  "answer": "Nine",
+  "aliases": [
+   "Nine"
+  ],
+  "gold_pids": [
+   5442,
+   4183
+  ],
+  "set": "neutral",
+  "bridge": "Canadian Football League",
+  "qid": "st_neutral_0209"
+ },
+ {
+  "question": "What is the name of the bay that Hobcaw Barony lies between, along with the Atlantic Ocean?",
+  "answer": "Winyah Bay",
+  "aliases": [
+   "Winyah Bay"
+  ],
+  "gold_pids": [
+   11390,
+   11391
+  ],
+  "set": "neutral",
+  "bridge": "Winyah Bay",
+  "qid": "st_neutral_0210"
+ },
+ {
+  "question": "In The Godfather Part II, who portrays the young version of the character whose journey from Sicilian childhood to the founding of his family enterprise in New York City is shown?",
+  "answer": "Robert De Niro",
+  "aliases": [
+   "Robert De Niro"
+  ],
+  "gold_pids": [
+   599,
+   597
+  ],
+  "set": "neutral",
+  "bridge": "Vito Corleone",
+  "qid": "st_neutral_0211"
+ },
+ {
+  "question": "In which English county was the author of The Age of Reason born?",
+  "answer": "Norfolk",
+  "aliases": [
+   "Norfolk"
+  ],
+  "gold_pids": [
+   5067,
+   5084
+  ],
+  "set": "neutral",
+  "bridge": "Thomas Paine",
+  "qid": "st_neutral_0212"
+ },
+ {
+  "question": "What are the islands of which Flounder Island is the largest?",
+  "answer": "A group of small islands lying in the northern part of the entrance to Holtedahl Bay, off the west coast of Graham Land, Antarctica.",
+  "aliases": [
+   "A group of small islands lying in the northern part of the entrance to Holtedahl Bay, off the west coast of Graham Land, Antarctica."
+  ],
+  "gold_pids": [
+   4723,
+   6850
+  ],
+  "set": "neutral",
+  "bridge": "Fish Islands",
+  "qid": "st_neutral_0213"
+ },
+ {
+  "question": "What is the birth date of the actor who appeared in Grace and Frankie as Grace's love interest in the second season?",
+  "answer": "August 9, 1944",
+  "aliases": [
+   "August 9, 1944"
+  ],
+  "gold_pids": [
+   5322,
+   11173
+  ],
+  "set": "neutral",
+  "bridge": "Sam Elliott",
+  "qid": "st_neutral_0214"
+ },
+ {
+  "question": "During the German Revolution of 1918\u201319, what right-wing paramilitary militias did the government cooperate with against leftist uprisings?",
+  "answer": "Freikorps",
+  "aliases": [
+   "Freikorps"
+  ],
+  "gold_pids": [
+   10883,
+   3839
+  ],
+  "set": "neutral",
+  "bridge": "Freikorps",
+  "qid": "st_neutral_0215"
+ },
+ {
+  "question": "What was the estimated Jewish population of the country where Claudia Cardinale was born in 1948?",
+  "answer": "105,000",
+  "aliases": [
+   "105,000"
+  ],
+  "gold_pids": [
+   852,
+   8075
+  ],
+  "set": "neutral",
+  "bridge": "Tunisia",
+  "qid": "st_neutral_0216"
+ },
+ {
+  "question": "During the Korean War, what was the name of the only bridge left standing across the river from which food, ammunition, and mat\u00e9riel were carried nightly to the PVA battle lines?",
+  "answer": "Sino-Korean Friendship Bridge",
+  "aliases": [
+   "Sino-Korean Friendship Bridge"
+  ],
+  "gold_pids": [
+   3745,
+   3732
+  ],
+  "set": "neutral",
+  "bridge": "Yalu River",
+  "qid": "st_neutral_0217"
+ },
+ {
+  "question": "What was the first single released by the group that sang the first line of the 2014 version of \"Do They Know It's Christmas?\" after one of its members departed?",
+  "answer": "Drag Me Down",
+  "aliases": [
+   "Drag Me Down"
+  ],
+  "gold_pids": [
+   9764,
+   6314
+  ],
+  "set": "neutral",
+  "bridge": "One Direction",
+  "qid": "st_neutral_0218"
+ },
+ {
+  "question": "Who confirmed the discovery of gold in March 1848 during the event that passage A associates with the popularization of the term 'Kangaroo court'?",
+  "answer": "Samuel Brannan",
+  "aliases": [
+   "Samuel Brannan"
+  ],
+  "gold_pids": [
+   9878,
+   5097
+  ],
+  "set": "neutral",
+  "bridge": "California Gold Rush",
+  "qid": "st_neutral_0219"
+ },
+ {
+  "question": "What is the birth date of the actress who appears in Batman v Superman: Dawn of Justice and is known for both comedic and dramatic performances?",
+  "answer": "August 20, 1974",
+  "aliases": [
+   "August 20, 1974"
+  ],
+  "gold_pids": [
+   10055,
+   3475
+  ],
+  "set": "neutral",
+  "bridge": "Amy Adams",
+  "qid": "st_neutral_0220"
+ },
+ {
+  "question": "In Gone with the Wind (film), who is the man that Scarlett O'Hara is obsessed with and who is married to his cousin Melanie Hamilton?",
+  "answer": "Ashley Wilkes",
+  "aliases": [
+   "Ashley Wilkes"
+  ],
+  "gold_pids": [
+   9515,
+   9911
+  ],
+  "set": "neutral",
+  "bridge": "Ashley Wilkes",
+  "qid": "st_neutral_0221"
+ },
+ {
+  "question": "What position did the person who discovered the neutron hold at Gonville and Caius College?",
+  "answer": "Master",
+  "aliases": [
+   "Master"
+  ],
+  "gold_pids": [
+   8856,
+   8860
+  ],
+  "set": "neutral",
+  "bridge": "James Chadwick",
+  "qid": "st_neutral_0222"
+ },
+ {
+  "question": "What is the name of the Russian composer after whom the peninsula immediately west of Ceres Nunataks is named?",
+  "answer": "Dmitri Shostakovich",
+  "aliases": [
+   "Dmitri Shostakovich"
+  ],
+  "gold_pids": [
+   2878,
+   5245
+  ],
+  "set": "neutral",
+  "bridge": "Shostakovich Peninsula",
+  "qid": "st_neutral_0223"
+ },
+ {
+  "question": "What is the capital of the Caribbean territory that is listed as a leading foreign holder of US Treasury securities in the National debt of the United States?",
+  "answer": "George Town",
+  "aliases": [
+   "George Town"
+  ],
+  "gold_pids": [
+   9926,
+   6068
+  ],
+  "set": "neutral",
+  "bridge": "Cayman Islands",
+  "qid": "st_neutral_0224"
+ },
+ {
+  "question": "What certification did the album that preceded Back of My Mind receive from the RIAA?",
+  "answer": "Gold",
+  "aliases": [
+   "Gold"
+  ],
+  "gold_pids": [
+   2606,
+   2600
+  ],
+  "set": "neutral",
+  "bridge": "Another Page",
+  "qid": "st_neutral_0225"
+ },
+ {
+  "question": "In what year was the territory that The World's Billionaires excludes from China's billionaire count returned to China?",
+  "answer": "1999",
+  "aliases": [
+   "1999"
+  ],
+  "gold_pids": [
+   3482,
+   3224
+  ],
+  "set": "neutral",
+  "bridge": "Macau",
+  "qid": "st_neutral_0226"
+ },
+ {
+  "question": "Who appoints the justices of the Supreme Court of India, the country whose Ministry of Health & Family Welfare established the National Institute of Ayurveda?",
+  "answer": "The president, on the advice of the Chief Justice of India",
+  "aliases": [
+   "The president, on the advice of the Chief Justice of India"
+  ],
+  "gold_pids": [
+   10963,
+   3941
+  ],
+  "set": "neutral",
+  "bridge": "Government of India",
+  "qid": "st_neutral_0227"
+ },
+ {
+  "question": "Between which centuries did the empire that ended classical Sumer reach its political peak?",
+  "answer": "the 24th and 22nd centuries BC",
+  "aliases": [
+   "the 24th and 22nd centuries BC"
+  ],
+  "gold_pids": [
+   9189,
+   9192
+  ],
+  "set": "neutral",
+  "bridge": "Akkadian Empire",
+  "qid": "st_neutral_0228"
+ },
+ {
+  "question": "What is the capital city of the Italian region that contains Squinzano?",
+  "answer": "Bari",
+  "aliases": [
+   "Bari"
+  ],
+  "gold_pids": [
+   1190,
+   8959
+  ],
+  "set": "neutral",
+  "bridge": "Apulia",
+  "qid": "st_neutral_0229"
+ },
+ {
+  "question": "Who is the longest-serving female character in the soap opera that Tanya Branning appears in?",
+  "answer": "Dot Cotton",
+  "aliases": [
+   "Dot Cotton"
+  ],
+  "gold_pids": [
+   11227,
+   4803
+  ],
+  "set": "neutral",
+  "bridge": "EastEnders",
+  "qid": "st_neutral_0230"
+ },
+ {
+  "question": "What network did the show hosted by Bill Maher that Tim Long wrote for premiere on in 1993?",
+  "answer": "Comedy Central",
+  "aliases": [
+   "Comedy Central"
+  ],
+  "gold_pids": [
+   6178,
+   6171
+  ],
+  "set": "neutral",
+  "bridge": "Politically Incorrect",
+  "qid": "st_neutral_0231"
+ },
+ {
+  "question": "In the Roman Republic, the author of the Aeneid was later interpreted by Christian thinkers as predicting whose birth?",
+  "answer": "Jesus' birth",
+  "aliases": [
+   "Jesus' birth"
+  ],
+  "gold_pids": [
+   5069,
+   11183
+  ],
+  "set": "neutral",
+  "bridge": "Virgil",
+  "qid": "st_neutral_0232"
+ },
+ {
+  "question": "What is the combined area of the Atlantic archipelago that Portugal discovered and that is named in Passage A?",
+  "answer": "slightly over 4,000 square kilometres (1,500 sq mi)",
+  "aliases": [
+   "slightly over 4,000 square kilometres (1,500 sq mi)"
+  ],
+  "gold_pids": [
+   479,
+   778
+  ],
+  "set": "neutral",
+  "bridge": "Cape Verde",
+  "qid": "st_neutral_0233"
+ },
+ {
+  "question": "What was the earliest charter granted to the city where Robert Walmsley was born?",
+  "answer": "1179",
+  "aliases": [
+   "1179"
+  ],
+  "gold_pids": [
+   917,
+   10197
+  ],
+  "set": "neutral",
+  "bridge": "Aberdeen",
+  "qid": "st_neutral_0234"
+ },
+ {
+  "question": "What song did the popular genre musician with significant classical training mentioned in Classical music record a live single of in Australia only?",
+  "answer": "Christmas in Fallujah",
+  "aliases": [
+   "Christmas in Fallujah"
+  ],
+  "gold_pids": [
+   379,
+   5636
+  ],
+  "set": "neutral",
+  "bridge": "Billy Joel",
+  "qid": "st_neutral_0235"
+ },
+ {
+  "question": "In what year was the New York City political organization that fell after eighty years of political dominance founded?",
+  "answer": "1786",
+  "aliases": [
+   "1786"
+  ],
+  "gold_pids": [
+   5572,
+   9162
+  ],
+  "set": "neutral",
+  "bridge": "Tammany Hall",
+  "qid": "st_neutral_0236"
+ },
+ {
+  "question": "What was the first flagship sedan sold under the Acura nameplate before it was renamed as the Acura RL?",
+  "answer": "Acura Legend",
+  "aliases": [
+   "Acura Legend"
+  ],
+  "gold_pids": [
+   1643,
+   1638
+  ],
+  "set": "neutral",
+  "bridge": "Acura Legend",
+  "qid": "st_neutral_0237"
+ },
+ {
+  "question": "What sea connects to the Atlantic Ocean through the English Channel?",
+  "answer": "North Sea",
+  "aliases": [
+   "North Sea"
+  ],
+  "gold_pids": [
+   10153,
+   5689
+  ],
+  "set": "neutral",
+  "bridge": "North Sea",
+  "qid": "st_neutral_0238"
+ },
+ {
+  "question": "What does the acronym in the name of the postal code system serving Mountain View, Colorado stand for?",
+  "answer": "Zone Improvement Plan",
+  "aliases": [
+   "Zone Improvement Plan"
+  ],
+  "gold_pids": [
+   9334,
+   5242
+  ],
+  "set": "neutral",
+  "bridge": "ZIP Code",
+  "qid": "st_neutral_0239"
+ },
+ {
+  "question": "In Rudolph the Red-Nosed Reindeer, where does Rudolph return home to, and what is the northernmost point on Earth that lies at the center of the Northern Hemisphere?",
+  "answer": "The North Pole is the northernmost point on Earth and lies at the center of the Northern Hemisphere.",
+  "aliases": [
+   "The North Pole is the northernmost point on Earth and lies at the center of the Northern Hemisphere."
+  ],
+  "gold_pids": [
+   8283,
+   8285
+  ],
+  "set": "neutral",
+  "bridge": "North Pole",
+  "qid": "st_neutral_0240"
+ },
+ {
+  "question": "Which company operates the railway loop line that circles the center of downtown Tokyo?",
+  "answer": "East Japan Railway Company (JR East)",
+  "aliases": [
+   "East Japan Railway Company (JR East)"
+  ],
+  "gold_pids": [
+   1687,
+   1698
+  ],
+  "set": "neutral",
+  "bridge": "Yamanote Line",
+  "qid": "st_neutral_0241"
+ },
+ {
+  "question": "What was the estimated population on August 9, 1945 of the city where Every Little Thing's acoustic concert for 'Azure Moon' was held?",
+  "answer": "263,000",
+  "aliases": [
+   "263,000"
+  ],
+  "gold_pids": [
+   6882,
+   10403
+  ],
+  "set": "neutral",
+  "bridge": "Nagasaki",
+  "qid": "st_neutral_0242"
+ },
+ {
+  "question": "What logo is painted on the field at the dead center of the 50-yard line at the home stadium of the New England Patriots?",
+  "answer": "Flying Elvis",
+  "aliases": [
+   "Flying Elvis"
+  ],
+  "gold_pids": [
+   10371,
+   10559
+  ],
+  "set": "neutral",
+  "bridge": "Gillette Stadium",
+  "qid": "st_neutral_0243"
+ },
+ {
+  "question": "What position did the album that Live from Austin, TX (Eric Johnson album) says launched Eric Johnson to fame reach on the U.S. Billboard 200?",
+  "answer": "No. 67",
+  "aliases": [
+   "No. 67"
+  ],
+  "gold_pids": [
+   5356,
+   5355
+  ],
+  "set": "neutral",
+  "bridge": "Ah Via Musicom",
+  "qid": "st_neutral_0244"
+ },
+ {
+  "question": "What type of government agency is the organization that has used ZIP Codes since 1963?",
+  "answer": "An independent agency of the United States federal government",
+  "aliases": [
+   "An independent agency of the United States federal government"
+  ],
+  "gold_pids": [
+   5242,
+   5226
+  ],
+  "set": "neutral",
+  "bridge": "United States Postal Service",
+  "qid": "st_neutral_0245"
+ },
+ {
+  "question": "In which city is the museum that houses Fatata te Miti (By the Sea) located?",
+  "answer": "Washington, D.C.",
+  "aliases": [
+   "Washington, D.C."
+  ],
+  "gold_pids": [
+   5905,
+   5910
+  ],
+  "set": "neutral",
+  "bridge": "National Gallery of Art",
+  "qid": "st_neutral_0246"
+ },
+ {
+  "question": "What years was the newspaper that merged with the Nieuwsblad van het Noorden and the Groninger Dagblad in 2002 published?",
+  "answer": "1991 to 2002",
+  "aliases": [
+   "1991 to 2002"
+  ],
+  "gold_pids": [
+   7454,
+   7450
+  ],
+  "set": "neutral",
+  "bridge": "Drentse Courant",
+  "qid": "st_neutral_0247"
+ },
+ {
+  "question": "What name was first used for the papal enclave within Rome where St. Peter's Basilica is located?",
+  "answer": "Vatican City",
+  "aliases": [
+   "Vatican City"
+  ],
+  "gold_pids": [
+   286,
+   2803
+  ],
+  "set": "neutral",
+  "bridge": "Vatican City",
+  "qid": "st_neutral_0248"
+ },
+ {
+  "question": "What is the capital of the country where one proposed most distant source of the Nile emerges?",
+  "answer": "Gitega",
+  "aliases": [
+   "Gitega"
+  ],
+  "gold_pids": [
+   7299,
+   9458
+  ],
+  "set": "neutral",
+  "bridge": "Burundi",
+  "qid": "st_neutral_0249"
+ },
+ {
+  "question": "What position did the player who hit the first Yankee home run at the new Yankee Stadium play?",
+  "answer": "catcher",
+  "aliases": [
+   "catcher"
+  ],
+  "gold_pids": [
+   10368,
+   10370
+  ],
+  "set": "neutral",
+  "bridge": "Jorge Posada",
+  "qid": "st_neutral_0250"
+ },
+ {
+  "question": "What was the nationality of the philosopher who wrote one of the first phenomenological essays on the essence and meaning of empathy and was influenced by Theodor Lipps?",
+  "answer": "German",
+  "aliases": [
+   "German"
+  ],
+  "gold_pids": [
+   8763,
+   9014
+  ],
+  "set": "neutral",
+  "bridge": "Moritz Geiger",
+  "qid": "st_neutral_0251"
+ },
+ {
+  "question": "How many judge positions does the successor of the Permanent Court of International Justice have?",
+  "answer": "15",
+  "aliases": [
+   "15"
+  ],
+  "gold_pids": [
+   9936,
+   9927
+  ],
+  "set": "neutral",
+  "bridge": "International Court of Justice",
+  "qid": "st_neutral_0252"
+ },
+ {
+  "question": "What was the former name of the record label that released \"Let's Don't Call It a Night\"?",
+  "answer": "BNA Entertainment",
+  "aliases": [
+   "BNA Entertainment"
+  ],
+  "gold_pids": [
+   6764,
+   2631
+  ],
+  "set": "neutral",
+  "bridge": "BNA Records",
+  "qid": "st_neutral_0253"
+ },
+ {
+  "question": "What is the name of the character played by Elisabeth Shue in the 1995 film for which she was nominated for an Academy Award?",
+  "answer": "a pretty but hardened prostitute",
+  "aliases": [
+   "a pretty but hardened prostitute"
+  ],
+  "gold_pids": [
+   6555,
+   8468
+  ],
+  "set": "neutral",
+  "bridge": "Leaving Las Vegas",
+  "qid": "st_neutral_0254"
+ },
+ {
+  "question": "What is the largest island in the Fish Islands, which lie west of the group called The Minnows?",
+  "answer": "Flounder Island",
+  "aliases": [
+   "Flounder Island"
+  ],
+  "gold_pids": [
+   4711,
+   4723
+  ],
+  "set": "neutral",
+  "bridge": "Flounder Island",
+  "qid": "st_neutral_0255"
+ },
+ {
+  "question": "What is the only South American nation in which English is the official language, given that Timehri is a town located 41 kilometers south of its capital?",
+  "answer": "Guyana",
+  "aliases": [
+   "Guyana"
+  ],
+  "gold_pids": [
+   7528,
+   1587
+  ],
+  "set": "neutral",
+  "bridge": "Guyana",
+  "qid": "st_neutral_0256"
+ },
+ {
+  "question": "According to the History of Australia, who was the Dutch navigator that made the first known European landing in Australia, and what was the name of the ship he sailed on?",
+  "answer": "Duyfken",
+  "aliases": [
+   "Duyfken"
+  ],
+  "gold_pids": [
+   478,
+   465
+  ],
+  "set": "neutral",
+  "bridge": "Willem Janszoon",
+  "qid": "st_neutral_0257"
+ },
+ {
+  "question": "What was the home field of the Green Bay Packers renamed in memory of Curly Lambeau?",
+  "answer": "Lambeau Field",
+  "aliases": [
+   "Lambeau Field"
+  ],
+  "gold_pids": [
+   3649,
+   5818
+  ],
+  "set": "neutral",
+  "bridge": "Lambeau Field",
+  "qid": "st_neutral_0258"
+ },
+ {
+  "question": "During which years did the movement that Anhua Gao's family was protected from the worst excesses of take place?",
+  "answer": "1966 until 1976",
+  "aliases": [
+   "1966 until 1976"
+  ],
+  "gold_pids": [
+   5813,
+   8562
+  ],
+  "set": "neutral",
+  "bridge": "Cultural Revolution",
+  "qid": "st_neutral_0259"
+ },
+ {
+  "question": "What cable television operator did the company that ultimately owns MSNBC acquire in 2002?",
+  "answer": "AT&T Broadband",
+  "aliases": [
+   "AT&T Broadband"
+  ],
+  "gold_pids": [
+   9393,
+   6543
+  ],
+  "set": "neutral",
+  "bridge": "Comcast",
+  "qid": "st_neutral_0260"
+ },
+ {
+  "question": "Who portrays the younger version of the character Ian Holm plays as an older figure in The Hobbit film series?",
+  "answer": "Martin Freeman",
+  "aliases": [
+   "Martin Freeman"
+  ],
+  "gold_pids": [
+   7698,
+   7699
+  ],
+  "set": "neutral",
+  "bridge": "Bilbo Baggins",
+  "qid": "st_neutral_0261"
+ },
+ {
+  "question": "What is the administrative center of the oblast that contains Andrey Shumilin's birthplace?",
+  "answer": "Kaliningrad",
+  "aliases": [
+   "Kaliningrad"
+  ],
+  "gold_pids": [
+   8409,
+   4538
+  ],
+  "set": "neutral",
+  "bridge": "Kaliningrad",
+  "qid": "st_neutral_0262"
+ },
+ {
+  "question": "What was the first release date of the game that Yoshi's Woolly World was the first home console Yoshi title since?",
+  "answer": "December 1997",
+  "aliases": [
+   "December 1997"
+  ],
+  "gold_pids": [
+   4833,
+   4823
+  ],
+  "set": "neutral",
+  "bridge": "Yoshi's Story",
+  "qid": "st_neutral_0263"
+ },
+ {
+  "question": "What is the capital and largest city of the territory whose peace and security the United Nations Security Council Resolution 1264 authorized a multinational force to restore?",
+  "answer": "Dili",
+  "aliases": [
+   "Dili"
+  ],
+  "gold_pids": [
+   752,
+   762
+  ],
+  "set": "neutral",
+  "bridge": "East Timor",
+  "qid": "st_neutral_0264"
+ },
+ {
+  "question": "What are the initials that the record label for Study in Brown phonetically spells?",
+  "answer": "MRC",
+  "aliases": [
+   "MRC"
+  ],
+  "gold_pids": [
+   2524,
+   927
+  ],
+  "set": "neutral",
+  "bridge": "EmArcy Records",
+  "qid": "st_neutral_0265"
+ },
+ {
+  "question": "What was the name of the city where Raatbek Sanatbayev died before it was renamed Frunze?",
+  "answer": "Pishpek",
+  "aliases": [
+   "Pishpek"
+  ],
+  "gold_pids": [
+   10395,
+   10279
+  ],
+  "set": "neutral",
+  "bridge": "Bishkek",
+  "qid": "st_neutral_0266"
+ },
+ {
+  "question": "How many times has Marilou Berry's mother been nominated for C\u00e9sar Awards?",
+  "answer": "seven times",
+  "aliases": [
+   "seven times"
+  ],
+  "gold_pids": [
+   2016,
+   11485
+  ],
+  "set": "neutral",
+  "bridge": "Josiane Balasko",
+  "qid": "st_neutral_0267"
+ },
+ {
+  "question": "What is the real name of the actor who was added to the cast of 13 Hours: The Secret Soldiers of Benghazi to play an undercover CIA officer in Libya?",
+  "answer": "Frederic Wilhelm C.J. Sj\u00f6str\u00f6m",
+  "aliases": [
+   "Frederic Wilhelm C.J. Sj\u00f6str\u00f6m"
+  ],
+  "gold_pids": [
+   7498,
+   9635
+  ],
+  "set": "neutral",
+  "bridge": "Freddie Stroma",
+  "qid": "st_neutral_0268"
+ },
+ {
+  "question": "According to Christian tradition, under which emperor was the figure after whom San Pietro in Ciel d'Oro is named crucified?",
+  "answer": "Emperor Nero Augustus Caesar",
+  "aliases": [
+   "Emperor Nero Augustus Caesar"
+  ],
+  "gold_pids": [
+   8445,
+   11160
+  ],
+  "set": "neutral",
+  "bridge": "Saint Peter",
+  "qid": "st_neutral_0269"
+ },
+ {
+  "question": "What older airport did the airport in Seoul replace in early 2001?",
+  "answer": "Gimpo International Airport",
+  "aliases": [
+   "Gimpo International Airport"
+  ],
+  "gold_pids": [
+   8235,
+   8219
+  ],
+  "set": "neutral",
+  "bridge": "Incheon International Airport",
+  "qid": "st_neutral_0270"
+ },
+ {
+  "question": "What was the market share in China of the operating system whose support ended and was cited by China as a reason for banning Windows 8?",
+  "answer": "49%",
+  "aliases": [
+   "49%"
+  ],
+  "gold_pids": [
+   2891,
+   2901
+  ],
+  "set": "neutral",
+  "bridge": "Windows XP",
+  "qid": "st_neutral_0271"
+ },
+ {
+  "question": "What is the founding year of the medical society that elected Stephen G. Post as a member?",
+  "answer": "1787",
+  "aliases": [
+   "1787"
+  ],
+  "gold_pids": [
+   6875,
+   3429
+  ],
+  "set": "neutral",
+  "bridge": "College of Physicians of Philadelphia",
+  "qid": "st_neutral_0272"
+ },
+ {
+  "question": "What is the capital of the European country that sent 3 athletes to the 2018 Winter Olympics?",
+  "answer": "Vaduz",
+  "aliases": [
+   "Vaduz"
+  ],
+  "gold_pids": [
+   6155,
+   3962
+  ],
+  "set": "neutral",
+  "bridge": "Liechtenstein",
+  "qid": "st_neutral_0273"
+ },
+ {
+  "question": "What was the date range of the war during which Qaruh Island was liberated from Iraq?",
+  "answer": "2 August 1990 \u2013 28 February 1991",
+  "aliases": [
+   "2 August 1990 \u2013 28 February 1991"
+  ],
+  "gold_pids": [
+   108,
+   9263
+  ],
+  "set": "neutral",
+  "bridge": "Gulf War",
+  "qid": "st_neutral_0274"
+ },
+ {
+  "question": "What was the original name of the building where CILQ-FM has its studios?",
+  "answer": "First Waterfront Place",
+  "aliases": [
+   "First Waterfront Place"
+  ],
+  "gold_pids": [
+   9792,
+   5816
+  ],
+  "set": "neutral",
+  "bridge": "Corus Quay",
+  "qid": "st_neutral_0275"
+ },
+ {
+  "question": "What is the birth date of the actor who voices Kevin Swanson in List of Family Guy cast members?",
+  "answer": "July 9, 1971",
+  "aliases": [
+   "July 9, 1971"
+  ],
+  "gold_pids": [
+   3134,
+   10521
+  ],
+  "set": "neutral",
+  "bridge": "Scott Grimes",
+  "qid": "st_neutral_0276"
+ },
+ {
+  "question": "What telematics system does the luxury crossover that ranks just ahead of the Acura MDX in sales offer in the US?",
+  "answer": "Lexus Enform",
+  "aliases": [
+   "Lexus Enform"
+  ],
+  "gold_pids": [
+   3401,
+   3409
+  ],
+  "set": "neutral",
+  "bridge": "Lexus RX",
+  "qid": "st_neutral_0277"
+ },
+ {
+  "question": "In which province is the town where Theo van den Boogaard was born?",
+  "answer": "North Holland",
+  "aliases": [
+   "North Holland"
+  ],
+  "gold_pids": [
+   358,
+   357
+  ],
+  "set": "neutral",
+  "bridge": "Castricum",
+  "qid": "st_neutral_0278"
+ },
+ {
+  "question": "In the List of Shrek characters, who is the daughter of King Harold and Queen Lillian, and who voiced her in the Shrek film series?",
+  "answer": "Cameron Diaz",
+  "aliases": [
+   "Cameron Diaz"
+  ],
+  "gold_pids": [
+   1388,
+   1385
+  ],
+  "set": "neutral",
+  "bridge": "Princess Fiona",
+  "qid": "st_neutral_0279"
+ },
+ {
+  "question": "What event began with the Ninety-five Theses, which shattered the Holy Roman Empire into a patchwork of states and left Germans disunited?",
+  "answer": "The Reformation",
+  "aliases": [
+   "The Reformation"
+  ],
+  "gold_pids": [
+   7717,
+   1099
+  ],
+  "set": "neutral",
+  "bridge": "Reformation",
+  "qid": "st_neutral_0280"
+ },
+ {
+  "question": "What is the full birth name of the actor who played teenage Ethan Montgomery in A Dog's Purpose (film)?",
+  "answer": "Keneti James Fitzgerald Apa",
+  "aliases": [
+   "Keneti James Fitzgerald Apa"
+  ],
+  "gold_pids": [
+   11330,
+   11125
+  ],
+  "set": "neutral",
+  "bridge": "KJ Apa",
+  "qid": "st_neutral_0281"
+ },
+ {
+  "question": "In the 1968\u201369 NHL season, the Montreal Canadiens faced which team in the Stanley Cup finals, and what is that team named after?",
+  "answer": "The W.C. Handy song \"Saint Louis Blues\"",
+  "aliases": [
+   "The W.C. Handy song \"Saint Louis Blues\""
+  ],
+  "gold_pids": [
+   2261,
+   11053
+  ],
+  "set": "neutral",
+  "bridge": "St. Louis Blues",
+  "qid": "st_neutral_0282"
+ },
+ {
+  "question": "What is the name of the mute pirate played by David Bailie in the Pirates of the Caribbean series?",
+  "answer": "Cotton",
+  "aliases": [
+   "Cotton"
+  ],
+  "gold_pids": [
+   6190,
+   3020
+  ],
+  "set": "neutral",
+  "bridge": "Cotton",
+  "qid": "st_neutral_0283"
+ },
+ {
+  "question": "In Miracle on 34th Street, Kris Kringle is hired to play Santa at Macy's after taking over the same role in which annual New York City parade that began in 1924?",
+  "answer": "Macy's Thanksgiving Day Parade",
+  "aliases": [
+   "Macy's Thanksgiving Day Parade"
+  ],
+  "gold_pids": [
+   450,
+   445
+  ],
+  "set": "neutral",
+  "bridge": "Macy's Thanksgiving Day Parade",
+  "qid": "st_neutral_0284"
+ },
+ {
+  "question": "Who was the mother of Jacob and Esau, the woman whose name is part of the name of Rebelle Records?",
+  "answer": "Rebecca",
+  "aliases": [
+   "Rebecca"
+  ],
+  "gold_pids": [
+   153,
+   982
+  ],
+  "set": "neutral",
+  "bridge": "Rebecca",
+  "qid": "st_neutral_0285"
+ },
+ {
+  "question": "What was the nationality of the executive producer of The Wild Women of Chastity Gulch?",
+  "answer": "American",
+  "aliases": [
+   "American"
+  ],
+  "gold_pids": [
+   991,
+   990
+  ],
+  "set": "neutral",
+  "bridge": "Aaron Spelling",
+  "qid": "st_neutral_0286"
+ },
+ {
+  "question": "Which political party in the House of Commons of Canada was founded by Lucien Bouchard?",
+  "answer": "Bloc Qu\u00e9b\u00e9cois",
+  "aliases": [
+   "Bloc Qu\u00e9b\u00e9cois"
+  ],
+  "gold_pids": [
+   1852,
+   4423
+  ],
+  "set": "neutral",
+  "bridge": "Bloc Qu\u00e9b\u00e9cois",
+  "qid": "st_neutral_0287"
+ },
+ {
+  "question": "What was the name of the ship whose sinking is mentioned in the first series of Downton Abbey?",
+  "answer": "RMS Titanic",
+  "aliases": [
+   "RMS Titanic"
+  ],
+  "gold_pids": [
+   8373,
+   5688
+  ],
+  "set": "neutral",
+  "bridge": "RMS Titanic",
+  "qid": "st_neutral_0288"
+ },
+ {
+  "question": "In the Hellenistic period, Philip V of Macedon allied with Carthage after Hannibal won a major battle in 216 BC; on what date was that battle fought?",
+  "answer": "2 August 216 BC",
+  "aliases": [
+   "2 August 216 BC"
+  ],
+  "gold_pids": [
+   5298,
+   2474
+  ],
+  "set": "neutral",
+  "bridge": "Battle of Cannae",
+  "qid": "st_neutral_0289"
+ },
+ {
+  "question": "What company acquired the newspaper that recognized Josh Flagg as one of California's top-ranked real estate agents?",
+  "answer": "News Corporation",
+  "aliases": [
+   "News Corporation"
+  ],
+  "gold_pids": [
+   6216,
+   2491
+  ],
+  "set": "neutral",
+  "bridge": "The Wall Street Journal",
+  "qid": "st_neutral_0290"
+ },
+ {
+  "question": "What is the parent company of the cruise line that operates Carnival Splendor?",
+  "answer": "Carnival Corporation & PLC",
+  "aliases": [
+   "Carnival Corporation & PLC"
+  ],
+  "gold_pids": [
+   8014,
+   9569
+  ],
+  "set": "neutral",
+  "bridge": "Carnival Cruise Line",
+  "qid": "st_neutral_0291"
+ },
+ {
+  "question": "What is the oldest of the four bridges spanning the Grand Canal in Venice, which was designed by the uncle of the architect of the Bridge of Sighs?",
+  "answer": "The Rialto Bridge",
+  "aliases": [
+   "The Rialto Bridge"
+  ],
+  "gold_pids": [
+   3036,
+   1060
+  ],
+  "set": "neutral",
+  "bridge": "Rialto Bridge",
+  "qid": "st_neutral_0292"
+ },
+ {
+  "question": "In the pilot episode of Will & Grace, who is the flamboyantly gay friend of Will Truman, and what is the name of his biological son?",
+  "answer": "Elliot",
+  "aliases": [
+   "Elliot"
+  ],
+  "gold_pids": [
+   5326,
+   5991
+  ],
+  "set": "neutral",
+  "bridge": "Jack McFarland",
+  "qid": "st_neutral_0293"
+ },
+ {
+  "question": "What was the maximum sustained wind speed of the hurricane that struck Florida in 1992, which Hurricane Charley was the strongest to hit the United States since?",
+  "answer": "165 mph (270 km/h)",
+  "aliases": [
+   "165 mph (270 km/h)"
+  ],
+  "gold_pids": [
+   10440,
+   10437
+  ],
+  "set": "neutral",
+  "bridge": "Hurricane Andrew",
+  "qid": "st_neutral_0294"
+ },
+ {
+  "question": "What is the population of the district that contains the archaeological site Lung Leng?",
+  "answer": "29,605",
+  "aliases": [
+   "29,605"
+  ],
+  "gold_pids": [
+   7760,
+   7757
+  ],
+  "set": "neutral",
+  "bridge": "Sa Th\u1ea7y District",
+  "qid": "st_neutral_0295"
+ },
+ {
+  "question": "What river is a major tributary of the Mekong that is also known as the C\u1ea3 River?",
+  "answer": "Nam Khan",
+  "aliases": [
+   "Nam Khan"
+  ],
+  "gold_pids": [
+   130,
+   4037
+  ],
+  "set": "neutral",
+  "bridge": "Nam Khan",
+  "qid": "st_neutral_0296"
+ },
+ {
+  "question": "For which Academy Award was the director of Lisa Picard Is Famous nominated in 1995?",
+  "answer": "Best Live Action Short Film",
+  "aliases": [
+   "Best Live Action Short Film"
+  ],
+  "gold_pids": [
+   11491,
+   11492
+  ],
+  "set": "neutral",
+  "bridge": "Griffin Dunne",
+  "qid": "st_neutral_0297"
+ },
+ {
+  "question": "On what date was the political party that Chengara Surendran is a member of officially stated to have been formed?",
+  "answer": "26 December 1920",
+  "aliases": [
+   "26 December 1920"
+  ],
+  "gold_pids": [
+   4742,
+   10942
+  ],
+  "set": "neutral",
+  "bridge": "Communist Party of India",
+  "qid": "st_neutral_0298"
+ },
+ {
+  "question": "How many seats are in the legislative body where James H. Schwartz served from 1969 to 1973?",
+  "answer": "100",
+  "aliases": [
+   "100"
+  ],
+  "gold_pids": [
+   7948,
+   6747
+  ],
+  "set": "neutral",
+  "bridge": "Iowa House of Representatives",
+  "qid": "st_neutral_0299"
+ },
+ {
+  "question": "What is the total length of the bridge that Francis de Groot upstaged Lang at the opening of?",
+  "answer": "1,149 m (3,770 ft)",
+  "aliases": [
+   "1,149 m (3,770 ft)"
+  ],
+  "gold_pids": [
+   1051,
+   3024
+  ],
+  "set": "neutral",
+  "bridge": "Sydney Harbour Bridge",
+  "qid": "st_neutral_0300"
+ },
+ {
+  "question": "What award did the actress who played Scarlett O'Hara in Gone with the Wind (film) win for that role?",
+  "answer": "Academy Award for Best Actress",
+  "aliases": [
+   "Academy Award for Best Actress"
+  ],
+  "gold_pids": [
+   9914,
+   4931
+  ],
+  "set": "neutral",
+  "bridge": "Vivien Leigh",
+  "qid": "st_neutral_0301"
+ },
+ {
+  "question": "How long did the reform movement initiated by the Guangxu Emperor during the Qing dynasty last?",
+  "answer": "104 days",
+  "aliases": [
+   "104 days"
+  ],
+  "gold_pids": [
+   3055,
+   1313
+  ],
+  "set": "neutral",
+  "bridge": "Hundred Days' Reform",
+  "qid": "st_neutral_0302"
+ },
+ {
+  "question": "According to the List of Back to the Future characters, which actress replaced Claudia Wells as Jennifer in the sequels, and when was she born?",
+  "answer": "October 6, 1963",
+  "aliases": [
+   "October 6, 1963"
+  ],
+  "gold_pids": [
+   1515,
+   6555
+  ],
+  "set": "neutral",
+  "bridge": "Elisabeth Shue",
+  "qid": "st_neutral_0303"
+ },
+ {
+  "question": "What song was the B-side of Ray Price's single \"You're the Best Thing That Ever Happened to Me\"?",
+  "answer": "What Kind of Love",
+  "aliases": [
+   "What Kind of Love"
+  ],
+  "gold_pids": [
+   1755,
+   6717
+  ],
+  "set": "neutral",
+  "bridge": "What Kind of Love",
+  "qid": "st_neutral_0304"
+ },
+ {
+  "question": "What was the time of the shift featured in the TV series in which Derek Kelly is best known for his role?",
+  "answer": "3 pm to 11 pm",
+  "aliases": [
+   "3 pm to 11 pm"
+  ],
+  "gold_pids": [
+   5857,
+   8552
+  ],
+  "set": "neutral",
+  "bridge": "Third Watch",
+  "qid": "st_neutral_0305"
+ },
+ {
+  "question": "In which U.S. states is the physiographic region that includes the lake arm enveloping Camdenton, Missouri located?",
+  "answer": "Arkansas, Missouri, Oklahoma, and Kansas",
+  "aliases": [
+   "Arkansas, Missouri, Oklahoma, and Kansas"
+  ],
+  "gold_pids": [
+   1790,
+   4470
+  ],
+  "set": "neutral",
+  "bridge": "Ozarks",
+  "qid": "st_neutral_0306"
+ },
+ {
+  "question": "What was the American record label that Cool It Now's group was signed to owned by?",
+  "answer": "MCA Inc.",
+  "aliases": [
+   "MCA Inc."
+  ],
+  "gold_pids": [
+   6166,
+   141
+  ],
+  "set": "neutral",
+  "bridge": "MCA Records",
+  "qid": "st_neutral_0307"
+ },
+ {
+  "question": "Where was the painter of Portrait of George Dyer Talking born?",
+  "answer": "York House near the Strand in London",
+  "aliases": [
+   "York House near the Strand in London"
+  ],
+  "gold_pids": [
+   11359,
+   11231
+  ],
+  "set": "neutral",
+  "bridge": "Francis Bacon",
+  "qid": "st_neutral_0308"
+ },
+ {
+  "question": "Which rapper is featured on Nina Sky's debut single?",
+  "answer": "Jabba",
+  "aliases": [
+   "Jabba"
+  ],
+  "gold_pids": [
+   3526,
+   3524
+  ],
+  "set": "neutral",
+  "bridge": "Move Ya Body",
+  "qid": "st_neutral_0309"
+ },
+ {
+  "question": "Which pitcher did the only player to hit two grand slams in the same inning, as noted in the List of Major League Baseball single-game grand slam leaders, hit both of his grand slams against?",
+  "answer": "Chan Ho Park",
+  "aliases": [
+   "Chan Ho Park"
+  ],
+  "gold_pids": [
+   3333,
+   4280
+  ],
+  "set": "neutral",
+  "bridge": "Fernando Tat\u00eds",
+  "qid": "st_neutral_0310"
+ },
+ {
+  "question": "In Eclipse, who does the major character from the List of Twilight characters who was born on June 20, 1901, ultimately destroy?",
+  "answer": "Victoria",
+  "aliases": [
+   "Victoria"
+  ],
+  "gold_pids": [
+   8469,
+   8475
+  ],
+  "set": "neutral",
+  "bridge": "Edward Cullen",
+  "qid": "st_neutral_0311"
+ },
+ {
+  "question": "In the movie about Tiffany Valentine's Hollywood caper, who provides the voice of Glen?",
+  "answer": "Billy Boyd",
+  "aliases": [
+   "Billy Boyd"
+  ],
+  "gold_pids": [
+   4681,
+   4008
+  ],
+  "set": "neutral",
+  "bridge": "Seed of Chucky",
+  "qid": "st_neutral_0312"
+ },
+ {
+  "question": "In what year did the gold rush that the Newton\u2013Jenney Party was established in response to begin?",
+  "answer": "1874",
+  "aliases": [
+   "1874"
+  ],
+  "gold_pids": [
+   7251,
+   5098
+  ],
+  "set": "neutral",
+  "bridge": "Black Hills Gold Rush",
+  "qid": "st_neutral_0313"
+ },
+ {
+  "question": "On which network was the sitcom in which Paula Shaw played a prostitute broadcast?",
+  "answer": "ABC",
+  "aliases": [
+   "ABC"
+  ],
+  "gold_pids": [
+   9643,
+   6755
+  ],
+  "set": "neutral",
+  "bridge": "Barney Miller",
+  "qid": "st_neutral_0314"
+ },
+ {
+  "question": "What cave is located to the northwest of the village just south of Ban Pha Tang?",
+  "answer": "Tham Pha Thao",
+  "aliases": [
+   "Tham Pha Thao"
+  ],
+  "gold_pids": [
+   3463,
+   5542
+  ],
+  "set": "neutral",
+  "bridge": "Ban Pakpo",
+  "qid": "st_neutral_0315"
+ },
+ {
+  "question": "In which Russian oblast is the oldest centre of the northeast that was part of Kievan Rus' located?",
+  "answer": "Yaroslavl Oblast",
+  "aliases": [
+   "Yaroslavl Oblast"
+  ],
+  "gold_pids": [
+   7787,
+   9435
+  ],
+  "set": "neutral",
+  "bridge": "Rostov",
+  "qid": "st_neutral_0316"
+ },
+ {
+  "question": "What rank did the husband of Vibullia Alcia Agrippina's relative hold in Rome in 143?",
+  "answer": "consul ordinarius",
+  "aliases": [
+   "consul ordinarius"
+  ],
+  "gold_pids": [
+   3805,
+   3809
+  ],
+  "set": "neutral",
+  "bridge": "Herodes Atticus",
+  "qid": "st_neutral_0317"
+ },
+ {
+  "question": "What was the first Columbia single released by the singer who performed at the all-star concert held the night after the Rock and Roll Hall of Fame was dedicated?",
+  "answer": "Today I Sing the Blues",
+  "aliases": [
+   "Today I Sing the Blues"
+  ],
+  "gold_pids": [
+   10411,
+   2607
+  ],
+  "set": "neutral",
+  "bridge": "Aretha Franklin",
+  "qid": "st_neutral_0318"
+ },
+ {
+  "question": "What is the birth date of the actor who played Wooderson in Dazed and Confused (film)?",
+  "answer": "November 4, 1969",
+  "aliases": [
+   "November 4, 1969"
+  ],
+  "gold_pids": [
+   4495,
+   4491
+  ],
+  "set": "neutral",
+  "bridge": "Matthew McConaughey",
+  "qid": "st_neutral_0319"
+ },
+ {
+  "question": "What taxon of arachnids contains mites and ticks, the group with which Zicman Feider's name as a researcher is forever associated?",
+  "answer": "Acari (or Acarina)",
+  "aliases": [
+   "Acari (or Acarina)"
+  ],
+  "gold_pids": [
+   6679,
+   6687
+  ],
+  "set": "neutral",
+  "bridge": "Acari",
+  "qid": "st_neutral_0320"
+ },
+ {
+  "question": "What Cabinet-level department was established by the bill that William Howard Taft signed on March 4, 1913, where Henry Latimer (judge) briefly worked as an investigator?",
+  "answer": "the Department of Labor",
+  "aliases": [
+   "the Department of Labor"
+  ],
+  "gold_pids": [
+   9704,
+   5591
+  ],
+  "set": "neutral",
+  "bridge": "United States Department of Labor",
+  "qid": "st_neutral_0321"
+ },
+ {
+  "question": "What is the birthday date of the philosopher who was among the first recipients of the Bharat Ratna in 1954?",
+  "answer": "5 September",
+  "aliases": [
+   "5 September"
+  ],
+  "gold_pids": [
+   3297,
+   3350
+  ],
+  "set": "neutral",
+  "bridge": "Sarvepalli Radhakrishnan",
+  "qid": "st_neutral_0322"
+ },
+ {
+  "question": "What body of water is located on the southern tip of Mindanao, at the head of which General Santos City sits, given that the province of Sarangani was once part of South Cotabato?",
+  "answer": "Sarangani Bay",
+  "aliases": [
+   "Sarangani Bay"
+  ],
+  "gold_pids": [
+   7101,
+   7095
+  ],
+  "set": "neutral",
+  "bridge": "Sarangani Bay",
+  "qid": "st_neutral_0323"
+ },
+ {
+  "question": "What is the highest point in the country where Tamanique is located?",
+  "answer": "Cerro El Pital",
+  "aliases": [
+   "Cerro El Pital"
+  ],
+  "gold_pids": [
+   9205,
+   8695
+  ],
+  "set": "neutral",
+  "bridge": "El Salvador",
+  "qid": "st_neutral_0324"
+ },
+ {
+  "question": "Who produced the second single from the same album that includes \"Goosebumpz\"?",
+  "answer": "Sap and Mac Miller (under the alias Larry Fisherman)",
+  "aliases": [
+   "Sap and Mac Miller (under the alias Larry Fisherman)"
+  ],
+  "gold_pids": [
+   6502,
+   11528
+  ],
+  "set": "neutral",
+  "bridge": "Watching Movies",
+  "qid": "st_neutral_0325"
+ },
+ {
+  "question": "In Hamaar Sautan Hamaar Saheli, what is the name of the man who forcefully marries Chanda and is already married to Asha?",
+  "answer": "Nirbhay",
+  "aliases": [
+   "Nirbhay"
+  ],
+  "gold_pids": [
+   5754,
+   5755
+  ],
+  "set": "neutral",
+  "bridge": "Nirbhay",
+  "qid": "st_neutral_0326"
+ },
+ {
+  "question": "What is the national language of the island where a humpback whale birth was witnessed within four minutes?",
+  "answer": "Malagasy",
+  "aliases": [
+   "Malagasy"
+  ],
+  "gold_pids": [
+   5124,
+   1363
+  ],
+  "set": "neutral",
+  "bridge": "Madagascar",
+  "qid": "st_neutral_0327"
+ },
+ {
+  "question": "What did Yoko Ono and Little Richard do at the museum dedication of the institution that inducted the Eagles in 1998?",
+  "answer": "They cut the ribbon.",
+  "aliases": [
+   "They cut the ribbon."
+  ],
+  "gold_pids": [
+   513,
+   10411
+  ],
+  "set": "neutral",
+  "bridge": "Rock and Roll Hall of Fame",
+  "qid": "st_neutral_0328"
+ },
+ {
+  "question": "Which actor portrayed the character that Wil Wheaton appeared as in Teen Titans when he made his live-action debut in Smallville?",
+  "answer": "Ryan Kennedy",
+  "aliases": [
+   "Ryan Kennedy"
+  ],
+  "gold_pids": [
+   2727,
+   2737
+  ],
+  "set": "neutral",
+  "bridge": "Cosmic Boy",
+  "qid": "st_neutral_0329"
+ },
+ {
+  "question": "What is the airport that serves as the main base of Air Marshall Islands also known as?",
+  "answer": "Amata Kabua International Airport",
+  "aliases": [
+   "Amata Kabua International Airport"
+  ],
+  "gold_pids": [
+   8531,
+   8226
+  ],
+  "set": "neutral",
+  "bridge": "Marshall Islands International Airport",
+  "qid": "st_neutral_0330"
+ },
+ {
+  "question": "What was the original production start year of the automaker that, a decade after the 1973 oil crisis, opened US assembly plants and established a luxury division?",
+  "answer": "1931",
+  "aliases": [
+   "1931"
+  ],
+  "gold_pids": [
+   1627,
+   1639
+  ],
+  "set": "neutral",
+  "bridge": "Datsun",
+  "qid": "st_neutral_0331"
+ },
+ {
+  "question": "In which cities is the newspaper that Roy MacSkimming contributed to printed?",
+  "answer": "Five cities in western and central Canada",
+  "aliases": [
+   "Five cities in western and central Canada"
+  ],
+  "gold_pids": [
+   1082,
+   10572
+  ],
+  "set": "neutral",
+  "bridge": "The Globe and Mail",
+  "qid": "st_neutral_0332"
+ },
+ {
+  "question": "What company did the publisher of Labyrinth (1984 video game) cease to operate as a separate company upon the departure of David Johnson-Davies in January 1986?",
+  "answer": "Acornsoft",
+  "aliases": [
+   "Acornsoft"
+  ],
+  "gold_pids": [
+   67,
+   62
+  ],
+  "set": "neutral",
+  "bridge": "Acornsoft",
+  "qid": "st_neutral_0333"
+ },
+ {
+  "question": "What is the capital and largest city of the country where the Senate of Kenya meets?",
+  "answer": "Nairobi",
+  "aliases": [
+   "Nairobi"
+  ],
+  "gold_pids": [
+   11025,
+   1202
+  ],
+  "set": "neutral",
+  "bridge": "Nairobi",
+  "qid": "st_neutral_0334"
+ },
+ {
+  "question": "What was the name of the group organized by Alice Paul and the National Woman's Party that protested in front of the White House during Woodrow Wilson's presidency?",
+  "answer": "The Silent Sentinels",
+  "aliases": [
+   "The Silent Sentinels"
+  ],
+  "gold_pids": [
+   2674,
+   2843
+  ],
+  "set": "neutral",
+  "bridge": "Silent Sentinels",
+  "qid": "st_neutral_0335"
+ },
+ {
+  "question": "What was the name of the student paper where the author of The National Dream (book) worked while studying at the University of British Columbia?",
+  "answer": "The Ubyssey",
+  "aliases": [
+   "The Ubyssey"
+  ],
+  "gold_pids": [
+   10300,
+   10305
+  ],
+  "set": "neutral",
+  "bridge": "Pierre Berton",
+  "qid": "st_neutral_0336"
+ },
+ {
+  "question": "What prize did the author of Missing Person (novel) win in 2014?",
+  "answer": "Nobel Prize in Literature",
+  "aliases": [
+   "Nobel Prize in Literature"
+  ],
+  "gold_pids": [
+   2310,
+   2326
+  ],
+  "set": "neutral",
+  "bridge": "Patrick Modiano",
+  "qid": "st_neutral_0337"
+ },
+ {
+  "question": "What was the Acura model that was a rebadged version of the Honda Civic and was the first Acura built in Canada?",
+  "answer": "Acura EL",
+  "aliases": [
+   "Acura EL"
+  ],
+  "gold_pids": [
+   1971,
+   1637
+  ],
+  "set": "neutral",
+  "bridge": "Acura EL",
+  "qid": "st_neutral_0338"
+ },
+ {
+  "question": "What song sampled Brandy's \"Almost Doesn't Count\" on Ali & Gipp's album Kinfolk (album)?",
+  "answer": "Almost Made Ya",
+  "aliases": [
+   "Almost Made Ya"
+  ],
+  "gold_pids": [
+   9427,
+   9426
+  ],
+  "set": "neutral",
+  "bridge": "Almost Made Ya",
+  "qid": "st_neutral_0339"
+ },
+ {
+  "question": "Who played six-string electric bass on the master take of the album and film project that George Harrison wrote \"Wah-Wah\" in response to the troubled sessions for?",
+  "answer": "John Lennon",
+  "aliases": [
+   "John Lennon"
+  ],
+  "gold_pids": [
+   5539,
+   5386
+  ],
+  "set": "neutral",
+  "bridge": "Let It Be",
+  "qid": "st_neutral_0340"
+ },
+ {
+  "question": "What was the full name of the person who patented the improved cruciform-slot screw described in the Screwdriver passage?",
+  "answer": "Henry Frank Phillips",
+  "aliases": [
+   "Henry Frank Phillips"
+  ],
+  "gold_pids": [
+   7076,
+   7077
+  ],
+  "set": "neutral",
+  "bridge": "Henry F. Phillips",
+  "qid": "st_neutral_0341"
+ },
+ {
+  "question": "Who voices the father of the Loud children in the Nickelodeon TV series in which Liliana Mumy voices Leni Loud?",
+  "answer": "Brian Stepanek",
+  "aliases": [
+   "Brian Stepanek"
+  ],
+  "gold_pids": [
+   2271,
+   2059
+  ],
+  "set": "neutral",
+  "bridge": "The Loud House",
+  "qid": "st_neutral_0342"
+ },
+ {
+  "question": "What was the capital of the southern kingdom that split from the Kingdom of Israel (united monarchy) after Solomon's reign?",
+  "answer": "Jerusalem",
+  "aliases": [
+   "Jerusalem"
+  ],
+  "gold_pids": [
+   11588,
+   1986
+  ],
+  "set": "neutral",
+  "bridge": "Kingdom of Judah",
+  "qid": "st_neutral_0343"
+ },
+ {
+  "question": "What was the name of the World's Fair that the National League team which annually played the Pearson Cup exhibition game against the Toronto Blue Jays was named after?",
+  "answer": "Expo 67",
+  "aliases": [
+   "Expo 67"
+  ],
+  "gold_pids": [
+   6719,
+   2085
+  ],
+  "set": "neutral",
+  "bridge": "Montreal Expos",
+  "qid": "st_neutral_0344"
+ },
+ {
+  "question": "Anne of Bohemia was a member of which royal family that ruled as Holy Roman Emperors between 1308 and 1437?",
+  "answer": "House of Luxembourg",
+  "aliases": [
+   "House of Luxembourg"
+  ],
+  "gold_pids": [
+   1130,
+   798
+  ],
+  "set": "neutral",
+  "bridge": "House of Luxembourg",
+  "qid": "st_neutral_0345"
+ },
+ {
+  "question": "What position did the first president of the Central African Republic hold from 14 August 1960 to 1 January 1966?",
+  "answer": "1st President of the Central African Republic",
+  "aliases": [
+   "1st President of the Central African Republic"
+  ],
+  "gold_pids": [
+   2439,
+   9869
+  ],
+  "set": "neutral",
+  "bridge": "David Dacko",
+  "qid": "st_neutral_0346"
+ },
+ {
+  "question": "What is the total population of the county that contains Gmina Bystra-Sidzina?",
+  "answer": "82,045",
+  "aliases": [
+   "82,045"
+  ],
+  "gold_pids": [
+   11548,
+   11547
+  ],
+  "set": "neutral",
+  "bridge": "Sucha County",
+  "qid": "st_neutral_0347"
+ },
+ {
+  "question": "What design enhancement did the person who designed the Lap Engine introduce to steam engines?",
+  "answer": "the separate condenser",
+  "aliases": [
+   "the separate condenser"
+  ],
+  "gold_pids": [
+   9546,
+   439
+  ],
+  "set": "neutral",
+  "bridge": "James Watt",
+  "qid": "st_neutral_0348"
+ },
+ {
+  "question": "What happened to the Ethiopian emperor in the war that the Siad Barre regime's promotion of Pan-Somalism eventually led to between Somalia and Ethiopia, Cuba, and the Soviet Union?",
+  "answer": "He was overthrown by the Derg in September 1974.",
+  "aliases": [
+   "He was overthrown by the Derg in September 1974."
+  ],
+  "gold_pids": [
+   223,
+   2692
+  ],
+  "set": "neutral",
+  "bridge": "Ogaden War",
+  "qid": "st_neutral_0349"
+ },
+ {
+  "question": "What was the date when the legislation that officially established the Office of Refugee Resettlement was signed by the president?",
+  "answer": "March 17, 1980",
+  "aliases": [
+   "March 17, 1980"
+  ],
+  "gold_pids": [
+   4246,
+   4245
+  ],
+  "set": "neutral",
+  "bridge": "Refugee Act",
+  "qid": "st_neutral_0350"
+ },
+ {
+  "question": "What was the name of the hurricane that hit New Orleans before the city elected a white mayor, as mentioned in the passage about Black people?",
+  "answer": "Katrina",
+  "aliases": [
+   "Katrina"
+  ],
+  "gold_pids": [
+   2671,
+   138
+  ],
+  "set": "neutral",
+  "bridge": "Hurricane Katrina",
+  "qid": "st_neutral_0351"
+ },
+ {
+  "question": "Who was the father of the Greek mythological figure whose sons included Nephalion?",
+  "answer": "Zeus",
+  "aliases": [
+   "Zeus"
+  ],
+  "gold_pids": [
+   9101,
+   78
+  ],
+  "set": "neutral",
+  "bridge": "Minos",
+  "qid": "st_neutral_0352"
+ },
+ {
+  "question": "What is the name of the lake that the waterway defended by Fort Bull connected to via the Mohawk River?",
+  "answer": "Lake Ontario",
+  "aliases": [
+   "Lake Ontario"
+  ],
+  "gold_pids": [
+   4860,
+   1195
+  ],
+  "set": "neutral",
+  "bridge": "Lake Ontario",
+  "qid": "st_neutral_0353"
+ },
+ {
+  "question": "Which Marvel Comics character's Ultimate version used the likeness of one of the stars of The Hateful Eight?",
+  "answer": "Nick Fury",
+  "aliases": [
+   "Nick Fury"
+  ],
+  "gold_pids": [
+   4792,
+   1428
+  ],
+  "set": "neutral",
+  "bridge": "Samuel L. Jackson",
+  "qid": "st_neutral_0354"
+ },
+ {
+  "question": "What is the date of birth of the captain of the 2004\u201305 UEFA Champions League-winning team?",
+  "answer": "30 May 1980",
+  "aliases": [
+   "30 May 1980"
+  ],
+  "gold_pids": [
+   8743,
+   1408
+  ],
+  "set": "neutral",
+  "bridge": "Steven Gerrard",
+  "qid": "st_neutral_0355"
+ },
+ {
+  "question": "In which state did the political party that Stuart Henry (politician) represented as a member of the House of Representatives achieve state government in March 2012?",
+  "answer": "Queensland",
+  "aliases": [
+   "Queensland"
+  ],
+  "gold_pids": [
+   4424,
+   2837
+  ],
+  "set": "neutral",
+  "bridge": "Liberal Party of Australia",
+  "qid": "st_neutral_0356"
+ },
+ {
+  "question": "What creole language is co-official on the Australian external territory that had its self-government abolished by the Commonwealth Parliament in 2015?",
+  "answer": "Norfuk",
+  "aliases": [
+   "Norfuk"
+  ],
+  "gold_pids": [
+   52,
+   8895
+  ],
+  "set": "neutral",
+  "bridge": "Norfolk Island",
+  "qid": "st_neutral_0357"
+ },
+ {
+  "question": "What championship did the NFL team that Al Michaels played for in 1925 win?",
+  "answer": "1924 NFL championship",
+  "aliases": [
+   "1924 NFL championship"
+  ],
+  "gold_pids": [
+   3538,
+   3555
+  ],
+  "set": "neutral",
+  "bridge": "Cleveland Bulldogs",
+  "qid": "st_neutral_0358"
+ },
+ {
+  "question": "In which town is the 1988 film named in Julia Roberts's most successful films set?",
+  "answer": "Mystic, Connecticut",
+  "aliases": [
+   "Mystic, Connecticut"
+  ],
+  "gold_pids": [
+   7965,
+   1218
+  ],
+  "set": "neutral",
+  "bridge": "Mystic Pizza",
+  "qid": "st_neutral_0359"
+ },
+ {
+  "question": "When was the person who began hosting Who Wants to Be a Millionaire (American game show) on September 14, 2015 born?",
+  "answer": "July 26, 1971",
+  "aliases": [
+   "July 26, 1971"
+  ],
+  "gold_pids": [
+   7283,
+   7275
+  ],
+  "set": "neutral",
+  "bridge": "Chris Harrison",
+  "qid": "st_neutral_0360"
+ },
+ {
+  "question": "What was the original name of the agency that the Endangered Species Act of 1973 allowed to spend up to $15 million per year to buy habitats for listed species?",
+  "answer": "United States Commission on Fish and Fisheries",
+  "aliases": [
+   "United States Commission on Fish and Fisheries"
+  ],
+  "gold_pids": [
+   6846,
+   6855
+  ],
+  "set": "neutral",
+  "bridge": "United States Fish and Wildlife Service",
+  "qid": "st_neutral_0361"
+ },
+ {
+  "question": "Who did April Kepner's best friend turned lover, to whom she lost her virginity, start a relationship with in the ninth season?",
+  "answer": "intern Stephanie Edward",
+  "aliases": [
+   "intern Stephanie Edward"
+  ],
+  "gold_pids": [
+   8116,
+   755
+  ],
+  "set": "neutral",
+  "bridge": "Jackson Avery",
+  "qid": "st_neutral_0362"
+ },
+ {
+  "question": "Who directed the film for which the subject of the List of awards and nominations received by Matt Damon won an Oscar and a Golden Globe for Best Screenplay?",
+  "answer": "Gus Van Sant",
+  "aliases": [
+   "Gus Van Sant"
+  ],
+  "gold_pids": [
+   6605,
+   6608
+  ],
+  "set": "neutral",
+  "bridge": "Good Will Hunting",
+  "qid": "st_neutral_0363"
+ },
+ {
+  "question": "At which film festival did the manuscript-form publication named in the Raymond Carver bibliography premiere?",
+  "answer": "the 2010 Toronto International Film Festival",
+  "aliases": [
+   "the 2010 Toronto International Film Festival"
+  ],
+  "gold_pids": [
+   8103,
+   6170
+  ],
+  "set": "neutral",
+  "bridge": "Beginners",
+  "qid": "st_neutral_0364"
+ },
+ {
+  "question": "In what month and year was the novel that preceded The Bourne Sanction in the Jason Bourne series published?",
+  "answer": "June 2007",
+  "aliases": [
+   "June 2007"
+  ],
+  "gold_pids": [
+   3612,
+   3617
+  ],
+  "set": "neutral",
+  "bridge": "The Bourne Betrayal",
+  "qid": "st_neutral_0365"
+ },
+ {
+  "question": "For which film did the star and director of Real Life (1979 film) receive an Academy Award nomination for Best Supporting Actor?",
+  "answer": "Broadcast News",
+  "aliases": [
+   "Broadcast News"
+  ],
+  "gold_pids": [
+   11198,
+   11196
+  ],
+  "set": "neutral",
+  "bridge": "Albert Brooks",
+  "qid": "st_neutral_0366"
+ },
+ {
+  "question": "What is the average annual flow rate of the waterfall where Pam Beesly got married?",
+  "answer": "85,000 cubic feet (2,400 m) per second",
+  "aliases": [
+   "85,000 cubic feet (2,400 m) per second"
+  ],
+  "gold_pids": [
+   10131,
+   1327
+  ],
+  "set": "neutral",
+  "bridge": "Niagara Falls",
+  "qid": "st_neutral_0367"
+ }
+]

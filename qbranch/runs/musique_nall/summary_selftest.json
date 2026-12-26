@@ -1,0 +1,133 @@
+{
+ "summary": {
+  "closed_book": {
+   "n": 800,
+   "em": 0.32375,
+   "f1": 0.47270148005683,
+   "judge": 0.54375,
+   "recall@5": 0.0,
+   "reader_prompt_tokens": 68.67875,
+   "passages": 0.0,
+   "reader_calls": 1.0
+  },
+  "dense": {
+   "n": 800,
+   "em": 0.54875,
+   "f1": 0.7190556269518118,
+   "judge": 0.84375,
+   "recall@5": 0.81625,
+   "reader_prompt_tokens": 844.0525,
+   "passages": 5.0,
+   "reader_calls": 1.0
+  },
+  "dense_k10": {
+   "n": 800,
+   "em": 0.55875,
+   "f1": 0.733657282087489,
+   "judge": 0.86,
+   "recall@5": 0.87875,
+   "reader_prompt_tokens": 1534.805,
+   "passages": 10.0,
+   "reader_calls": 1.0
+  },
+  "graph_openie": {
+   "n": 800,
+   "em": 0.62375,
+   "f1": 0.7665512510687627,
+   "judge": 0.86875,
+   "recall@5": 0.865625,
+   "reader_prompt_tokens": 1291.19125,
+   "passages": 4.9325,
+   "reader_calls": 1.0
+  },
+  "graph_qbranch_noq": {
+   "n": 800,
+   "em": 0.67,
+   "f1": 0.8128974471464029,
+   "judge": 0.915,
+   "recall@5": 0.880625,
+   "reader_prompt_tokens": 1315.44875,
+   "passages": 4.92875,
+   "reader_calls": 1.0
+  },
+  "graph_qbranch": {
+   "n": 800,
+   "em": 0.675,
+   "f1": 0.8226669757538345,
+   "judge": 0.925,
+   "recall@5": 0.910625,
+   "reader_prompt_tokens": 1317.33375,
+   "passages": 4.93,
+   "reader_calls": 1.0
+  },
+  "graph_qbranch_pv": {
+   "n": 800,
+   "em": 0.695,
+   "f1": 0.8373013907861429,
+   "judge": 0.94125,
+   "recall@5": 0.92625,
+   "reader_prompt_tokens": 1318.40125,
+   "passages": 4.93125,
+   "reader_calls": 1.0
+  },
+  "graph_qbranch_hist": {
+   "n": 800,
+   "em": 0.6225,
+   "f1": 0.7753382912073867,
+   "judge": 0.89,
+   "recall@5": 0.868125,
+   "reader_prompt_tokens": 1331.33125,
+   "passages": 4.92875,
+   "reader_calls": 1.0
+  },
+  "dense_plan": {
+   "n": 800,
+   "em": 0.53625,
+   "f1": 0.7138472084579882,
+   "judge": 0.84,
+   "recall@5": 0.91,
+   "reader_prompt_tokens": 3177.005,
+   "passages": 8.37125,
+   "reader_calls": 4.02375
+  },
+  "graph_qbranch_plan": {
+   "n": 800,
+   "em": 0.63625,
+   "f1": 0.8023830590149893,
+   "judge": 0.905,
+   "recall@5": 0.963125,
+   "reader_prompt_tokens": 4813.7775,
+   "passages": 7.48125,
+   "reader_calls": 4.02375
+  }
+ },
+ "usage": {
+  "by_model": {
+   "google/gemini-embedding-2": {
+    "calls": 1709,
+    "cached_calls": 0,
+    "prompt": 33426,
+    "completion": 0,
+    "reasoning": 0,
+    "cost": 0.006685200000000001
+   },
+   "openai/gpt-6-luna": {
+    "calls": 11818,
+    "cached_calls": 1020,
+    "prompt": 13209940,
+    "completion": 1316078,
+    "reasoning": 882914,
+    "cost": 2.2516306999999913
+   },
+   "anthropic/claude-haiku-5.5": {
+    "calls": 1581,
+    "cached_calls": 6419,
+    "prompt": 249613,
+    "completion": 233035,
+    "reasoning": 224910,
+    "cost": 0.1414788
+   }
+  },
+  "total_cost_usd": 2.3998
+ }
+}
