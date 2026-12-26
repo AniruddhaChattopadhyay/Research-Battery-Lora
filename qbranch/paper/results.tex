@@ -1,0 +1,229 @@
+% QBranch: results record for the paper. One table per experiment, with the source file of each number.
+% Compile: latexmk -pdf results.tex   (plain article class; move the tables to the venue template later)
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\ci}[3]{$#1$ {\small[$#2$, $#3$]}}
+\newcommand{\src}[1]{{\footnotesize\texttt{#1}}}
+\title{QBranch: record of experimental results}
+\author{Aniruddha Chattopadhyay \and Ashraf Abdul-Muumin \and Kaushik Roy}
+\date{State of 10 December 2026}
+\begin{document}
+\maketitle
+
+\noindent This file collects the numbers for the paper. It is not the paper text. Each table names the
+file in \texttt{qbranch/runs/} or \texttt{qbranch/notes/} that holds the numbers.
+
+\section{Setup}
+\begin{itemize}
+\item \textbf{Streams.} News (MultiHop-RAG, 4,574 passages, 10 batches in date order), MuSiQue (11,656
+passages) and 2Wiki (6,119 passages), each in 10 batches. MuSiQue and 2Wiki batches are random.
+\item \textbf{Models.} Build: \texttt{deepseek/deepseek-v4.1-flash}. Reader: \texttt{openai/gpt-6-luna}.
+Judge and checker: \texttt{anthropic/claude-haiku-5.5}. Embeddings: \texttt{google/gemini-embedding-2}.
+\item \textbf{Open slot.} A triple (subject, relation, ?) for a question that a passage raises and does not
+answer.
+\item \textbf{Fill rate.} The share of open slots that a fact of a later batch answers (checker decision
+over the 30 nearest later facts about the entity).
+\item \textbf{Strict control.} An open question of another entity of the same type, with the name changed,
+which the checker accepts as a possible question for the entity.
+\item \textbf{Gap.} Fill rate of the predicted questions minus fill rate of the strict control, in
+percentage points. Intervals: 95\%, bootstrap over entities, 5,000 draws.
+\item \textbf{Name-only rule.} An answer does not count when the subject and the object of the fact are the
+same entity, or when the answer is only the name of the entity.
+\end{itemize}
+
+\section{The control decides the size of the claim}
+\begin{table}[h]\centering
+\begin{tabular}{lrrrr}
+\toprule
+Stream & Predicted & Any type & Same type & Same type, fits (strict) \\
+\midrule
+News & 14.7 & 4.7 & 9.9 & 12.8 \\
+MuSiQue & 11.7 & 4.0 & 7.4 & 9.0 \\
+2Wiki & 16.3 & 8.5 & 12.6 & 15.8 \\
+\bottomrule
+\end{tabular}
+\caption{Fill rate (\%) of the predicted question and of three controls, 600 sampled open slots per stream
+(18 November). \src{notes/2026-11-18-faq-prompt-and-c2-controls.md}}
+\end{table}
+
+\section{Zero knowledge: predicted against the strict control}
+\begin{table}[h]\centering
+\begin{tabular}{lrrrll}
+\toprule
+Stream & Rows & Predicted & Control & Gap & Gap, new facts only \\
+\midrule
+News & 3,145 & 11.1 & 8.4 & \ci{+2.6}{+1.0}{+4.4} & \ci{+2.0}{+0.8}{+3.2} \\
+MuSiQue & 2,918 & 10.5 & 10.9 & \ci{-0.4}{-1.8}{+1.0} & \ci{+1.7}{+0.5}{+3.0} \\
+2Wiki & 2,303 & 13.7 & 12.0 & \ci{+1.7}{+0.1}{+3.3} & \ci{+2.1}{+0.5}{+3.7} \\
+Mean & 8,366 & & & \ci{+1.3}{+0.4}{+2.3} & \ci{+1.9}{+1.2}{+2.7} \\
+\bottomrule
+\end{tabular}
+\caption{Confirmatory rows of 19 November (rules written before the runs), all batches, with the name-only
+rule. Without the rule the mean gap is \ci{+0.9}{+0.0}{+1.9}. \src{runs/c2\_confirm\_T1\_rule.json}}
+\end{table}
+
+\section{Knowledge settings on news}
+\begin{table}[h]\centering
+\begin{tabular}{lrrrl}
+\toprule
+Build & Rows & Predicted & Control & Gap \\
+\midrule
+Zero knowledge & 2,736 & 11.0 & 8.1 & \ci{+2.9}{+1.3}{+4.6} \\
+Examples (oracle, no history) & 2,718 & 13.0 & 9.2 & \ci{+3.8}{+1.9}{+5.8} \\
+History & 3,401 & 17.0 & 9.0 & \ci{+7.9}{+4.8}{+11.4} \\
+History and oracle & 3,333 & 19.4 & 10.2 & \ci{+9.2}{+6.1}{+13.0} \\
+\midrule
+History $-$ zero knowledge (H1) & & & & \ci{+5.0}{+1.5}{+8.7} \\
+History and oracle $-$ history (H2) & & & & \ci{+1.3}{-1.5}{+4.1} \\
+Examples $-$ zero knowledge & & & & \ci{+0.9}{-1.2}{+3.1} \\
+\bottomrule
+\end{tabular}
+\caption{News, batches 1 to 8, each build against its own later facts (prediction with steering).
+\src{runs/multihoprag\_nall/c2\_hist\_H1.json}, \src{c2\_hist\_H2.json}}
+\end{table}
+
+\section{History on three streams: with and without steering}
+\begin{table}[h]\centering
+\begin{tabular}{llll}
+\toprule
+Stream & Zero-knowledge gap & History gap, own facts & History gap, unsteered facts \\
+\midrule
+News & \ci{+2.9}{+1.3}{+4.6} & \ci{+7.9}{+4.8}{+11.4} & \ci{+1.7}{-0.2}{+3.7} \\
+2Wiki & \ci{+2.0}{+0.3}{+3.8} & \ci{+6.7}{+4.9}{+8.5} & \ci{+2.9}{+1.0}{+4.9} \\
+MuSiQue & \ci{-0.2}{-1.8}{+1.3} & \ci{+0.9}{-0.8}{+2.6} & \ci{-4.0}{-5.8}{-2.2} \\
+\midrule
+ & & Difference, own facts & Difference, unsteered facts \\
+News & & \ci{+5.0}{+1.5}{+8.7} & \ci{-1.2}{-3.6}{+1.4} \\
+2Wiki & & \ci{+4.6}{+2.3}{+7.0} & \ci{+0.9}{-1.7}{+3.4} \\
+MuSiQue & & \ci{+1.1}{-1.0}{+3.2} & \ci{-3.8}{-6.0}{-1.7} \\
+\bottomrule
+\end{tabular}
+\caption{Batches 1 to 8. ``Own facts'': each build against its own later facts. ``Unsteered facts'': the
+questions of the history build against the later facts of the zero-knowledge build (exploratory).
+\src{notes/2026-11-24-history-context-results.md}, section 7.1}
+\end{table}
+
+\section{Isolation of the history gain (10 December)}
+\begin{table}[h]\centering\small
+\begin{tabular}{lrrll}
+\toprule
+Build (news) & Predicted & Control & Difference to zero knowledge, & Difference to zero knowledge, \\
+ & & & with steering & without steering \\
+\midrule
+History (facts and questions) & 17.0 & 9.0 & \ci{+5.0}{+1.5}{+8.7} & \ci{-1.2}{-3.6}{+1.4} \\
+Open questions only & 20.7 & 10.6 & \ci{+7.1}{+2.1}{+12.8} & \ci{+1.0}{-3.0}{+5.4} \\
+Known facts only & 10.4 & 8.7 & \ci{-1.3}{-3.6}{+1.0} & \ci{-1.5}{-3.7}{+0.8} \\
+\midrule
+Build (2Wiki) \\
+\midrule
+History (facts and questions) & 19.2 & 12.5 & \ci{+4.6}{+2.3}{+7.0} & \ci{+0.9}{-1.7}{+3.4} \\
+Open questions only & 14.8 & 10.6 & \ci{+2.1}{-0.1}{+4.4} & \ci{-1.1}{-3.4}{+1.3} \\
+Known facts only & 16.4 & 12.7 & \ci{+1.7}{-0.6}{+3.9} & \ci{+2.1}{-0.0}{+4.1} \\
+History and oracle & 23.0 & 13.4 & \ci{+7.6}{+5.1}{+10.0} & \ci{+3.9}{+1.5}{+6.4} \\
+\bottomrule
+\end{tabular}
+\caption{The memory block of the history prompt shows known facts and open questions. Two builds show one
+part only. Difference of the gap against the zero-knowledge build, batches 1 to 8. ``With steering'': own
+later facts. ``Without steering'': later facts of the zero-knowledge build. Rules written before the runs.
+\src{notes/2026-12-10-isolation-and-size-results.md}, \src{runs/*/c2\_iso\_*.json}}
+\end{table}
+
+
+\section{Size of the build model (news, 10 December)}
+\begin{table}[h]\centering\small
+\begin{tabular}{llll}
+\toprule
+Build model & Zero-knowledge gap & History gap, with steering & History gap, without steering \\
+\midrule
+\texttt{qwen/qwen3.5-9b} & \ci{-0.4}{-1.9}{+1.1} & \ci{+2.0}{-0.6}{+4.8} & \ci{-0.1}{-1.7}{+1.6} \\
+\texttt{deepseek/deepseek-v4.1-flash} & \ci{+2.9}{+1.3}{+4.6} & \ci{+7.9}{+4.8}{+11.4} & \ci{+1.7}{-0.2}{+3.7} \\
+\texttt{deepseek/deepseek-v4-pro} & \ci{+6.0}{+3.8}{+8.0} & \ci{+4.8}{+2.2}{+7.8} & \ci{+0.3}{-2.2}{+3.0} \\
+\bottomrule
+\end{tabular}
+\caption{Gap of the predicted questions over the strict control, batches 1 to 8, one build per model and
+setting. Fill rates of the zero-knowledge builds (predicted, control): 5.1 and 5.5; 11.0 and 8.1; 13.8 and
+7.9. \src{runs/multihoprag\_nall/c2\_size\_*.json}}
+\end{table}
+
+
+\section{Question answering}
+\begin{table}[h]\centering
+\begin{tabular}{lrrl}
+\toprule
+System & MuSiQue & 2Wiki & What it is \\
+\midrule
+closed\_book & 39.3 & 68.1 & no evidence \\
+graph\_openie & 60.7 & 87.1 & plain triples, no questions \\
+graph\_qbranch\_noq & 61.4 & 87.0 & QBranch graph, no question index \\
+dense & 63.2 & 86.2 & 5 passages \\
+graph\_qbranch & 64.3 & 89.7 & QBranch graph and question index \\
+dense\_k10 & 67.9 & 87.4 & 10 passages \\
+graph\_qbranch\_plan & 68.5 & 88.9 & path plan on the graph \\
+dense\_plan & 70.6 & 90.2 & path plan on dense \\
+oracle & 82.5 & 91.9 & gold passages \\
+\bottomrule
+\end{tabular}
+\caption{Judge accuracy (\%), 1,000 questions per stream. The question index gives \ci{+3.6}{+1.1}{+6.0}
+on MuSiQue and \ci{+2.6}{+1.0}{+4.4} on 2Wiki over plain triples. \src{runs/*/summary.json}}
+\end{table}
+
+\begin{table}[h]\centering
+\begin{tabular}{lrrl}
+\toprule
+Stream & Zero-knowledge graph & History graph & Difference (paired) \\
+\midrule
+MuSiQue (1,000 questions) & 64.3 & 65.4 & \ci{+1.1}{-0.9}{+3.1} \\
+2Wiki (1,000 questions) & 89.7 & 89.6 & \ci{-0.1}{-1.3}{+1.2} \\
+News (300 questions) & 74.0 & 72.0 & \ci{-2.0}{-6.7}{+2.7} \\
+\bottomrule
+\end{tabular}
+\caption{Judge accuracy (\%) of the question-index system on the zero-knowledge graph and on the history
+graph. \src{runs/*/answers/graph\_qbranch\_hist.jsonl}}
+\end{table}
+
+
+\section{How much the build model knows without the passage}
+\begin{table}[h]\centering
+\begin{tabular}{lll}
+\toprule
+Stream & Predicted questions & Control questions \\
+\midrule
+News & 74 [69, 79] & 68 [63, 74] \\
+MuSiQue & 69 [64, 74] & 73 [68, 78] \\
+2Wiki & 66 [61, 71] & 57 [51, 62] \\
+\bottomrule
+\end{tabular}
+\caption{Share (\%) of answered questions for which the build model gives the answer of the later fact with
+no evidence (300 rows each, zero-knowledge rows). The streams are in the training data of the model.
+\src{runs/*/c2\_qbranch\_confirm\_closedbook.json}}
+\end{table}
+
+\begin{table}[h]\centering\small
+\begin{tabular}{llll}
+\toprule
+Build (zero knowledge) & Gap & Part in known answers & Part in not-known answers \\
+\midrule
+News, current model & \ci{+2.9}{+1.3}{+4.6} & \ci{+2.6}{+1.2}{+4.0} & \ci{+0.4}{-0.6}{+1.4} \\
+News, \texttt{deepseek-v4-pro} & \ci{+6.0}{+3.9}{+8.0} & \ci{+5.0}{+3.3}{+6.8} & \ci{+0.9}{-0.1}{+2.0} \\
+News, \texttt{qwen3.5-9b} & \ci{-0.4}{-1.9}{+1.1} & \ci{-0.6}{-1.6}{+0.4} & \ci{+0.1}{-1.0}{+1.3} \\
+2Wiki, current model & \ci{+1.7}{+0.1}{+3.3} & \ci{+2.3}{+0.9}{+3.6} & \ci{-0.5}{-1.6}{+0.6} \\
+MuSiQue, current model & \ci{-0.4}{-1.9}{+1.1} & \ci{-0.7}{-2.0}{+0.7} & \ci{+0.3}{-0.6}{+1.1} \\
+\bottomrule
+\end{tabular}
+\caption{The gap split by ``the build model gives the answer with no evidence'' (all answered rows; news:
+batches 1 to 8; exploratory). The two parts add up to the gap.
+\src{runs/*/c2\_qbranch*\_closedbook\_all*.json}}
+\end{table}
+
+
+\section{Open items}
+\begin{itemize}
+\item Hand check of 50 checker decisions (\src{runs/multihoprag\_nall/handcheck\_c2\_qbranch.csv}) and of a
+sample of steered facts against their source passages.
+\item A stream that is outside the training data of the build model.
+\item One build per configuration; one checker model.
+\end{itemize}
+\end{document}
